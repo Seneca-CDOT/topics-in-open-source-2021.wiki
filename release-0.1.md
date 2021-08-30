@@ -126,7 +126,7 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 * GitHub Repo exists
 * GitHub Repo contains LICENSE file
-* GitHub Repo contains a README.md file with clear information on how to use the tool and all of its features
+* GitHub Repo contains a README.md file with clear and complete information on the steps to use the tool, examples, and all of its features
 * GitHub README.md is free of typos, spelling mistakes, formatting or other errors 
 * GitHub Repo contains project's Source Code
 * Source Code implements all Mandatory Requirements, and each one is Complete and Working
