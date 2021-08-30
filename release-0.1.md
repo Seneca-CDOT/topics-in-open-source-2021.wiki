@@ -136,6 +136,10 @@ You will be graded on the following.  Please make sure you have addressed everyt
 * Blog Post contains link to GitHub repo
 * Add Info to Table Below
 
+## Sample
+
+You should create your own small sample data to test your work.  However, you can also use the [Sherlock Holmes Selected Stories](https://github.com/Seneca-CDOT/topics-in-open-source-2021/tree/main/release-0.1) I've made available for something larger.  NOTE: I've intentional put spaces in the filenames to force you to write code that can handle paths that include spaces!
+
 ## Submission
 
 When you have completed all the requirements above, please add your details to the table below.
