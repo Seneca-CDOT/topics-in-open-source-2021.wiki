@@ -110,7 +110,9 @@ In addition to the required features, you are asked to pick 2 of the following o
 
 5. if the user specifies a folder for the input, automatically generate an `index.html` file, which has relative links to each of the generated HTML files.
 
-6. come up with your own idea.  If you have an idea not listed above, talk to your professor and see if it's OK to implement that (it probably is).
+6. improve the look and feel of your generated HTML pages using a default stylesheet that you design.  Make them responsive, use beautiful fonts and colours, improve the layout and readability of the text.
+
+7. come up with your own idea.  If you have an idea not listed above, talk to your professor and see if it's OK to implement that (it probably is).
 
 ## Getting Help
 
