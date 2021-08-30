@@ -1,0 +1,19 @@
+# Introduction
+
+Welcome to the Topics In Open Source wiki! All weekly notes, links, and submissions will happen via the wiki.
+
+You are welcome to edit or improve anything in the wiki.  Please respect other students' submissions to the wiki, and don't erase anything they add without talking to them first.
+
+## People
+
+Open Source is about community and people working together to solve complex problems together.  Being part of a community of software developers will help you write better code, and hopefully have more fun!
+
+Our [[community is made up of these amazing people|people]].
+
+## Weekly Notes
+
+1. [[Week 1|week-01]]
+
+## Releases
+
+1. [[Release 0.1|release-0.1]]
