@@ -140,7 +140,7 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 You should create your own small sample data to test your work.  However, you should also use the [Sherlock Holmes Selected Stories](https://github.com/Seneca-CDOT/topics-in-open-source-2021/tree/main/release-0.1) I've made available for something larger.  NOTE: I've intentional put spaces in the filenames to force you to write code that can handle paths that include spaces!
 
-When you are ready to submit, generate a site from the Sherlock sample stories and post it somewhere on the web (e.g., Vercel, Netlify, GitHub Pages, Glitch, etc).  Include a link in your submission.
+When you are ready to submit, generate a site from the Sherlock sample stories and post it somewhere on the web (e.g., [Vercel](https://vercel.com/), [Netlify](https://www.netlify.com/), [GitHub Pages](https://pages.github.com/), [Glitch](https://glitch.com/), etc).  Include a link in your submission.
 
 ## Submission
 
