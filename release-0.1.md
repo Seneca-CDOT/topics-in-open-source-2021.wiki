@@ -2,7 +2,7 @@
 
 ## Due Date
 
-Friday September 17th.
+Friday September 17th by midnight.
 
 ## Overview
 
