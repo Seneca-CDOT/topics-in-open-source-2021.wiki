@@ -38,7 +38,7 @@ To begin, your tool must include all of the following:
 
 2. create a GitHub Repo for your project, see https://docs.github.com/en/enterprise/2.15/user/articles/create-a-repo
 
-3. choose an OSI Approved Open Source License for your project and include a LICENSE file in your rep, see https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/licensing-a-repository
+3. choose an OSI Approved Open Source License for your project and include a LICENSE file in your repo, see https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/licensing-a-repository
 
 4. create a README.md file, and keep it updated as you write your code, documenting how to use your tool, which features you include, etc.  Your README file should tell users how to use your tool.
 
@@ -138,12 +138,14 @@ You will be graded on the following.  Please make sure you have addressed everyt
 
 ## Sample
 
-You should create your own small sample data to test your work.  However, you can also use the [Sherlock Holmes Selected Stories](https://github.com/Seneca-CDOT/topics-in-open-source-2021/tree/main/release-0.1) I've made available for something larger.  NOTE: I've intentional put spaces in the filenames to force you to write code that can handle paths that include spaces!
+You should create your own small sample data to test your work.  However, you should also use the [Sherlock Holmes Selected Stories](https://github.com/Seneca-CDOT/topics-in-open-source-2021/tree/main/release-0.1) I've made available for something larger.  NOTE: I've intentional put spaces in the filenames to force you to write code that can handle paths that include spaces!
+
+When you are ready to submit, generate a site from the Sherlock sample stories and post it somewhere on the web (e.g., Vercel, Netlify, GitHub Pages, Glitch, etc).  Include a link in your submission.
 
 ## Submission
 
 When you have completed all the requirements above, please add your details to the table below.
 
-| Name          | Blog Post (URL)         | GitHub Repo (URL) | Language (e.g., Java) |
-|---------------|-------------------------|-------------------|-----------------------|      
-|Your Name | https://example.com/blog/1 | https://github.com/example/tool-name | JavaScript |
+| Name          | Blog Post (URL)            | GitHub Repo (URL)                    | Link to Sample Site |Language (e.g., Java)     |
+|---------------|----------------------------|--------------------------------------|-----------------------------------|------------|      
+|Your Name      | https://example.com/blog/1 | https://github.com/example/tool-name | https://generated-site.com/sample | JavaScript |
