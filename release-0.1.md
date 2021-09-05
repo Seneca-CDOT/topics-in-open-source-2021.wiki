@@ -146,6 +146,6 @@ When you are ready to submit, generate a site from the Sherlock sample stories a
 
 When you have completed all the requirements above, please add your details to the table below.
 
-| Name          | Blog Post (URL)            | GitHub Repo (URL)                    | Link to Sample Site |Language (e.g., Java)     |
+| Name          | Blog Post (URL)            | GitHub Repo (URL)                    | Link to Sample Site               |Language    |
 |---------------|----------------------------|--------------------------------------|-----------------------------------|------------|      
 |Your Name      | https://example.com/blog/1 | https://github.com/example/tool-name | https://generated-site.com/sample | JavaScript |
