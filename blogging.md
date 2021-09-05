@@ -1,5 +1,9 @@
 # Blogging
 
+## Due Date
+
+Friday Sept 10th by midnight
+
 ## Blogging and Open Source
 
 The "open" in "Open Source" means more than just that the code is available.  Real open source is open in terms of its process, too: open source is about working in the open.  A big part of working in the open is writing about that work, teaching one another things we discover as we go, and helping to draw attention to important ideas. Writing is a major part of open source, and we'll use our blogs to write, discuss, debate, announce, plan, and learn.
@@ -67,6 +71,17 @@ Your first post should include the following:
 Blogging platforms allow you to tag your posts (sometimes called a "category," or a "feed").  This allows you to syndicate (i.e., share) posts you've written on a given topic without also including others (e.g., you might want to write about "Open Source" and "Baseball" in the same blog).
 
 Give your blog post a tag/category/feed (depending on the blog platform you're using) of "Open Source" 
+
+## Submission
+
+When you've finished the lab, please email your professor the following information:
+
+- Name
+- Blog URL
+- Blog Feed URL (if using a category/tag, specify that).  Please test your feed URL to make sure it works.
+- GitHub Username 
+
+Once this is done, you'll be added to the [[People|people]] page, and your lab will be complete.
 
 ## Telescope RSS feed Aggregator
 
