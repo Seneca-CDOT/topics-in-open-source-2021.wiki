@@ -3,7 +3,7 @@
 ## Videos
 
 1. [Course Introduction video](https://www.youtube.com/watch?v=Izw_WtJb7Uo&feature=youtu.be)
-1. Week 1 Overview video - TODO
+1. [Week 1 Overview video](https://www.youtube.com/watch?v=GUXjyPp433M)
 1. [Copyright in Canada video](https://www.youtube.com/watch?v=ljNS5p3cqls&feature=youtu.be)
 
 ## Readings
