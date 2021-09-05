@@ -36,6 +36,6 @@ Here are some questions for you to consider this week as you do your readings.  
 
 * Work on the **Readings** above and try to answer the **Questions** I've posed for you.
 * Join the [Seneca Open Source Slack](https://seneca-open-source.slack.com) using your *@myseneca.ca* email address and come introduce yourself to us in the *#osd600-dps909* channel
-* Create a [[blog for yourself and write your first post|blogging]] **before Friday**. Send Dave your blog and GitHub info.
+* Create a [[blog for yourself and write your first post|blogging]] **before Friday at midnight**. Send Dave your blog and GitHub info.
 * Begin work on [[Release 0.1|release-0.1]] (**due Fri Sept 17**)
 * Start collaborating with your colleagues on Slack as you work on blogging and Release 0.1.  Make sure you don't try to tackle this alone.  Leverage the community.
