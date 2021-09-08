@@ -9,3 +9,4 @@
 | Andrew Nguyen | [Andrewnt219](https://github.com/Andrewnt219) | https://blog.andrewnt.dev |
 | Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://sirinoks123954170.wordpress.com |
 | Antonio Bennett | [Antonio-Bennett](https://github.com/Antonio-Bennett) | https://dev.to/antoniobennett |
+| Tuan Thanh | [tuanthanh2067](https://github.com/tuanthanh2067) | https://dev.to/tuanthanh2067 |
