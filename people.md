@@ -17,3 +17,4 @@
 | Minh Quan Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://mqnguyen.hashnode.dev |
 | Oliver Pham | [oliver-pham](https://github.com/oliver-pham) | https://dev.to/oliverpham |
 | Andre Willomitzer | [andrewillomitzer](https://github.com/andrewillomitzer) | https://dev.to/andrewillomitzer |
+| Gustavo Tavares | [GMOTGIT](https://github.com/GMOTGIT) | https://dev.to/gmotgit |
