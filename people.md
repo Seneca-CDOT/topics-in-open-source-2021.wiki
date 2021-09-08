@@ -11,3 +11,4 @@
 | Antonio Bennett | [Antonio-Bennett](https://github.com/Antonio-Bennett) | https://dev.to/antoniobennett |
 | Tuan Thanh | [tuanthanh2067](https://github.com/tuanthanh2067) | https://dev.to/tuanthanh2067 |
 | Vivian Vu | [hlavu](https://github.com/hlavu) | https://dev.to/vivianvu |
+| Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
