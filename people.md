@@ -2,8 +2,8 @@
 |-----|--------|------|
 | David Humphrey | [humphd](https://github.com/humphd) | https://blog.humphd.org |
 | Eugene Chung | [ycechungAI](https://github.com/ycechungAI) | https://ycechung-opensource.blogspot.com/ |
-| Tracy Nguyen | [trangntt-016](https://github.com/trangntt-016) | https://tracy016.medium.com/ |
-| Loran | [Loran-l](https://github.com/Loran-l) | https://loran.hashnode.dev/ |
+| Tracy Nguyen | [trangntt-016](https://github.com/trangntt-016) | https://tracy016.medium.com |
+| Loran | [Loran-l](https://github.com/Loran-l) | https://loran.hashnode.dev |
 | Duc Bui Manh | [Dukemanh](https://github.com/Dukemanh) | https://medium.com/@manhducdkcb |
 | Japneet Kalra | [japneetsingh035](https://github.com/japneetsingh035) | https://dev.to/japneetsingh035 |
 | Andrew Nguyen | [Andrewnt219](https://github.com/Andrewnt219) | https://blog.andrewnt.dev |
@@ -18,3 +18,4 @@
 | Oliver Pham | [oliver-pham](https://github.com/oliver-pham) | https://dev.to/oliverpham |
 | Andre Willomitzer | [andrewillomitzer](https://github.com/andrewillomitzer) | https://dev.to/andrewillomitzer |
 | Gustavo Tavares | [GMOTGIT](https://github.com/GMOTGIT) | https://dev.to/gmotgit |
+| Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) |  https://dev.to/luigizaccagnini |
