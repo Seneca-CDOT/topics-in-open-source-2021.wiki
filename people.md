@@ -16,3 +16,4 @@
 | Le Minh Pham | [lmpham1](https://github.com/lmpham1) |  https://medium.com/@lmpham1 |
 | Minh Quan Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://mqnguyen.hashnode.dev |
 | Oliver Pham | [oliver-pham](https://github.com/oliver-pham) | https://dev.to/oliverpham |
+| Andre Willomitzer | [andrewillomitzer](https://github.com/andrewillomitzer) | https://dev.to/andrewillomitzer |
