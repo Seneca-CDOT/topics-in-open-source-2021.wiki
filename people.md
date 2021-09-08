@@ -12,3 +12,4 @@
 | Tuan Thanh | [tuanthanh2067](https://github.com/tuanthanh2067) | https://dev.to/tuanthanh2067 |
 | Vivian Vu | [hlavu](https://github.com/hlavu) | https://dev.to/vivianvu |
 | Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
+| Tue Nguyen | [TueNguyen2911](https://github.com/TueNguyen2911) | https://dev.to/tuenguyen2911_67 |
