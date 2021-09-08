@@ -19,3 +19,4 @@
 | Andre Willomitzer | [andrewillomitzer](https://github.com/andrewillomitzer) | https://dev.to/andrewillomitzer |
 | Gustavo Tavares | [GMOTGIT](https://github.com/GMOTGIT) | https://dev.to/gmotgit |
 | Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) |  https://dev.to/luigizaccagnini |
+| Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 | 
