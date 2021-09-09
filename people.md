@@ -23,3 +23,4 @@
 | Joshua Li | [joshuali7536](https://github.com/joshuali7536) | https://dev.to/jli |
 | Jia Hua Zou | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://medium.com/@jhzou |
 | Suhhee Kim | [suhhee1011](https://github.com/suhhee1011) | https://dev.to/suhhee1011 |
+| Ahmad Rokay | [a-rokay](https://github.com/a-rokay) | https://dev.to/ar |
