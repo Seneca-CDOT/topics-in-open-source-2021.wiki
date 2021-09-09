@@ -22,3 +22,4 @@
 | Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 | 
 | Joshua Li | [joshuali7536](https://github.com/joshuali7536) | https://dev.to/jli |
 | Jia Hua Zou | [JiaHua-Zou](https://github.com/JiaHua-Zou) | https://medium.com/@jhzou |
+| Suhhee Kim | [suhhee1011](https://github.com/suhhee1011) | https://dev.to/suhhee1011 |
