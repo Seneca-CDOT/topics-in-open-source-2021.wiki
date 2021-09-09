@@ -25,3 +25,4 @@
 | Suhhee Kim | [suhhee1011](https://github.com/suhhee1011) | https://dev.to/suhhee1011 |
 | Ahmad Rokay | [a-rokay](https://github.com/a-rokay) | https://dev.to/ar |
 | Leyang Yu | [lyu4321](https://github.com/lyu4321) | https://dev.to/lyu4321 |
+| Reza Poursafa | [Reza9472](https://github.com/Reza9472) | https://medium.com/@rezapscodes |
