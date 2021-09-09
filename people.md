@@ -20,3 +20,4 @@
 | Gustavo Tavares | [GMOTGIT](https://github.com/GMOTGIT) | https://dev.to/gmotgit |
 | Luigi Zaccagnini | [LuigiZaccagnini](https://github.com/LuigiZaccagnini) |  https://dev.to/luigizaccagnini |
 | Hung Nguyen | [nguyenhung15913](https://github.com/nguyenhung15913) | https://dev.to/nguyenhung15913 | 
+| Joshua Li | [joshuali7536](https://github.com/joshuali7536) | https://dev.to/jli |
