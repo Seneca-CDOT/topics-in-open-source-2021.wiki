@@ -42,3 +42,4 @@
 | Jiyun Jung | [jjung99](https://github.com/jjung99) | https://dev.to/jjung99 |
 | Andrei Batomunkuev | [abatomunkuev](https://github.com/abatomunkuev) | https://medium.com/@andreibatomunkuev |
 | Diana Belokon | [dbelokon](https://github.com/dbelokon) | https://dev.to/belokond |
+| Jory Macneil | [JoryMacneil](https://github.com/JoryMacneil) | https://dev.to/jmacneil |
