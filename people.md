@@ -32,3 +32,4 @@
 | Tengzhen Zhao | [Yoda-Canada](https://github.com/Yoda-Canada) | https://dev.to/yodacanada |
 | Jun Song | [juuuuuuun](https://github.com/juuuuuuun) | https://dev.to/juuuuuuun |
 | Anatoliy Serputov | [aserputov](https://github.com/aserputov) | https://medium.com/@aserputov |
+| Phuoc Mai | [BeAmazedVariable](https://github.com/BeAmazedVariable) |  https://dev.to/beamazedvariable |
