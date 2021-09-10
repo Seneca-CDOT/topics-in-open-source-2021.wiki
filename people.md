@@ -28,3 +28,4 @@
 | Reza Poursafa | [Reza9472](https://github.com/Reza9472) | https://medium.com/@rezapscodes |
 | Xiongye Jiang | [Derekjxy](https://github.com/Derekjxy) | https://dev.to/derekjxy |
 | Gus McCallum | [gusmccallum](https://github.com/) | https://dev.to/gusmccallum |
+| Mizuho Okimoto | [MizuhoOkimoto](https://github.com/MizuhoOkimoto) | https://dev.to/okimotomizuho |
