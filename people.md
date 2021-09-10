@@ -40,3 +40,4 @@
 | Francesco Menghi | [menghif](https://github.com/menghif) | https://dev.to/menghif |
 | Kunwarvir Dhillon | [dhillonks](https://github.com/dhillonks) |  https://dev.to/dhillonks |
 | Jiyun Jung | [jjung99](https://github.com/jjung99) | https://dev.to/jjung99 |
+| Andrei Batomunkuev | [abatomunkuev](https://github.com/abatomunkuev) | https://medium.com/@andreibatomunkuev |
