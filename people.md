@@ -30,3 +30,4 @@
 | Gus McCallum | [gusmccallum](https://github.com/) | https://dev.to/gusmccallum |
 | Mizuho Okimoto | [MizuhoOkimoto](https://github.com/MizuhoOkimoto) | https://dev.to/okimotomizuho |
 | Tengzhen Zhao | [Yoda-Canada](https://github.com/Yoda-Canada) | https://dev.to/yodacanada |
+| Jun Song | [juuuuuuun](https://github.com/juuuuuuun) | https://dev.to/juuuuuuun |
