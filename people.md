@@ -31,3 +31,4 @@
 | Mizuho Okimoto | [MizuhoOkimoto](https://github.com/MizuhoOkimoto) | https://dev.to/okimotomizuho |
 | Tengzhen Zhao | [Yoda-Canada](https://github.com/Yoda-Canada) | https://dev.to/yodacanada |
 | Jun Song | [juuuuuuun](https://github.com/juuuuuuun) | https://dev.to/juuuuuuun |
+| Anatoliy Serputov | [aserputov](https://github.com/aserputov) | https://medium.com/@aserputov |
