@@ -43,3 +43,4 @@
 | Andrei Batomunkuev | [abatomunkuev](https://github.com/abatomunkuev) | https://medium.com/@andreibatomunkuev |
 | Diana Belokon | [dbelokon](https://github.com/dbelokon) | https://dev.to/belokond |
 | Jory Macneil | [JoryMacneil](https://github.com/JoryMacneil) | https://dev.to/jmacneil |
+| Roxanne Lee | [rclee91](https://github.com/rclee91) | https://medium.com/@Roxanne.Lee |
