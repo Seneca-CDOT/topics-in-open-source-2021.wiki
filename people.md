@@ -41,3 +41,4 @@
 | Kunwarvir Dhillon | [dhillonks](https://github.com/dhillonks) |  https://dev.to/dhillonks |
 | Jiyun Jung | [jjung99](https://github.com/jjung99) | https://dev.to/jjung99 |
 | Andrei Batomunkuev | [abatomunkuev](https://github.com/abatomunkuev) | https://medium.com/@andreibatomunkuev |
+| Diana Belokon | [dbelokon](https://github.com/dbelokon) | https://dev.to/belokond |
