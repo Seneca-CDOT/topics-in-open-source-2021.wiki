@@ -39,3 +39,4 @@
 | Gerardo Enrique Arriaga Rendon | [JerryHue](https://github.com/JerryHue) |  https://dev.to/jerryhue |
 | Francesco Menghi | [menghif](https://github.com/menghif) | https://dev.to/menghif |
 | Kunwarvir Dhillon | [dhillonks](https://github.com/dhillonks) |  https://dev.to/dhillonks |
+| Jiyun Jung | [jjung99](https://github.com/jjung99) | https://dev.to/jjung99 |
