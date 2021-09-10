@@ -35,3 +35,4 @@
 | James Mai | [BeAmazedVariable](https://github.com/BeAmazedVariable) |  https://dev.to/beamazedvariable |
 | Thanh Van | [tcvan0707](https://github.com/tcvan0707) | https://dev.to/tcvan0707 |
 | Kien Nguyen | [kiennguyenchi](https://github.com/kiennguyenchi) | https://dev.to/kiennguyenchi |
+| Minh Hang Nguyen | [minhhang107](https://github.com/minhhang107) | https://dev.to/minhhang107 |
