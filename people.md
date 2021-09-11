@@ -49,3 +49,4 @@
 | Qiwen Yu | [Qiwen-Yu](https://github.com/Qiwen-Yu) | https://dev.to/qiwenyu |
 | Roman Rezinkin | [roman-rezinkin](https://github.com/roman-rezinkin) | https://dev.to/romanrezinkin |
 | Irene Park | [irenejoeunpark](https://github.com/irenejoeunpark) | https://dev.to/irenejoeunpark |
+| Andrew Tassone | [drew5494](https://github.com/drew5494) | https://dev.to/drew5494 |
