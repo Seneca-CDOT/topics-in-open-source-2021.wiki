@@ -47,3 +47,4 @@
 | Ritik Bheda | [ritikbheda](https://github.com/ritikbheda) | https://dev.to/ritikbheda |
 | Emily Phan | [hphan9](https://github.com/hphan9) | https://dev.to/hphan9 |
 | Qiwen Yu | [Qiwen-Yu](https://github.com/Qiwen-Yu) | https://dev.to/qiwenyu |
+| Roman Rezinkin | [roman-rezinkin](https://github.com/roman-rezinkin) | https://dev.to/romanrezinkin |
