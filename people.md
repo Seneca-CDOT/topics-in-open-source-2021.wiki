@@ -45,3 +45,4 @@
 | Jory Macneil | [JoryMacneil](https://github.com/JoryMacneil) | https://dev.to/jmacneil |
 | Roxanne Lee | [rclee91](https://github.com/rclee91) | https://medium.com/@Roxanne.Lee |
 | Ritik Bheda | [ritikbheda](https://github.com/ritikbheda) | https://dev.to/ritikbheda |
+| Emily Phan | [hphan9](https://github.com/hphan9) | https://dev.to/hphan9 |
