@@ -51,3 +51,4 @@
 | Irene Park | [irenejoeunpark](https://github.com/irenejoeunpark) | https://dev.to/irenejoeunpark |
 | Andrew Tassone | [drew5494](https://github.com/drew5494) | https://dev.to/drew5494 |
 | Joyce Wei | [JoyceW414](https://github.com/JoyceW414) | https://dev.to/joycew414 |
+| Minsu Kum | [mkim219](https://github.com/mkim219) | https://dev.to/mkim219 |
