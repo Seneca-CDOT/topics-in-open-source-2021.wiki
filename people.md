@@ -50,3 +50,4 @@
 | Roman Rezinkin | [roman-rezinkin](https://github.com/roman-rezinkin) | https://dev.to/romanrezinkin |
 | Irene Park | [irenejoeunpark](https://github.com/irenejoeunpark) | https://dev.to/irenejoeunpark |
 | Andrew Tassone | [drew5494](https://github.com/drew5494) | https://dev.to/drew5494 |
+| Joyce Wei | [JoyceW414](https://github.com/JoyceW414) | https://dev.to/joycew414 |
