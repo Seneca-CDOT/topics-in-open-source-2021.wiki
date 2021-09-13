@@ -53,3 +53,4 @@
 | Joyce Wei | [JoyceW414](https://github.com/JoyceW414) | https://dev.to/joycew414 |
 | Minsu Kim | [mkim219](https://github.com/mkim219) | https://dev.to/mkim219 |
 | Amasia Nalbandian | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
+| Tristan Taylor | [TristanT-dev](https://github.com/TristanT-dev) | https://dev.to/tristantdev |
