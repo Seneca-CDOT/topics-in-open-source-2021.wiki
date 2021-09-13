@@ -13,6 +13,7 @@ Our [[community is made up of these amazing people|people]].
 ## Weekly Notes
 
 1. [[Week 1|week-01]]
+2. [[Week 2|week-02]]
 
 ## Releases
 
