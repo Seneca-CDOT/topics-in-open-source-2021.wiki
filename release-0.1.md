@@ -155,3 +155,4 @@ When you have completed all the requirements above, please add your details to t
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/build-a-command-line-program-with-commander-js-16ff | https://github.com/TueNguyen2911/tue-1st-ssg | https://tuenguyen2911.github.io/static-ssg-dps909/ | Javascript |
 | Duc Bui Manh | https://medium.com/@manhducdkcb/building-a-static-site-generator-b5ca4b457c48 | https://github.com/DukeManh/OSD_SSG | https://dukemanh.github.io/OSD_SSG/demo/ | Typescript
 | Vivian Vu | https://dev.to/vivianvu/osd600-my-first-command-line-tool-2865 | https://github.com/hlavu/my-ssg | https://hlavu.github.io/my-ssg/dist/index.html | Node.js
+| Tuan Thanh Tan | https://dev.to/tuanthanh2067/build-a-command-line-tool-that-converts-txt-to-html-3je5 | https://github.com/tuanthanh2067/cv-ssg | https://tuanthanh2067.github.io/cv-ssg/static/ | Javascript
