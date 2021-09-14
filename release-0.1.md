@@ -152,4 +152,4 @@ When you have completed all the requirements above, please add your details to t
 |Ahmad Rokay    | https://dev.to/ar/python-static-site-generator-release-0-1-3hk0 | https://github.com/a-rokay/static-site-generator | https://a-rokay.github.io/release-01/ | Python |
 |Ritik Bheda    | https://dev.to/ritikbheda/commandline-ssg-release-0-0-1-1mlp | https://github.com/ritikbheda/commandline-ssg | https://ritikbheda.github.io/commandline-ssg/dist/index.html | JavaScript(Node.js) |
 |Trang Nguyen   |https://tracy016.medium.com/osd600-build-a-static-site-generator-with-picocli-c34bfb8a33e4 | https://github.com/trangntt-016/static-site-generator | https://trangntt-016.github.io/static-site-generator/ | Java |
-| Tue Nguyen | https://dev.to/tuenguyen2911_67/build-a-command-line-program-with-commander-js-16ff | https://tuenguyen2911.github.io/static-ssg-dps909/ | Javascript |
+| Tue Nguyen | https://dev.to/tuenguyen2911_67/build-a-command-line-program-with-commander-js-16ff | https://github.com/TueNguyen2911/tue-1st-ssg | https://tuenguyen2911.github.io/static-ssg-dps909/ | Javascript |
