@@ -150,3 +150,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|----------------------------|--------------------------------------|-----------------------------------|------------|      
 |Your Name      | https://example.com/blog/1 | https://github.com/example/tool-name | https://generated-site.com/sample | JavaScript |
 |Ahmad Rokay    | https://dev.to/ar/python-static-site-generator-release-0-1-3hk0 | https://github.com/a-rokay/static-site-generator | https://a-rokay.github.io/release-01/ | Python |
+|Ritik Bheda      | https://dev.to/ritikbheda/commandline-ssg-release-0-0-1-1mlp | https://github.com/ritikbheda/commandline-ssg | https://ritikbheda.github.io/commandline-ssg/dist/index.html | JavaScript(Node.js) |
