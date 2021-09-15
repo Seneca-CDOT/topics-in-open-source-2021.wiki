@@ -107,3 +107,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Name          | Blog Post (URL)         | Repo you Reviewed (URL) | Your Repo (URL) | Name of Student Who Reviewed Your Repo |
 |---------------|-------------------------|-------------------|-------------------|-----------------------|      
 |Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
+|Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/lab-1-friend-of-open-source.html | https://github.com/Kevan-Y/text-ssg | https://github.com/ycechungAI/cmd-ssg | Kevan Yang |
