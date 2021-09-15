@@ -156,3 +156,4 @@ When you have completed all the requirements above, please add your details to t
 | Duc Bui Manh | https://medium.com/@manhducdkcb/building-a-static-site-generator-b5ca4b457c48 | https://github.com/DukeManh/OSD_SSG | https://dukemanh.github.io/OSD_SSG/demo/ | Typescript
 | Vivian Vu | https://dev.to/vivianvu/osd600-my-first-command-line-tool-2865 | https://github.com/hlavu/my-ssg | https://hlavu.github.io/my-ssg/dist/index.html | Node.js
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/build-a-command-line-tool-that-converts-txt-to-html-3je5 | https://github.com/tuanthanh2067/cv-ssg | https://tuanthanh2067.github.io/cv-ssg/static/ | Javascript
+| Minh Quan Nguyen | https://mqnguyen.hashnode.dev/say-hello-to-mini-a-nodejs-static-site-generator | https://github.com/mqnguyen5/mini-ssg | https://mqnguyen5.github.io/mini-ssg/dist/Silver%20Blaze.html | JavaScript
