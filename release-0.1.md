@@ -160,3 +160,4 @@ When you have completed all the requirements above, please add your details to t
 | Le Minh Pham | https://medium.com/@lmpham1/cool-ssg-generator-documentation-4233d1eeb5bf | https://github.com/lmpham1/cool_ssg_generator | https://lmpham1.github.io/cool_ssg_generator-Sample/ | Python
 Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-generator-3953 | https://github.com/LuigiZaccagnini/octo | https://luigizaccagnini.github.io/octo/ | JavaScript
 | Oliver Pham | https://dev.to/oliverpham/static-site-generator-for-text-files-release-0-1-note-586d | https://github.com/oliver-pham/silkie | https://oliver-pham.github.io/silkie/dist/The%20Adventure%20of%20the%20Speckled%20Band | Python
+| Kevan Yang | https://dev.to/pandanoxes/node-js-static-site-generator-release-0-1-0-7g6 | https://github.com/Kevan-Y/text-ssg | https://text-ssg.vercel.app/ | JavaScript
