@@ -158,3 +158,4 @@ When you have completed all the requirements above, please add your details to t
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/build-a-command-line-tool-that-converts-txt-to-html-3je5 | https://github.com/tuanthanh2067/cv-ssg | https://tuanthanh2067.github.io/cv-ssg/static/ | Javascript
 | Minh Quan Nguyen | https://mqnguyen.hashnode.dev/say-hello-to-mini-a-nodejs-static-site-generator | https://github.com/mqnguyen5/mini-ssg | https://mqnguyen5.github.io/mini-ssg/dist/Silver%20Blaze.html | JavaScript
 | Le Minh Pham | https://medium.com/@lmpham1/cool-ssg-generator-documentation-4233d1eeb5bf | https://github.com/lmpham1/cool_ssg_generator | https://lmpham1.github.io/cool_ssg_generator-Sample/ | Python
+Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-generator-3953 | https://github.com/LuigiZaccagnini/octo | https://luigizaccagnini.github.io/octo/ | JavaScript
