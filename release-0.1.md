@@ -167,3 +167,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Hung Nguyen | https://dev.to/nguyenhung15913/osd600-static-site-generator-release-0-1-5a5d | https://github.com/nguyenhung15913/OSD600-SSG | https://nguyenhung15913.github.io/generatedhtml/ | JavaScript |
 | Minh Hang Nguyen | https://dev.to/minhhang107/nodejs-static-site-generator-release-0-1-oel | https://github.com/minhhang107/mh-ssg | https://minhhang107.github.io/mh-ssg/dist/Silver%20Blaze.html | Node.js |
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/static-site-generator-using-swift-223b | https://github.com/japneetsingh035/ModernSSG | https://japneetsingh035.github.io/ModernSSGO/index.html | Swift |
+| Andrew Tassone | https://dev.to/drew5494/a-simple-static-site-generator-the-great-site-generator-v0-1-5d47 | https://github.com/drew5494/the-great-site-generator | https://drew5494.github.io/the-great-site-generator/the-great-site-generator-sample.html | C++ |
