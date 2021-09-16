@@ -109,3 +109,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 |Example Name | https://example.com/blog/1 | https://github.com/example/tool-name | https://github.com/example2/another-tool-name | Example2 Name |
 |Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/lab-1-friend-of-open-source.html | https://github.com/Kevan-Y/text-ssg | https://github.com/ycechungAI/cmd-ssg | Kevan Yang |
 |Kevan Yang | https://dev.to/pandanoxes/lab-1-reviewing-other-student-code-sources-5bbg | https://github.com/ycechungAI/cmd-ssg | https://github.com/Kevan-Y/text-ssg | Eugene Chung |
+|Minh Hang Nguyen | https://dev.to/minhhang107/1st-collaboration-for-open-source-o2k | https://github.com/hlavu/my-ssg | https://github.com/minhhang107/mh-ssg | Vivian Vu |
