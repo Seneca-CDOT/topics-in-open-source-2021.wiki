@@ -7,7 +7,7 @@
 | Duc Bui Manh | [Dukemanh](https://github.com/Dukemanh) | https://medium.com/@manhducdkcb |
 | Japneet Kalra | [japneetsingh035](https://github.com/japneetsingh035) | https://dev.to/japneetsingh035 |
 | Andrew Nguyen | [Andrewnt219](https://github.com/Andrewnt219) | https://blog.andrewnt.dev |
-| Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://sirinoks123954170.wordpress.com |
+| Alex Romanova / Sirinoks | [sirinoks](https://github.com/sirinoks) | https://dev.to/sirinoks |
 | Antonio Bennett | [Antonio-Bennett](https://github.com/Antonio-Bennett) | https://dev.to/antoniobennett |
 | Tuan Thanh | [tuanthanh2067](https://github.com/tuanthanh2067) | https://dev.to/tuanthanh2067 |
 | Vivian Vu | [hlavu](https://github.com/hlavu) | https://dev.to/vivianvu |
