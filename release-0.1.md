@@ -162,3 +162,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Oliver Pham | https://dev.to/oliverpham/static-site-generator-for-text-files-release-0-1-note-586d | https://github.com/oliver-pham/silkie | https://oliver-pham.github.io/silkie/dist/The%20Adventure%20of%20the%20Speckled%20Band | Python
 | Kevan Yang | https://dev.to/pandanoxes/node-js-static-site-generator-release-0-1-0-7g6 | https://github.com/Kevan-Y/text-ssg | https://text-ssg.vercel.app/ | JavaScript
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/built-command-line-tool-to-turn-txt-to.html | https://github.com/ycechungAI/cmd-ssg | https://ycechungai.github.io/cmd-ssg/ | Javascript
+| Jia Hua Zou | https://medium.com/@jhzou/cli-static-site-generator-with-node-js-release-0-1-9eac37ac96fc | https://github.com/JiaHua-Zou/Jia_SSG | https://jiahua-zou.github.io/Jia_SSG.github.io/ | Node.js |
