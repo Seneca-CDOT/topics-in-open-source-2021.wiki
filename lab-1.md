@@ -110,3 +110,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 |Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/lab-1-friend-of-open-source.html | https://github.com/Kevan-Y/text-ssg | https://github.com/ycechungAI/cmd-ssg | Kevan Yang |
 |Kevan Yang | https://dev.to/pandanoxes/lab-1-reviewing-other-student-code-sources-5bbg | https://github.com/ycechungAI/cmd-ssg | https://github.com/Kevan-Y/text-ssg | Eugene Chung |
 |Minh Hang Nguyen | https://dev.to/minhhang107/1st-collaboration-for-open-source-o2k | https://github.com/hlavu/my-ssg | https://github.com/minhhang107/mh-ssg | Vivian Vu |
+|Gustavo Tavares | https://dev.to/gmotgit/my-first-open-source-program-gmot-ssg-3737 | https://github.com/AndreWillomitzer/textToHTML_V2 | https://github.com/GMOTGIT/GMOT-SSG | Andre Willomitzer |
