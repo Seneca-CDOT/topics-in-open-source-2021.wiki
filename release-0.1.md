@@ -163,3 +163,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Kevan Yang | https://dev.to/pandanoxes/node-js-static-site-generator-release-0-1-0-7g6 | https://github.com/Kevan-Y/text-ssg | https://text-ssg.vercel.app/ | JavaScript
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/built-command-line-tool-to-turn-txt-to.html | https://github.com/ycechungAI/cmd-ssg | https://ycechungai.github.io/cmd-ssg/ | Javascript
 | Jia Hua Zou | https://medium.com/@jhzou/cli-static-site-generator-with-node-js-release-0-1-9eac37ac96fc | https://github.com/JiaHua-Zou/Jia_SSG | https://jiahua-zou.github.io/Jia_SSG.github.io/ | Node.js |
+| Joshua Li | https://dev.to/jli/lennah-a-simple-static-site-generator-pbp | https://github.com/joshuali7536/LennahSSG | https://joshuali7536.github.io/LennahSSG/ | C++ |
