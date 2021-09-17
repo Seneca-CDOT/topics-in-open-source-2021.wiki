@@ -174,3 +174,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Thanh Cong Van | https://dev.to/tcvan0707/text-2-html-converter-4fc | https://github.com/tcvan0707/txt2html | https://tcvan0707.github.io/txt2html/ | JavaScript |
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/first-project-in-open-source-development-course-static-site-generator-7c574e295c0b | https://github.com/abatomunkuev/static_site_generator | https://abatomunkuev.github.io/static_site_generator/ | Python |
 | Irene Park | https://dev.to/irenejoeunpark/static-site-generator-3jjh | https://github.com/irenejoeunpark/ssgApplication | https://irenejoeunpark.github.io/ssg/ | Java |
+| Minsu Kim | https://dev.to/mkim219/kimchi-ssg-release-0-01-1oik | https://github.com/mkim219/kimchi-ssg | https://mkim219.github.io/kimchi-ssg/ | C# |
