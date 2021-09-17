@@ -182,3 +182,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Xiongye Jiang | https://dev.to/derekjxy/my-first-ssg-59m8 | https://github.com/DerekJxy/My-First-SSG | https://derekjxy.github.io/My-First-SSG/ | JavaScript
 | Alex Romanova | https://dev.to/sirinoks/ssgnode-nel | https://github.com/sirinoks/SSGNode | https://sirinoks.github.io/SSGNode/ | Node.js |
 | Gus McCallum | https://dev.to/gusmccallum/gas-ssg-4poe | https://github.com/gusmccallum/GAS-ssg | https://gusmccallum.github.io/ | C++ |
+| Roxanne Lee | https://medium.com/@Roxanne.Lee/release-0-1-0-b33d00a9242d | https://github.com/rclee91/SiteGen | https://rclee91.github.io/SiteGen/ | Node.js|
