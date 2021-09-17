@@ -115,4 +115,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Joshua Li | https://dev.to/jli/code-review-and-testing-with-a-classmate-14fl | https://github.com/gusmccallum/GAS-ssg | https://github.com/joshuali7536/LennahSSG | Gus McCallum
 | Minh Quan Nguyen | https://dev.to/mqnguyen/collaborating-with-others-in-open-source-n8o | https://github.com/lyu4321/jellybean | https://github.com/mqnguyen5/mini-ssg | Leyang Yu 
 |Vivian Vu | https://dev.to/vivianvu/osd600-review-ssg-code-1ffp | https://github.com/minhhang107/mh-ssg | https://github.com/hlavu/my-ssg | Minh Hang Nguyen|
-| Japneet Singh Kalra | https://dev.to/japneetsingh035/lab-01-static-site-generator-collaborations-2fbc | https://github.com/a-rokay/static-site-generator | https://github.com/japneetsingh035/ModernSSG | Ahmad Rokay
+| Japneet Singh Kalra | https://dev.to/japneetsingh035/lab-01-static-site-generator-collaborations-2fbc | https://github.com/a-rokay/static-site-generator | https://github.com/japneetsingh035/ModernSSG | Ahmad Rokay |
+| Irene Park | https://dev.to/irenejoeunpark/osd600-lab1-peer-review-for-other-code-4ih2 |https://github.com/trangntt-016/static-site-generator | https://github.com/irenejoeunpark/ssgApplication | Trang Nguyen |
