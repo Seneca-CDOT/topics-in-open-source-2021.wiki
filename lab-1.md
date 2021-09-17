@@ -131,3 +131,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Thanh Cong Van | https://dev.to/tcvan0707/my-very-first-collaboration-lab-1-54fb | https://github.com/kiennguyenchi/potato-generator | https://github.com/tcvan0707/txt2html | Chi Kien Nguyen |
 | Oliver Pham | https://dev.to/oliverpham/my-first-baby-steps-in-open-source-452 | https://github.com/TueNguyen2911/tue-1st-ssg | https://github.com/oliver-pham/silkie | Tue Nguyen |
 |Gustavo Tavares | https://dev.to/gmotgit/reviewing-someone-s-code-osd600-lab-01-3g75 | https://github.com/AndreWillomitzer/textToHTML_V2 | https://github.com/GMOTGIT/GMOT-SSG | Andre Willomitzer |
+|Jia Hua Zou | https://medium.com/@jhzou/ssg-0-1v-code-review-caa120b6bc17 | https://github.com/lmpham1/cool_ssg_generator | https://github.com/JiaHua-Zou/Jia_SSG | Le Minh Pham |
