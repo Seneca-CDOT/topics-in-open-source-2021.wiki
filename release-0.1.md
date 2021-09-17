@@ -184,3 +184,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Gus McCallum | https://dev.to/gusmccallum/gas-ssg-4poe | https://github.com/gusmccallum/GAS-ssg | https://gusmccallum.github.io/ | C++ |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/release-0-1-0-b33d00a9242d | https://github.com/rclee91/SiteGen | https://rclee91.github.io/SiteGen/ | Node.js|
 | Leyang Yu | https://dev.to/lyu4321/jellybean-a-static-site-generator-created-in-node-js-30h7 | https://github.com/lyu4321/jellybean | https://lyu4321.github.io/jellybean/ | Node.js |
+| Jun Song | https://dev.to/juuuuuuun | https://github.com/juuuuuuun/jun-ssg | https://elastic-stonebraker-3b2ad9.netlify.app/ | Node.js |
