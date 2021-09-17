@@ -157,6 +157,7 @@ When you have completed all the requirements above, please add your details to t
 | Vivian Vu | https://dev.to/vivianvu/osd600-my-first-command-line-tool-2865 | https://github.com/hlavu/my-ssg | https://hlavu.github.io/my-ssg/dist/index.html | Node.js
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/build-a-command-line-tool-that-converts-txt-to-html-3je5 | https://github.com/tuanthanh2067/cv-ssg | https://tuanthanh2067.github.io/cv-ssg/static/ | Javascript
 | Minh Quan Nguyen | https://mqnguyen.hashnode.dev/say-hello-to-mini-a-nodejs-static-site-generator | https://github.com/mqnguyen5/mini-ssg | https://mqnguyen5.github.io/mini-ssg/dist/Silver%20Blaze.html | JavaScript
+| Kunwarvir Dhillon | https://dev.to/dhillonks/cli-ssg-0-0-1-node-js-based-static-site-generator-199n | https://github.com/dhillonks/cli-ssg | https://cli-ssg.vercel.app/ | JavaScript
 | Le Minh Pham | https://medium.com/@lmpham1/cool-ssg-generator-documentation-4233d1eeb5bf | https://github.com/lmpham1/cool_ssg_generator | https://lmpham1.github.io/cool_ssg_generator-Sample/ | Python
 Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-generator-3953 | https://github.com/LuigiZaccagnini/octo | https://luigizaccagnini.github.io/octo/ | JavaScript
 | Oliver Pham | https://dev.to/oliverpham/static-site-generator-for-text-files-release-0-1-note-586d | https://github.com/oliver-pham/silkie | https://oliver-pham.github.io/silkie/dist/The%20Adventure%20of%20the%20Speckled%20Band | Python
