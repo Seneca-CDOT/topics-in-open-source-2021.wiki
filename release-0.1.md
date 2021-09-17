@@ -169,7 +169,7 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Minh Hang Nguyen | https://dev.to/minhhang107/nodejs-static-site-generator-release-0-1-oel | https://github.com/minhhang107/mh-ssg | https://minhhang107.github.io/mh-ssg/dist/Silver%20Blaze.html | Node.js |
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/static-site-generator-using-swift-223b | https://github.com/japneetsingh035/ModernSSG | https://japneetsingh035.github.io/ModernSSGO/index.html | Swift |
 | Andrew Tassone | https://dev.to/drew5494/a-simple-static-site-generator-the-great-site-generator-v0-1-5d47 | https://github.com/drew5494/the-great-site-generator | https://drew5494.github.io/the-great-site-generator/the-great-site-generator-sample.html | C++ |
-| Anatoliy Serputov | https://medium.com/@aserputov/qck-ssg-eb593782b856 | https://github.com/aserputov/final-qck-ssg | https://qck-ssg-final.vercel.app | Node.js |
+| Anatoliy Serputov | https://medium.com/@aserputov/qck-ssg-eb593782b856 | https://github.com/aserputov/qck-ssg-final | https://cli-ssg-qck-cmp74iuwg-aserputov.vercel.app | Node.js |
 |Chi Kien Nguyen| https://dev.to/kiennguyenchi/osd600-week-2-release-0-1-j37 | https://github.com/kiennguyenchi/potato-generator | https://kiennguyenchi.github.io/potato-generator/dist/Sherlock-Holmes-Selected-Stories.html | C++ |
 |Gustavo Tavares| https://dev.to/gmotgit/my-first-open-source-program-gmot-ssg-3737 | https://github.com/GMOTGIT/GMOT-SSG | https://osd600release01-gustavo.vercel.app/ | JavaScript |
 | Thanh Cong Van | https://dev.to/tcvan0707/text-2-html-converter-4fc | https://github.com/tcvan0707/txt2html | https://tcvan0707.github.io/txt2html/ | JavaScript |
