@@ -176,4 +176,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Irene Park | https://dev.to/irenejoeunpark/static-site-generator-3jjh | https://github.com/irenejoeunpark/ssgApplication | https://irenejoeunpark.github.io/ssg/ | Java |
 | Minsu Kim | https://dev.to/mkim219/kimchi-ssg-release-0-01-1oik | https://github.com/mkim219/kimchi-ssg | https://mkim219.github.io/kimchi-ssg/ | C# |
 | Reza Poursafa | https://medium.com/@rezapscodes/build-a-static-site-generator-with-commander-js-c195fe1fdbc8 | https://github.com/Reza9472/StaticSiteGenerator | https://static-site-results.vercel.app | Javascript
-| Francesco Menghi | https://dev.to/menghif/dodo-static-site-generator-v0-1-d5b | https://github.com/menghif/dodo-SSG | https://menghif.github.io/dodo-SSG/ | Javascript
+| Andre Willomitzer | https://dev.to/andrewillomitzer/texttohtml-my-first-open-source-tool-1enm | https://github.com/AndreWillomitzer/textToHTML_V2 | https://texttohtml.netlify.app/ | JavaScript(NodeJS)
