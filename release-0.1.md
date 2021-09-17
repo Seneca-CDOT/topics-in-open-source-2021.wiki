@@ -179,4 +179,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Reza Poursafa | https://medium.com/@rezapscodes/build-a-static-site-generator-with-commander-js-c195fe1fdbc8 | https://github.com/Reza9472/StaticSiteGenerator | https://static-site-results.vercel.app | Javascript
 | Andre Willomitzer | https://dev.to/andrewillomitzer/texttohtml-my-first-open-source-tool-1enm | https://github.com/AndreWillomitzer/textToHTML_V2 | https://texttohtml.netlify.app/ | JavaScript(NodeJS)
 | Francesco Menghi | https://dev.to/menghif/dodo-static-site-generator-v0-1-d5b | https://github.com/menghif/dodo-SSG | https://menghif.github.io/dodo-SSG/ | Javascript
-| Xionge Jiang | https://dev.to/derekjxy/my-first-ssg-59m8 | https://github.com/DerekJxy/My-First-SSG | https://derekjxy.github.io/My-First-SSG/ | Javascript
+| Xiongye Jiang | https://dev.to/derekjxy/my-first-ssg-59m8 | https://github.com/DerekJxy/My-First-SSG | https://derekjxy.github.io/My-First-SSG/ | Javascript
