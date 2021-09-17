@@ -14,7 +14,7 @@
 | Kevan Yang | [Kevan-Y](https://github.com/Kevan-Y) | https://dev.to/pandanoxes |
 | Tue Nguyen | [TueNguyen2911](https://github.com/TueNguyen2911) | https://dev.to/tuenguyen2911_67 |
 | Le Minh Pham | [lmpham1](https://github.com/lmpham1) |  https://medium.com/@lmpham1 |
-| Minh Quan Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://mqnguyen.hashnode.dev |
+| Minh Quan Nguyen | [mqnguyen5](https://github.com/mqnguyen5) | https://dev.to/mqnguyen |
 | Oliver Pham | [oliver-pham](https://github.com/oliver-pham) | https://dev.to/oliverpham |
 | Andre Willomitzer | [andrewillomitzer](https://github.com/andrewillomitzer) | https://dev.to/andrewillomitzer |
 | Gustavo Tavares | [GMOTGIT](https://github.com/GMOTGIT) | https://dev.to/gmotgit |
