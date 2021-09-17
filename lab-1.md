@@ -120,4 +120,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Trang Nguyen | https://tracy016.medium.com/osd600-reviewing-other-students-source-code-79fd4c219242 | https://github.com/irenejoeunpark/ssgApplication | https://github.com/trangntt-016/static-site-generator | Irene Park |
 | Francesco Menghi | https://dev.to/menghif/collaborating-via-github-2747 | https://github.com/nguyenhung15913/OSD600-SSG | https://github.com/menghif/dodo-SSG | Hung Nguyen
 | Xiongye Jiang | https://dev.to/derekjxy/working-in-open-source-554l | https://github.com/dhillonks/cli-ssg | https://github.com/DerekJxy/My-First-SSG | Kunwarvir Dhillon 
-|Chi Kien Nguyen|https://dev.to/kiennguyenchi/osd600-week-2-lab-1-5h0b|https://github.com/tcvan0707/txt2html|https://github.com/kiennguyenchi/potato-generator|Thanh Van| 
+|Chi Kien Nguyen|https://dev.to/kiennguyenchi/osd600-week-2-lab-1-5h0b|https://github.com/tcvan0707/txt2html|https://github.com/kiennguyenchi/potato-generator|Thanh Cong Van| 
