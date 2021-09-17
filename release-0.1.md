@@ -171,3 +171,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Anatoliy Serputov | https://medium.com/@aserputov/qck-ssg-eb593782b856 | https://github.com/aserputov/final-qck-ssg | https://qck-ssg-final.vercel.app | Node.js |
 |Chi Kien Nguyen| https://dev.to/kiennguyenchi/osd600-week-2-release-0-1-j37 | https://github.com/kiennguyenchi/potato-generator | https://gifted-brattain-2278d4.netlify.app/sherlock-holmes-selected-stories/sherlock-holmes-selected-stories | C++ |
 |Gustavo Tavares| https://dev.to/gmotgit/my-first-open-source-program-gmot-ssg-3737 | https://github.com/GMOTGIT/GMOT-SSG | https://osd600release01-gustavo.vercel.app/ | JavaScript |
+| Thanh Cong Van | https://dev.to/tcvan0707/text-2-html-converter-4fc | https://github.com/tcvan0707/txt2html | https://tcvan0707.github.io/txt2html/ | JavaScript |
