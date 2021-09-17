@@ -173,4 +173,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 |Gustavo Tavares| https://dev.to/gmotgit/my-first-open-source-program-gmot-ssg-3737 | https://github.com/GMOTGIT/GMOT-SSG | https://osd600release01-gustavo.vercel.app/ | JavaScript |
 | Thanh Cong Van | https://dev.to/tcvan0707/text-2-html-converter-4fc | https://github.com/tcvan0707/txt2html | https://tcvan0707.github.io/txt2html/ | JavaScript |
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/first-project-in-open-source-development-course-static-site-generator-7c574e295c0b | https://github.com/abatomunkuev/static_site_generator | https://abatomunkuev.github.io/static_site_generator/ | Python |
-| Irene Park | https://dev.to/irenejoeunpark/static-site-generator-3jjh | https://github.com/irenejoeunpark/ssgApplication | https://irenejoeunpark.github.io/ | Java |
+| Irene Park | https://dev.to/irenejoeunpark/static-site-generator-3jjh | https://github.com/irenejoeunpark/ssgApplication | https://irenejoeunpark.github.io/ssg/ | Java |
