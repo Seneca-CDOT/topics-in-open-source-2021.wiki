@@ -119,6 +119,7 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Irene Park | https://dev.to/irenejoeunpark/osd600-lab1-peer-review-for-other-code-4ih2 |https://github.com/trangntt-016/static-site-generator | https://github.com/irenejoeunpark/ssgApplication | Trang Nguyen |
 | Trang Nguyen | https://tracy016.medium.com/osd600-reviewing-other-students-source-code-79fd4c219242 | https://github.com/irenejoeunpark/ssgApplication | https://github.com/trangntt-016/static-site-generator | Irene Park |
 | Francesco Menghi | https://dev.to/menghif/collaborating-via-github-2747 | https://github.com/nguyenhung15913/OSD600-SSG | https://github.com/menghif/dodo-SSG | Hung Nguyen
+| Kunwarvir Dhillon | https://dev.to/dhillonks/open-source-collaborating-with-others-47l0 | https://github.com/DerekJxy/My-First-SSG | https://github.com/dhillonks/cli-ssg | Xiongye Jiang
 | Xiongye Jiang | https://dev.to/derekjxy/working-in-open-source-554l | https://github.com/dhillonks/cli-ssg | https://github.com/DerekJxy/My-First-SSG | Kunwarvir Dhillon 
 |Chi Kien Nguyen|https://dev.to/kiennguyenchi/osd600-week-2-lab-1-5h0b|https://github.com/tcvan0707/txt2html|https://github.com/kiennguyenchi/potato-generator|Thanh Cong Van| 
 |Tuan Thanh Tan|https://dev.to/tuanthanh2067/process-of-reviewing-my-friend-s-code-in-nodejs-d8o|https://github.com/ritikbheda/commandline-ssg|https://github.com/tuanthanh2067/cv-ssg|Ritik Bheda| 
