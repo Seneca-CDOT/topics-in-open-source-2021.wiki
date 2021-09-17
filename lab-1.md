@@ -124,4 +124,5 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 |Chi Kien Nguyen|https://dev.to/kiennguyenchi/osd600-week-2-lab-1-5h0b|https://github.com/tcvan0707/txt2html|https://github.com/kiennguyenchi/potato-generator|Thanh Cong Van| 
 |Tuan Thanh Tan|https://dev.to/tuanthanh2067/process-of-reviewing-my-friend-s-code-in-nodejs-d8o|https://github.com/ritikbheda/commandline-ssg|https://github.com/tuanthanh2067/cv-ssg|Ritik Bheda| 
 | Andre Willomitzer | https://dev.to/andrewillomitzer/the-gustavo-experiment-partners-in-open-source-4b78 | https://github.com/GMOTGIT/GMOT-SSG | https://github.com/AndreWillomitzer/textToHTML_V2 | Gustavo Tavares
-| Minsu Kim | https://dev.to/mkim219/process-and-outcomes-from-release-0-1-44e5 |https://github.com/suhhee1011/SUHHEE_SSG_OSD-release0.1 | https://github.com/mkim219/kimchi-ssg | Suhhee Kim
+| Minsu Kim | https://dev.to/mkim219/process-and-outcomes-from-release-0-1-44e5 |https://github.com/suhhee1011/SUHHEE_SSG_OSD-release0.1 | https://github.com/mkim219/kimchi-ssg | Suhhee Kim 
+| Leyang Yu | https://dev.to/lyu4321/creating-an-ssg-and-working-with-others-46h9 | https://github.com/mqnguyen5/mini-ssg | https://github.com/lyu4321/jellybean | Minh Quan Nguyen
