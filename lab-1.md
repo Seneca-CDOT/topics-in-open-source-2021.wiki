@@ -111,3 +111,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 |Kevan Yang | https://dev.to/pandanoxes/lab-1-reviewing-other-student-code-sources-5bbg | https://github.com/ycechungAI/cmd-ssg | https://github.com/Kevan-Y/text-ssg | Eugene Chung |
 |Minh Hang Nguyen | https://dev.to/minhhang107/1st-collaboration-for-open-source-o2k | https://github.com/hlavu/my-ssg | https://github.com/minhhang107/mh-ssg | Vivian Vu |
 | Hung Nguyen | https://dev.to/nguyenhung15913/lab-1-testing-fixing-and-reflection-343 | https://github.com/menghif/dodo-SSG/ | https://github.com/nguyenhung15913/OSD600-SSG | Francesco Menghi |
+|Ahmad Rokay|https://dev.to/ar/collaboration-lab-1-56di|https://github.com/japneetsingh035/ModernSSG|https://github.com/a-rokay/static-site-generator|Japneet Singh|
