@@ -121,3 +121,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Francesco Menghi | https://dev.to/menghif/collaborating-via-github-2747 | https://github.com/nguyenhung15913/OSD600-SSG | https://github.com/menghif/dodo-SSG | Hung Nguyen
 | Xiongye Jiang | https://dev.to/derekjxy/working-in-open-source-554l | https://github.com/dhillonks/cli-ssg | https://github.com/DerekJxy/My-First-SSG | Kunwarvir Dhillon 
 |Chi Kien Nguyen|https://dev.to/kiennguyenchi/osd600-week-2-lab-1-5h0b|https://github.com/tcvan0707/txt2html|https://github.com/kiennguyenchi/potato-generator|Thanh Cong Van| 
+|Tuan Thanh Tan|https://dev.to/tuanthanh2067/process-of-reviewing-my-friend-s-code-in-nodejs-d8o|https://github.com/ritikbheda/commandline-ssg|https://github.com/tuanthanh2067/cv-ssg|Ritik Bheda| 
