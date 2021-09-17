@@ -180,3 +180,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Andre Willomitzer | https://dev.to/andrewillomitzer/texttohtml-my-first-open-source-tool-1enm | https://github.com/AndreWillomitzer/textToHTML_V2 | https://texttohtml.netlify.app/ | JavaScript(NodeJS)
 | Francesco Menghi | https://dev.to/menghif/dodo-static-site-generator-v0-1-d5b | https://github.com/menghif/dodo-SSG | https://menghif.github.io/dodo-SSG/ | Javascript
 | Xiongye Jiang | https://dev.to/derekjxy/my-first-ssg-59m8 | https://github.com/DerekJxy/My-First-SSG | https://derekjxy.github.io/My-First-SSG/ | JavaScript
+| Alex Romanova | https://dev.to/sirinoks/ssgnode-nel | https://github.com/sirinoks/SSGNode | https://sirinoks.github.io/SSGNode/ | Node.js
