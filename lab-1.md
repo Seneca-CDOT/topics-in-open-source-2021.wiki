@@ -118,3 +118,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/lab-01-static-site-generator-collaborations-2fbc | https://github.com/a-rokay/static-site-generator | https://github.com/japneetsingh035/ModernSSG | Ahmad Rokay |
 | Irene Park | https://dev.to/irenejoeunpark/osd600-lab1-peer-review-for-other-code-4ih2 |https://github.com/trangntt-016/static-site-generator | https://github.com/irenejoeunpark/ssgApplication | Trang Nguyen |
 | Trang Nguyen | https://tracy016.medium.com/osd600-reviewing-other-students-source-code-79fd4c219242 | https://github.com/irenejoeunpark/ssgApplication | https://github.com/trangntt-016/static-site-generator | Irene Park |
+| Francesco Menghi | https://dev.to/menghif/collaborating-via-github-2747 | https://github.com/nguyenhung15913/OSD600-SSG | https://github.com/menghif/dodo-SSG | Hung Nguyen
