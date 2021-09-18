@@ -134,3 +134,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Jia Hua Zou | https://medium.com/@jhzou/ssg-0-1v-code-review-caa120b6bc17 | https://github.com/lmpham1/cool_ssg_generator | https://github.com/JiaHua-Zou/Jia_SSG | Le Minh Pham |
 | Le Minh Pham | https://medium.com/@lmpham1/my-first-open-source-collaboration-c94d6cbdf827 | https://github.com/JiaHua-Zou/Jia_SSG https://github.com/Yoda-Canada/Magic-SSG | https://github.com/lmpham1/cool_ssg_generator | Jia Hua Zou & Tengzhen Zhao | 
 | Gus McCallum | https://dev.to/gusmccallum/lab-1-ble | https://github.com/joshuali7536/LennahSSG | https://github.com/gusmccallum/GAS-ssg | Joshua Li|
+| Roxanne Lee | https://medium.com/@Roxanne.Lee/lab-1-853f58febdaf | https://github.com/abatomunkuev/static_site_generator | https://github.com/rclee91/SiteGen | Andrei Batomunkuev |
