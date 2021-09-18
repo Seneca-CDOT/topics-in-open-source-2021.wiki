@@ -127,7 +127,7 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Minsu Kim | https://dev.to/mkim219/process-and-outcomes-from-release-0-1-44e5 |https://github.com/suhhee1011/SUHHEE_SSG_OSD-release0.1 | https://github.com/mkim219/kimchi-ssg | Suhhee Kim 
 | Leyang Yu | https://dev.to/lyu4321/creating-an-ssg-and-working-with-others-46h9 | https://github.com/mqnguyen5/mini-ssg | https://github.com/lyu4321/jellybean | Minh Quan Nguyen
 | Anatoliy Serputov| https://medium.com/@aserputov/lab-01-for-my-osd-course-8350455afaf4 | https://github.com/MizuhoOkimoto/pajama-ssg | https://github.com/aserputov/qck-ssg-final | Mizuho Okimoto 
-| Mizuho Okimoto| https://dev.to/okimotomizuho/Open-Source:-Test-&-Review-a-Static-Site-Generator(SSG) | https://github.com/aserputov/final-qck-ssg | https://github.com/MizuhoOkimoto/pajama-ssg |Anatoliy Serputov
+| Mizuho Okimoto| https://dev.to/okimotomizuho/open-source-test-review-a-static-site-generator-ssg-1j94 | https://github.com/aserputov/final-qck-ssg | https://github.com/MizuhoOkimoto/pajama-ssg |Anatoliy Serputov
 | Thanh Cong Van | https://dev.to/tcvan0707/my-very-first-collaboration-lab-1-54fb | https://github.com/kiennguyenchi/potato-generator | https://github.com/tcvan0707/txt2html | Chi Kien Nguyen |
 | Oliver Pham | https://dev.to/oliverpham/my-first-baby-steps-in-open-source-452 | https://github.com/TueNguyen2911/tue-1st-ssg | https://github.com/oliver-pham/silkie | Tue Nguyen |
 | Gustavo Tavares | https://dev.to/gmotgit/reviewing-someone-s-code-osd600-lab-01-3g75 | https://github.com/AndreWillomitzer/textToHTML_V2 | https://github.com/GMOTGIT/GMOT-SSG | Andre Willomitzer |
