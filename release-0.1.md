@@ -192,3 +192,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-collaborating-on-projects | https://github.com/Andrewnt219/paper | https://paper-sample.vercel.app | Rust
 | Roman Rezinkin | https://dev.to/romanrezinkin/romanstaticsg-25gj | https://github.com/roman-rezinkin/RomanStaticSG | https://roman-rezinkin.github.io/RomanStaticSG/demo/ | Python
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/Qiwen-Yu/TextHTMLPress | http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas | Python
+| loran-l | TODO | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
