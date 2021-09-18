@@ -189,3 +189,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Tengzhen Zhao | https://dev.to/yodacanada/release-0-1-1l49 | https://github.com/Yoda-Canada/Magic-SSG | https://yoda-canada.github.io/Magic-SSG-Sample/ | Python |
 |Emily Phan | https://dev.to/hphan9/cli-tool-with-net-and-c-517k | https://github.com/hphan9/shinny-ssg | https://hphan9.github.io/shinny-ssg.html | C#
 |Suhhee Kim | https://dev.to/suhhee1011/suhheessgosd-release0-1-23jd | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg | https://suhhee1011.github.io/suhheeKim_OSD_release0.1_create_ssg/ | Node.js
+| Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-collaborating-on-projects | https://github.com/Andrewnt219/paper | https://paper-sample.vercel.app | Rust
