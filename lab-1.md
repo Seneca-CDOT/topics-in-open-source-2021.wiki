@@ -141,3 +141,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/new-experiences-in-open-source-15e2909cadb9 | https://github.com/rclee91/SiteGen | https://github.com/abatomunkuev/static_site_generator | Roxanne Lee |
 | Jun Song | https://dev.to/juuuuuuun/ssg-for-generating-html-2eib | https://github.com/sirinoks/SSGNode | https://github.com/juuuuuuun/jun-ssg | Alex Romanova |
 | Ritik Bheda | https://dev.to/ritikbheda/learnings-from-release-0-1-14no | https://github.com/tuanthanh2067/cv-ssg | https://github.com/ritikbheda/commandline-ssg | Tuan Thanh Tan |
+| Alex Romanova | https://dev.to/sirinoks/my-ssgnode-and-his-jun-ssg-fbl | https://github.com/juuuuuuun/jun-ssg | https://github.com/sirinoks/SSGNode | Jun Song |
