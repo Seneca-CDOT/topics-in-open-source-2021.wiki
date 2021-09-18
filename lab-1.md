@@ -139,7 +139,7 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 |Reza Poursafa| https://medium.com/@rezapscodes/code-review-osd600-6989b2f384c6 | https://github.com/AmasiaNalbandian/static-site-generator | https://github.com/Reza9472/StaticSiteGenerator | Amasia Nalbandian
 |Suhhee Kim| https://dev.to/suhhee1011/after-peer-testing-and-review--lab01-5eon |https://github.com/mkim219/kimchi-ssg | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg | Minsu Kim
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/new-experiences-in-open-source-15e2909cadb9 | https://github.com/rclee91/SiteGen | https://github.com/abatomunkuev/static_site_generator | Roxanne Lee |
-| Jun Song | https://dev.to/juuuuuuun/ssg-for-generating-html-2eib | https://github.com/sirinoks/SSGNode | https://github.com/juuuuuuun/jun-ssg | Alex Romanova |
+| Jun Song | https://dev.to/juuuuuuun/my-first-experience-co-operate-with-other-student-in-programming-2b0o | https://github.com/sirinoks/SSGNode | https://github.com/juuuuuuun/jun-ssg | Alex Romanova |
 | Ritik Bheda | https://dev.to/ritikbheda/learnings-from-release-0-1-14no | https://github.com/tuanthanh2067/cv-ssg | https://github.com/ritikbheda/commandline-ssg | Tuan Thanh Tan |
 | Alex Romanova | https://dev.to/sirinoks/my-ssgnode-and-his-jun-ssg-fbl | https://github.com/juuuuuuun/jun-ssg | https://github.com/sirinoks/SSGNode | Jun Song |
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/BeAmazedVariable/TS-SSG | https://github.com/Qiwen-Yu/TextHTMLPress | James Mai
