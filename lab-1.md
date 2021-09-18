@@ -143,3 +143,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Ritik Bheda | https://dev.to/ritikbheda/learnings-from-release-0-1-14no | https://github.com/tuanthanh2067/cv-ssg | https://github.com/ritikbheda/commandline-ssg | Tuan Thanh Tan |
 | Alex Romanova | https://dev.to/sirinoks/my-ssgnode-and-his-jun-ssg-fbl | https://github.com/juuuuuuun/jun-ssg | https://github.com/sirinoks/SSGNode | Jun Song |
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/BeAmazedVariable/TS-SSG | https://github.com/Qiwen-Yu/TextHTMLPress | James Mai
+| Tue Nguyen | https://dev.to/tuenguyen2911_67/doing-code-review-pg7 | https://github.com/oliver-pham/silkie | https://github.com/TueNguyen2911/tue-1st-ssg | Oliver Pham
