@@ -142,3 +142,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Jun Song | https://dev.to/juuuuuuun/ssg-for-generating-html-2eib | https://github.com/sirinoks/SSGNode | https://github.com/juuuuuuun/jun-ssg | Alex Romanova |
 | Ritik Bheda | https://dev.to/ritikbheda/learnings-from-release-0-1-14no | https://github.com/tuanthanh2067/cv-ssg | https://github.com/ritikbheda/commandline-ssg | Tuan Thanh Tan |
 | Alex Romanova | https://dev.to/sirinoks/my-ssgnode-and-his-jun-ssg-fbl | https://github.com/juuuuuuun/jun-ssg | https://github.com/sirinoks/SSGNode | Jun Song |
+| Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/BeAmazedVariable/TS-SSG | https://github.com/Qiwen-Yu/TextHTMLPress | James Mai
