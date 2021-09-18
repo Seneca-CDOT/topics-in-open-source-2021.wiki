@@ -194,3 +194,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/Qiwen-Yu/TextHTMLPress | http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas | Python
 | loran-l | TODO | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
 |Amasia Nalbandian | https://dev.to/amasianalbandian/release0-1-ho6 | https://github.com/AmasiaNalbandian/static-site-generator | https://generated-site.com/sample | JavaScript |
+|Antonio Bennett| https://dev.to/antoniobennett/rust-static-site-generator-rssg-release-0-1-0-3o9e | https://github.com/Antonio-Bennett/rssg| https://antonio-bennett.github.io/ | Rust|
