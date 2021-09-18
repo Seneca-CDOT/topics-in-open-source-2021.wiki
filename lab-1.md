@@ -137,3 +137,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/lab-1-853f58febdaf | https://github.com/abatomunkuev/static_site_generator | https://github.com/rclee91/SiteGen | Andrei Batomunkuev |
 | Tengzhen Zhao | https://dev.to/yodacanada/review-lab-1-4fog | https://github.com/lmpham1/cool_ssg_generator | https://github.com/Yoda-Canada/Magic-SSG | Le Minh Pham |
 |Reza Poursafa| https://medium.com/@rezapscodes/code-review-osd600-6989b2f384c6 | https://github.com/AmasiaNalbandian/static-site-generator | https://github.com/Reza9472/StaticSiteGenerator | Amasia Nalbandian
+|Suhhee Kim| https://dev.to/suhhee1011/after-peer-testing-and-review--lab01-5eon |https://github.com/mkim219/kimchi-ssg | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg | Minsu Kim
