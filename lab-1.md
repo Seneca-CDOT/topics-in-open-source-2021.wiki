@@ -147,4 +147,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Emily Phan | https://dev.to/hphan9/work-together-in-open-source-project-3kek | https://github.com/dbelokon/glazed-donut | https://github.com/hphan9/shinny-ssg | Diana
 | Luigi Zaccagnini | https://dev.to/luigizaccagnini/contributing-to-the-open-source-community-fp7 | https://github.com/drew5494/the-great-site-generator | https://github.com/LuigiZaccagnini/octo | Andrew Tassone
 | Amasia Nalbandian|https://dev.to/amasianalbandian/reviews-issues-and-tissues-kdj | https://github.com/AmasiaNalbandian/StaticSiteGenerator | https://github.com/AmasiaNalbandian/static-site-generator | Reza Poursafa |
-| loran-l| TODO | https://github.com/AmasiaNalbandian/StaticSiteGenerator |https://github.com/TristanT-dev/txt-to-html-converter  | Tristan Taylor |
+| loran-l| TODO |https://github.com/TristanT-dev/txt-to-html-converter| https://github.com/AmasiaNalbandian/StaticSiteGenerator   | Tristan Taylor |
