@@ -146,3 +146,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/doing-code-review-pg7 | https://github.com/oliver-pham/silkie | https://github.com/TueNguyen2911/tue-1st-ssg | Oliver Pham
 | Emily Phan | https://dev.to/hphan9/work-together-in-open-source-project-3kek | https://github.com/dbelokon/glazed-donut | https://github.com/hphan9/shinny-ssg | Diana
 | Luigi Zaccagnini | https://dev.to/luigizaccagnini/contributing-to-the-open-source-community-fp7 | https://github.com/drew5494/the-great-site-generator | https://github.com/LuigiZaccagnini/octo | Andrew Tassone
+| Amasia Nalbandian|https://dev.to/amasianalbandian/reviews-issues-and-tissues-kdj | https://github.com/AmasiaNalbandian/StaticSiteGenerator | https://github.com/AmasiaNalbandian/static-site-generator | Reza Poursafa |
