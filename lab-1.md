@@ -150,4 +150,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | loran-l| TODO |https://github.com/TristanT-dev/txt-to-html-converter| https://github.com/AmasiaNalbandian/StaticSiteGenerator   | Tristan Taylor |
 |Diana Belokon| https://dev.to/belokond/breaking-code-and-letting-others-break-my-code-3c4c | https://github.com/hphan9/shinny-ssg | https://github.com/dbelokon/glazed-donut | Emily Phan |
 | Gerardo Enrique Arriaga Rendon | https://dev.to/jerryhue/participating-in-open-source-4cn6 | https://github.com/DukeManh/OSD_SSG | https://github.com/JerryHue/yassgy | 
-James Mai | https://dev.to/beamazedvariable/surviving-week-2-mix-feeling-4eej | https://github.com/BeAmazedVariable/TS-SSG | https://github.com/BeAmazedVariable/TextHTMLPress
+James Mai | https://dev.to/beamazedvariable/surviving-week-2-mix-feeling-4eej | https://github.com/BeAmazedVariable/TS-SSG | https://github.com/BeAmazedVariable/TextHTMLPress | Qiwen Yu
