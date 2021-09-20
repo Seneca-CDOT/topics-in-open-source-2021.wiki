@@ -30,6 +30,8 @@ You will make two changes to your partner's repo:
 1. Modify the file handling so that it supports both `.txt` files as well as `.md` (i.e., Markdown files).  If the file extension is `.txt`, process the file exactly the same way it is done now (i.e., no changes).  However, if the file extension is `.md`, add some extra processing (a new function, another class, a new module, etc. as makes sense) to parse one aspect of Markdown into HTML.
 2. Choose at least **one** of the Markdown syntax features for [Italics, Bold, Heading 1, Heading 2, or a Link](https://commonmark.org/help/) and implement it.
 
+NOTE: please hand-code your Markdown support vs. adding an existing open source Markdown parser, library, or framework.
+
 ## Step 3. File an Issue
 
 Search through the existing Issues to make sure no one has filed an Issue for Markdown support yet.  If there is one already, move on to another project repo.  If there isn't, file an **Issue** to add Markdown support.  Describe what you want to do, and mention that you'd like to work on this.  Give enough information for the project owner to understand what you plan on doing, and give feedback about how they want it done.
