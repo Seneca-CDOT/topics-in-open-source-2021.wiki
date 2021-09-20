@@ -202,11 +202,11 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 # Python Club:
 | Name          | Blog Post (URL)            | GitHub Repo (URL)                    | Link to Sample Site               |Language    |
 |---------------|----------------------------|--------------------------------------|-----------------------------------|------------|  
-|Ahmad Rokay    | https://dev.to/ar/python-static-site-generator-release-0-1-3hk0 | https://github.com/a-rokay/static-site-generator | https://a-rokay.github.io/release-01/ | Python |
-| Le Minh Pham | https://medium.com/@lmpham1/cool-ssg-generator-documentation-4233d1eeb5bf | https://github.com/lmpham1/cool_ssg_generator | https://lmpham1.github.io/cool_ssg_generator-Sample/ | Python
-| Oliver Pham | https://dev.to/oliverpham/static-site-generator-for-text-files-release-0-1-note-586d | https://github.com/oliver-pham/silkie | https://oliver-pham.github.io/silkie/dist/The%20Adventure%20of%20the%20Speckled%20Band | Python
-| Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/first-project-in-open-source-development-course-static-site-generator-7c574e295c0b | https://github.com/abatomunkuev/static_site_generator | https://abatomunkuev.github.io/static_site_generator/ | Python |
-| Tengzhen Zhao | https://dev.to/yodacanada/release-0-1-1l49 | https://github.com/Yoda-Canada/Magic-SSG | https://yoda-canada.github.io/Magic-SSG-Sample/ | Python |
-| Roman Rezinkin | https://dev.to/romanrezinkin/romanstaticsg-25gj | https://github.com/roman-rezinkin/RomanStaticSG | https://roman-rezinkin.github.io/RomanStaticSG/demo/ | Python
-| Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/Qiwen-Yu/TextHTMLPress | http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas | Python
-| loran-l | TODO | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
+|Ahmad Rokay    | [link](https://github.com/Seneca-CDOT/topics-in-open-source-2021/wiki/release-0.1)| [link](https://github.com/a-rokay/static-site-generator) | [link](https://a-rokay.github.io/release-01/) | Python |
+| Le Minh Pham | [link](https://medium.com/@lmpham1/cool-ssg-generator-documentation-4233d1eeb5bf) | [link](https://github.com/lmpham1/cool_ssg_generator) | [link](https://lmpham1.github.io/cool_ssg_generator-Sample/) | Python
+| Oliver Pham | [link](https://dev.to/oliverpham/static-site-generator-for-text-files-release-0-1-note-586d) | [link](https://github.com/oliver-pham/silkie) | [link](https://oliver-pham.github.io/silkie/dist/The%20Adventure%20of%20the%20Speckled%20Band) | Python
+| Andrei Batomunkuev | [link](https://medium.com/@andreibatomunkuev/first-project-in-open-source-development-course-static-site-generator-7c574e295c0b) | [link](https://github.com/abatomunkuev/static_site_generator) | [link](https://abatomunkuev.github.io/static_site_generator/) | Python |
+| Tengzhen Zhao | [link](https://dev.to/yodacanada/release-0-1-1l49) | [link](https://github.com/Yoda-Canada/Magic-SSG) | [link](https://yoda-canada.github.io/Magic-SSG-Sample/) | Python |
+| Roman Rezinkin | [link](https://dev.to/romanrezinkin/romanstaticsg-25gj) | [link](https://github.com/roman-rezinkin/RomanStaticSG) | [link](https://roman-rezinkin.github.io/RomanStaticSG/demo/) | Python
+| Qiwen Yu | [link](https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8) | [link](https://github.com/Qiwen-Yu/TextHTMLPress) | [link](http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas) | Python
+| loran-l | TODO | [link](https://github.com/Loran-l/txt-to-html-converter) | TODO | Python
