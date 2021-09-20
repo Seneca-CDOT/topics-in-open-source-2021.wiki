@@ -19,7 +19,7 @@ This week we are going to practice contributing and submitting pull requests to 
 
 ## Step 1. Pick a Project
 
-Pick another student's SSG project from the [Release 0.1 Submissions list](https://github.com/Seneca-CDOT/topics-in-open-source-2021/wiki/release-0.1#submission).  You can work on any project other than your own.  Talk to the project owner before you begin and make sure no one else is working on this repo (one student per repo for this lab, please). 
+Pick another student's SSG project from the [Release 0.1 Submissions list](https://github.com/Seneca-CDOT/topics-in-open-source-2021/wiki/release-0.1#submission).  You can work on any project other than your own.  Make sure no one else is working on this repo (one student per repo for this lab, please). 
 
 ## Step 2. Pick a Markdown Feature to Add
 
