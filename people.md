@@ -55,3 +55,4 @@
 | Amasia Nalbandian | [AmasiaNalbandian](https://github.com/AmasiaNalbandian) | https://dev.to/amasianalbandian |
 | Tristan Taylor | [TristanT-dev](https://github.com/TristanT-dev) | https://dev.to/tristantdev |
 | Sangkeun (Steve) Kim | [blademeld](https://github.com/blademeld) | https://dev.to/arbiternal |
+| Daniel Derich | [dderich](https://github.com/dderich) | https://dev.to/dderich |
