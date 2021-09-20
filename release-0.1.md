@@ -200,6 +200,8 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | James Mai | https://dev.to/beamazedvariable/release-0-0-1-should-have-start-things-earlier-ade | https://github.com/BeAmazedVariable/TS-SSG | https://beamazedvariable.github.io/TS-SSG/ | Typescript
 
 # Python Club:
+| Name          | Blog Post (URL)            | GitHub Repo (URL)                    | Link to Sample Site               |Language    |
+|---------------|----------------------------|--------------------------------------|-----------------------------------|------------|  
 |Ahmad Rokay    | https://dev.to/ar/python-static-site-generator-release-0-1-3hk0 | https://github.com/a-rokay/static-site-generator | https://a-rokay.github.io/release-01/ | Python |
 | Le Minh Pham | https://medium.com/@lmpham1/cool-ssg-generator-documentation-4233d1eeb5bf | https://github.com/lmpham1/cool_ssg_generator | https://lmpham1.github.io/cool_ssg_generator-Sample/ | Python
 | Oliver Pham | https://dev.to/oliverpham/static-site-generator-for-text-files-release-0-1-note-586d | https://github.com/oliver-pham/silkie | https://oliver-pham.github.io/silkie/dist/The%20Adventure%20of%20the%20Speckled%20Band | Python
