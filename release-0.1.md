@@ -165,6 +165,7 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/built-command-line-tool-to-turn-txt-to.html | https://github.com/ycechungAI/cmd-ssg | https://ycechungai.github.io/cmd-ssg/ | Javascript
 | Jia Hua Zou | https://medium.com/@jhzou/cli-static-site-generator-with-node-js-release-0-1-9eac37ac96fc | https://github.com/JiaHua-Zou/Jia_SSG | https://jiahua-zou.github.io/Jia_SSG.github.io/ | Node.js |
 | Joshua Li | https://dev.to/jli/lennah-a-simple-static-site-generator-pbp | https://github.com/joshuali7536/LennahSSG | https://joshuali7536.github.io/LennahSSG/ | C++ |
+| Jiyun Jung | https://dev.to/jjung99/my-first-open-source-project-with-ssg-3g0g | https://github.com/jjung99/a1-ssg.git |  | Javascript |
 | Hung Nguyen | https://dev.to/nguyenhung15913/osd600-static-site-generator-release-0-1-5a5d | https://github.com/nguyenhung15913/OSD600-SSG | https://nguyenhung15913.github.io/generatedhtml/ | JavaScript |
 | Minh Hang Nguyen | https://dev.to/minhhang107/nodejs-static-site-generator-release-0-1-oel | https://github.com/minhhang107/mh-ssg | https://minhhang107.github.io/mh-ssg/dist/Silver%20Blaze.html | Node.js |
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/static-site-generator-using-swift-223b | https://github.com/japneetsingh035/ModernSSG | https://japneetsingh035.github.io/ModernSSGO/index.html | Swift |
