@@ -194,7 +194,7 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Roman Rezinkin | https://dev.to/romanrezinkin/romanstaticsg-25gj | https://github.com/roman-rezinkin/RomanStaticSG | https://roman-rezinkin.github.io/RomanStaticSG/demo/ | Python
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/Qiwen-Yu/TextHTMLPress | http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas | Python
 | loran-l | TODO | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
-|Amasia Nalbandian | https://dev.to/amasianalbandian/release0-1-ho6 | https://github.com/AmasiaNalbandian/static-site-generator | https://generated-site.com/sample | JavaScript |
+|Amasia Nalbandian | https://dev.to/amasianalbandian/release0-1-ho6 | https://github.com/AmasiaNalbandian/static-site-generator | https://amasianalbandian.github.io/static-site-generator/ | JavaScript |
 |Antonio Bennett| https://dev.to/antoniobennett/rust-static-site-generator-rssg-release-0-1-0-3o9e | https://github.com/Antonio-Bennett/rssg| https://antonio-bennett.github.io/ | Rust|
 | Diana Belokon | https://dev.to/belokond/glazed-donut-release-0-1-22nc | https://github.com/dbelokon/glazed-donut | https://dbelokon.github.io/ | C# |
 | Gerardo Enrique Arriaga Rendon | https://dev.to/jerryhue/yassgy-release-0-1-1fok | https://github.com/JerryHue/yassgy | https://jerryhue.github.io/ | Rust |
