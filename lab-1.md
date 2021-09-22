@@ -152,3 +152,4 @@ NOTE: in order to edit this wiki, you must accept the GitHub invitation you were
 | Gerardo Enrique Arriaga Rendon | https://dev.to/jerryhue/participating-in-open-source-4cn6 | https://github.com/DukeManh/OSD_SSG | https://github.com/JerryHue/yassgy | 
 James Mai | https://dev.to/beamazedvariable/surviving-week-2-mix-feeling-4eej | https://github.com/BeAmazedVariable/TS-SSG | https://github.com/BeAmazedVariable/TextHTMLPress | Qiwen Yu
 | Duc Bui Manh |https://medium.com/@manhducdkcb/code-review-time-718870f0ca6c| https://github.com/JerryHue/yassgy | https://github.com/DukeManh/OSD_SSG| Gerardo Enrique Arriaga Rendon
+| Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-collaborating-on-projects | https://github.com/Antonio-Bennett/rssg | https://github.com/Andrewnt219/paper | Antonio Bennett
