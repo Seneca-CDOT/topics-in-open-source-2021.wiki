@@ -149,3 +149,4 @@ When you have completed all the requirements above, please add your details to t
 | Jiyun Jung | https://dev.to/jjung99/my-first-contribution-1jp4 | https://github.com/DerekJxy/My-First-SSG/pull/20 | https://github.com/jjung99/a1-ssg/pull/3 |
 | Gustavo Tavares | [My First Collaboration!](https://dev.to/gmotgit/my-first-collaboration-nn1) | [Jellybean, PR11](https://github.com/lyu4321/jellybean/pull/11) | [GMOT-SSG, PR11](https://github.com/GMOTGIT/GMOT-SSG/pull/11) |
 | Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-2-blog-13j7 | https://github.com/Antonio-Bennett/rssg/pull/9 | https://github.com/roman-rezinkin/RomanStaticSG/pull/14 |
+| Hung Nguyen | https://dev.to/nguyenhung15913/new-open-source-contribution-9k9 | https://github.com/LuigiZaccagnini/octo/pull/8 | https://github.com/nguyenhung15913/OSD600-SSG/pull/11 |
