@@ -134,4 +134,4 @@ When you have completed all the requirements above, please add your details to t
 | Trang Nguyen | https://tracy016.medium.com/osd600-working-with-other-students-source-code-4bf012378ca1 | https://github.com/irenejoeunpark/ssgApplication/pull/11 | |
 | Oliver Pham | https://dev.to/oliverpham/3-things-i-learned-from-contributing-to-open-source-3lma | https://github.com/ycechungAI/cmd-ssg/pull/25 | https://github.com/oliver-pham/silkie/pull/12 |
 | Andre Willomitzer | https://dev.to/andrewillomitzer/my-first-experience-with-pull-requests-and-merging-40eo | https://github.com/BeAmazedVariable/TS-SSG/pull/8 | https://github.com/AndreWillomitzer/textToHTML_V2/pull/9
-|Gus McCallum |https://dev.to/gusmccallum/collab-bro-1fa3 |https://github.com/joshuali7536/LennahSSG/pull/9|
+|Gus McCallum |https://dev.to/gusmccallum/collab-bro-1fa3 |https://github.com/joshuali7536/LennahSSG/pull/9|https://github.com/gusmccallum/GAS-ssg/pull/16|
