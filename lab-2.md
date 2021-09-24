@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 |Gus McCallum |https://dev.to/gusmccallum/collab-bro-1fa3 |https://github.com/joshuali7536/LennahSSG/pull/9|https://github.com/gusmccallum/GAS-ssg/pull/16|
 |Luigi Zaccagnini |https://dev.to/luigizaccagnini/contributing-to-open-source-with-adding-features-j90|https://github.com/drew5494/the-great-site-generator/pull/11| https://github.com/LuigiZaccagnini/octo/pull/8 |
 | Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-pull-request | https://github.com/hphan9/shinny-ssg/pull/7 |
+| Vivian Vu | https://dev.to/vivianvu/osd600-contributing-to-other-repo-ilk | https://github.com/mqnguyen5/mini-ssg/pull/9 | https://github.com/hlavu/my-ssg/pull/14 |
