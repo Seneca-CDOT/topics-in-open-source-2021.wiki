@@ -131,6 +131,7 @@ When you have completed all the requirements above, please add your details to t
 | James Mai | https://dev.to/beamazedvariable/week-3-getting-comfort-and-a-bit-exciting-about-open-source-459p | https://github.com/AndreWillomitzer/textToHTML_V2/pull/9 | https://github.com/BeAmazedVariable/TS-SSG/pull/9 |
 | Thanh Cong Van | https://dev.to/tcvan0707/first-experience-with-pull-request-p3o | https://github.com/kiennguyenchi/potato-generator/pull/3 | https://github.com/tcvan0707/txt2html/pull/8 |
 | Minh Hang Nguyen | https://dev.to/minhhang107/collaboration-and-pull-requests-1o8p | https://github.com/tuanthanh2067/cv-ssg/pull/16 | https://github.com/minhhang107/mh-ssg/pull/7 |
+| Kunwarvir Dhillon | https://dev.to/dhillonks/contributing-code-to-open-source-repositories-1cm9 | https://github.com/ritikbheda/commandline-ssg/pull/9 | https://github.com/dhillonks/cli-ssg/pull/10 |
 | Trang Nguyen | https://tracy016.medium.com/osd600-working-with-other-students-source-code-4bf012378ca1 | https://github.com/irenejoeunpark/ssgApplication/pull/11 | |
 | Oliver Pham | https://dev.to/oliverpham/3-things-i-learned-from-contributing-to-open-source-3lma | https://github.com/ycechungAI/cmd-ssg/pull/25 | https://github.com/oliver-pham/silkie/pull/12 |
 | Andre Willomitzer | https://dev.to/andrewillomitzer/my-first-experience-with-pull-requests-and-merging-40eo | https://github.com/BeAmazedVariable/TS-SSG/pull/8 | https://github.com/AndreWillomitzer/textToHTML_V2/pull/9
