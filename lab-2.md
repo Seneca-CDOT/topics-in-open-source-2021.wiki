@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Cong Van | https://dev.to/tcvan0707/first-experience-with-pull-request-p3o | https://github.com/kiennguyenchi/potato-generator/pull/3 | https://github.com/tcvan0707/txt2html/pull/8 |
 | Minh Hang Nguyen | https://dev.to/minhhang107/collaboration-and-pull-requests-1o8p | https://github.com/tuanthanh2067/cv-ssg/pull/16 | https://github.com/minhhang107/mh-ssg/pull/7 |
 | Trang Nguyen | https://tracy016.medium.com/osd600-working-with-other-students-source-code-4bf012378ca1 | https://github.com/irenejoeunpark/ssgApplication/pull/11 | |
+| Oliver Pham | https://dev.to/oliverpham/3-things-i-learned-from-contributing-to-open-source-3lma | https://github.com/ycechungAI/cmd-ssg/pull/25 | https://github.com/oliver-pham/silkie/pull/12 |
