@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Vivian Vu | https://dev.to/vivianvu/osd600-contributing-to-other-repo-ilk | https://github.com/mqnguyen5/mini-ssg/pull/9 | https://github.com/hlavu/my-ssg/pull/14 |
 | Kevan Yang | https://dev.to/pandanoxes/lab-2-create-issue-and-pull-requests-4gkp | https://github.com/DukeManh/OSD_SSG/pull/9 | https://github.com/Kevan-Y/text-ssg/pull/16 |
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/osd600-lab-2-sharing-and-forking.html | https://github.com/oliver-pham/silkie/pull/12 | https://github.com/ycechungAI/cmd-ssg/pull/25 |
+| Leyang Yu | https://dev.to/lyu4321/working-with-others-part-2-pull-requests-4o4m | https://github.com/GMOTGIT/GMOT-SSG/pull/11 | https://github.com/lyu4321/jellybean/pull/11 |
