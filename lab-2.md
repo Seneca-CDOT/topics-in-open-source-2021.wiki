@@ -130,3 +130,4 @@ When you have completed all the requirements above, please add your details to t
 | Chi Kien Nguyen | https://dev.to/kiennguyenchi/osd600-week-3-lab-2-2191 | https://github.com/tcvan0707/txt2html/pull/8 | https://github.com/kiennguyenchi/potato-generator/pull/4 |
 | James Mai | https://dev.to/beamazedvariable/week-3-getting-comfort-and-a-bit-exciting-about-open-source-459p | https://github.com/AndreWillomitzer/textToHTML_V2/pull/9 | https://github.com/BeAmazedVariable/TS-SSG/pull/9 |
 | Thanh Cong Van | https://dev.to/tcvan0707/first-experience-with-pull-request-p3o | https://github.com/kiennguyenchi/potato-generator/pull/3 | https://github.com/tcvan0707/txt2html/pull/8 |
+| Minh Hang Nguyen | https://dev.to/minhhang107/collaboration-and-pull-requests-1o8p | https://github.com/tuanthanh2067/cv-ssg/pull/16 | https://github.com/minhhang107/mh-ssg/pull/7 |
