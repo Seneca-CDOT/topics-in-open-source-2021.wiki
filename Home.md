@@ -19,3 +19,4 @@ Our [[community is made up of these amazing people|people]].
 ## Releases
 
 1. [[Release 0.1|release-0.1]]
+1. [[Release 0.2|release-0.2]]
