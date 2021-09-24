@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 |Example Name   | [Post Name](https://example.com/blog/1) | [Tool Name, PR6](https://github.com/example/tool-name/pulls/6) | [Tool Name, PR8](https://github.com/example2/another-tool-name/pulls/8) |
 | Minh Quan Nguyen | https://dev.to/mqnguyen/getting-started-with-pull-requests-27j6 | https://github.com/hlavu/my-ssg/pull/14 | https://github.com/mqnguyen5/mini-ssg/pull/9 |
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/collaborating-with-other-developers-on-github-3242 | https://github.com/sirinoks/SSGNode/pull/18 | https://github.com/japneetsingh035/ModernSSG/pull/12
+| Tuan Thanh Tan | https://dev.to/tuanthanh2067/issues-and-pull-requests-on-a-static-site-generator-written-in-javascript-182o | https://github.com/minhhang107/mh-ssg/pull/7 | https://github.com/tuanthanh2067/cv-ssg/pull/16
