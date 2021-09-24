@@ -146,3 +146,4 @@ When you have completed all the requirements above, please add your details to t
 | Jiyun Jung | https://dev.to/jjung99/my-first-contribution-1jp4 |  |  |
 | Xiongye Jiang | https://dev.to/derekjxy/contributing-to-github-repository-54li | https://github.com/jjung99/a1-ssg/pull/3 | https://github.com/DerekJxy/My-First-SSG/pull/20 |
 | Minsu Kim | https://dev.to/mkim219/working-with-other-project-388o | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/pull/19 | https://github.com/mkim219/kimchi-ssg/pull/9 |
+| Anatoliy Serputov | https://medium.com/@aserputov/three-things-i-learned-doing-my-lab-2-for-open-source-course-ab3acd9489b9 | https://github.com/MizuhoOkimoto/pajama-ssg/pull/15 | https://github.com/aserputov/qck-ssg-final/pull/6 |
