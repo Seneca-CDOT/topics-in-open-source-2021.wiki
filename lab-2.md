@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/collaborating-with-other-developers-on-github-3242 | https://github.com/sirinoks/SSGNode/pull/18 | https://github.com/japneetsingh035/ModernSSG/pull/12
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/issues-and-pull-requests-on-a-static-site-generator-written-in-javascript-182o | https://github.com/minhhang107/mh-ssg/pull/7 | https://github.com/tuanthanh2067/cv-ssg/pull/16
 | Ahmad Rokay | https://dev.to/ar/lab-2-284l | https://github.com/lmpham1/cool_ssg_generator/pull/11 | https://github.com/a-rokay/static-site-generator/pull/6
+| Chi Kien Nguyen | https://dev.to/kiennguyenchi/osd600-week-3-lab-2-2191 | https://github.com/tcvan0707/txt2html/pull/8 | https://github.com/kiennguyenchi/potato-generator/pull/4 |
