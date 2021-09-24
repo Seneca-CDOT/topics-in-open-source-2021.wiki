@@ -147,4 +147,5 @@ When you have completed all the requirements above, please add your details to t
 | Minsu Kim | https://dev.to/mkim219/working-with-other-project-388o | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/pull/19 | https://github.com/mkim219/kimchi-ssg/pull/9 |
 | Anatoliy Serputov | https://medium.com/@aserputov/three-things-i-learned-doing-my-lab-2-for-open-source-course-ab3acd9489b9 | https://github.com/MizuhoOkimoto/pajama-ssg/pull/15 | https://github.com/aserputov/qck-ssg-final/pull/6 |
 | Jiyun Jung | https://dev.to/jjung99/my-first-contribution-1jp4 | https://github.com/DerekJxy/My-First-SSG/pull/20 | https://github.com/jjung99/a1-ssg/pull/3 |
-|Gustavo Tavares | [My First Collaboration!](https://dev.to/gmotgit/my-first-collaboration-nn1) | [Jellybean, PR11](https://github.com/lyu4321/jellybean/pull/11) | [GMOT-SSG, PR11](https://github.com/GMOTGIT/GMOT-SSG/pull/11) |
+| Gustavo Tavares | [My First Collaboration!](https://dev.to/gmotgit/my-first-collaboration-nn1) | [Jellybean, PR11](https://github.com/lyu4321/jellybean/pull/11) | [GMOT-SSG, PR11](https://github.com/GMOTGIT/GMOT-SSG/pull/11) |
+| Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-2-blog-13j7 | https://github.com/Antonio-Bennett/rssg/pull/9 | https://github.com/roman-rezinkin/RomanStaticSG/pull/14 |
