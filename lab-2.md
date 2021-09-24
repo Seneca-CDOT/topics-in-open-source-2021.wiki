@@ -144,3 +144,4 @@ When you have completed all the requirements above, please add your details to t
 | Leyang Yu | https://dev.to/lyu4321/working-with-others-part-2-pull-requests-4o4m | https://github.com/GMOTGIT/GMOT-SSG/pull/11 | https://github.com/lyu4321/jellybean/pull/11 |
 | Le Minh Pham | https://medium.com/@lmpham1/my-first-open-source-contribution-3ff418764df8 | https://github.com/a-rokay/static-site-generator/pull/6 | https://github.com/lmpham1/cool_ssg_generator/pull/11 |
 | Xiongye Jiang | https://dev.to/derekjxy/contributing-to-github-repository-54li | https://github.com/jjung99/a1-ssg/pull/3 | https://github.com/DerekJxy/My-First-SSG/pull/20 |
+| Minsu Kim | https://dev.to/mkim219/working-with-other-project-388o | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/pull/19 | https://github.com/mkim219/kimchi-ssg/pull/11 |
