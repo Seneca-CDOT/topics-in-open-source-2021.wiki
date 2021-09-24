@@ -143,3 +143,4 @@ When you have completed all the requirements above, please add your details to t
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/09/osd600-lab-2-sharing-and-forking.html | https://github.com/oliver-pham/silkie/pull/12 | https://github.com/ycechungAI/cmd-ssg/pull/25 |
 | Leyang Yu | https://dev.to/lyu4321/working-with-others-part-2-pull-requests-4o4m | https://github.com/GMOTGIT/GMOT-SSG/pull/11 | https://github.com/lyu4321/jellybean/pull/11 |
 | Le Minh Pham | https://medium.com/@lmpham1/my-first-open-source-contribution-3ff418764df8 | https://github.com/a-rokay/static-site-generator/pull/6 | https://github.com/lmpham1/cool_ssg_generator/pull/11 |
+| Xiongye Jiang | https://dev.to/derekjxy/contributing-to-github-repository-54li | https://github.com/jjung99/a1-ssg/pull/2 | https://github.com/DerekJxy/My-First-SSG/pull/20 |
