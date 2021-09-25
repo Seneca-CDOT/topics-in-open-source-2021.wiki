@@ -163,3 +163,4 @@ When you have completed all the requirements above, please add your details to t
 | Ritik Bheda | https://dev.to/ritikbheda/contributing-to-others-repo-4b56 | https://github.com/dhillonks/cli-ssg/pull/10 | https://github.com/ritikbheda/commandline-ssg/pull/9 |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/first-pull-requests-69b6add696b5 | https://github.com/abatomunkuev/static_site_generator/pull/9 | https://github.com/rclee91/SiteGen/pull/10 |
 | Suhhee Kim | https://dev.to/suhhee1011/pull-request-to-other-s-repository-2bhe | https://github.com/mkim219/kimchi-ssg/pull/9 | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/pull/19
+| Diana Belokon | https://dev.to/belokond/i-ve-got-a-cute-pr-3ai7 | https://github.com/irenejoeunpark/ssgApplication/pull/13 | https://github.com/dbelokon/glazed-donut/pull/7 |
