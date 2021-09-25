@@ -168,3 +168,4 @@ When you have completed all the requirements above, please add your details to t
 | Jun Song | https://dev.to/juuuuuuun/osd600-week3-lab2-4gmp | https://github.com/JiaHua-Zou/Jia_SSG/pull/14 | https://github.com/juuuuuuun/jun-ssg/pull/11 |
 | Qiwen Yu | https://dev.to/qiwenyu/experience-on-contributing-to-a-github-project-mk5 | https://github.com/roman-rezinkin/RomanStaticSG/pull/17 |
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/open-source-development-becoming-familiar-with-pull-requests-b5159cdfddef | https://github.com/rclee91/SiteGen/pull/10 | https://github.com/abatomunkuev/static_site_generator/pull/9 |
+| Gerardo Enrique Arriaga Rendon | [Writing My First Pull Request](https://dev.to/jerryhue/writing-my-first-pull-request-phm) | [`Markdown support for <h1> to <h6>`](https://github.com/Andrewnt219/paper/pull/28) | N/A |
