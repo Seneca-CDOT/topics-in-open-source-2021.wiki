@@ -169,3 +169,4 @@ When you have completed all the requirements above, please add your details to t
 | Qiwen Yu | https://dev.to/qiwenyu/experience-on-contributing-to-a-github-project-mk5 | https://github.com/roman-rezinkin/RomanStaticSG/pull/17 |
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/open-source-development-becoming-familiar-with-pull-requests-b5159cdfddef | https://github.com/rclee91/SiteGen/pull/10 | https://github.com/abatomunkuev/static_site_generator/pull/9 |
 | Gerardo Enrique Arriaga Rendon | [Writing My First Pull Request](https://dev.to/jerryhue/writing-my-first-pull-request-phm) | [`Markdown support for <h1> to <h6>`](https://github.com/Andrewnt219/paper/pull/28) | N/A |
+| Alex Romanova | [Wdym Swift is for apple???](https://dev.to/sirinoks/wdym-swift-is-for-apple-4ldn) | [ModernSSG, PR12](https://github.com/japneetsingh035/ModernSSG/pull/12) | [SSGNode, PR18](https://github.com/sirinoks/SSGNode/pull/18) |
