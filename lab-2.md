@@ -162,3 +162,4 @@ When you have completed all the requirements above, please add your details to t
 | Emily Phan | https://dev.to/hphan9/first-pull-request-59ll | https://github.com/nguyenhung15913/OSD600-SSG/pull/11 | https://github.com/hphan9/shinny-ssg/pull/7 |
 | Ritik Bheda | https://dev.to/ritikbheda/contributing-to-others-repo-4b56 | https://github.com/dhillonks/cli-ssg/pull/10 | https://github.com/ritikbheda/commandline-ssg/pull/9 |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/first-pull-requests-69b6add696b5 | https://github.com/abatomunkuev/static_site_generator/pull/9 | https://github.com/rclee91/SiteGen/pull/10 |
+| Suhhee Kim | https://dev.to/suhhee1011/pull-request-to-other-s-repository-2bhe | https://github.com/mkim219/kimchi-ssg/pull/9 | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/pull/19
