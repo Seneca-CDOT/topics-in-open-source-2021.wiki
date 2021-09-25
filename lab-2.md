@@ -165,4 +165,5 @@ When you have completed all the requirements above, please add your details to t
 | Suhhee Kim | https://dev.to/suhhee1011/pull-request-to-other-s-repository-2bhe | https://github.com/mkim219/kimchi-ssg/pull/9 | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/pull/19
 | Diana Belokon | https://dev.to/belokond/i-ve-got-a-cute-pr-3ai7 | https://github.com/irenejoeunpark/ssgApplication/pull/13 | https://github.com/dbelokon/glazed-donut/pull/7 |
 | Mizuho Okimoto | https://dev.to/okimotomizuho/open-source-my-first-pull-request-1356 | https://github.com/aserputov/qck-ssg-final/pull/6 | https://github.com/MizuhoOkimoto/pajama-ssg/pull/15 |
+| Jun Song | https://dev.to/juuuuuuun/osd600-week3-lab2-4gmp | https://github.com/JiaHua-Zou/Jia_SSG/pull/14 | https://github.com/juuuuuuun/jun-ssg/pull/11 |
 | Qiwen Yu | https://dev.to/qiwenyu/experience-on-contributing-to-a-github-project-mk5 | https://github.com/roman-rezinkin/RomanStaticSG/pull/17 |
