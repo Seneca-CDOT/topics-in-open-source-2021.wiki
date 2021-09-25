@@ -152,3 +152,4 @@ When you have completed all the requirements above, please add your details to t
 | Hung Nguyen | https://dev.to/nguyenhung15913/new-open-source-contribution-9k9 | https://github.com/LuigiZaccagnini/octo/pull/8 | https://github.com/nguyenhung15913/OSD600-SSG/pull/11 |
 | Joshua Li | https://dev.to/jli/learning-to-make-pull-requests-25j | https://github.com/gusmccallum/GAS-ssg/pull/16 | https://github.com/joshuali7536/LennahSSG/pull/9 |
 | Francesco Menghi | https://dev.to/menghif/initial-pull-requests-4d7h | https://github.com/TueNguyen2911/tue-1st-ssg/pull/11 | https://github.com/menghif/dodo-SSG/pull/12 |
+| Antonio Bennett | https://dev.to/antoniobennett/the-world-of-pr-s-oca | https://github.com/roman-rezinkin/RomanStaticSG/pull/14 | https://github.com/Antonio-Bennett/rssg/pull/9 |
