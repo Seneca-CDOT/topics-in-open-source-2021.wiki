@@ -159,3 +159,4 @@ When you have completed all the requirements above, please add your details to t
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/adding-markdown-parsing-to-ssg-9kn | https://github.com/menghif/dodo-SSG/pull/12 | https://github.com/TueNguyen2911/tue-1st-ssg/pull/11 |
 | Reza Poursafa | https://medium.com/@rezapscodes/contributing-to-my-friends-static-site-generator-app-11605187c97c | https://github.com/AmasiaNalbandian/static-site-generator/pull/9 | https://github.com/Reza9472/StaticSiteGenerator/pull/15 |
 | Irene Park | https://dev.to/irenejoeunpark/working-on-other-s-project-26mp | https://github.com/dbelokon/glazed-donut/pull/7 | https://github.com/irenejoeunpark/ssgApplication/pull/13, https://github.com/irenejoeunpark/ssgApplication/pull/10 |
+| Emily Phan | https://dev.to/hphan9/first-pull-request-59ll | https://github.com/nguyenhung15913/OSD600-SSG/pull/11 | https://github.com/hphan9/shinny-ssg/pull/7 |
