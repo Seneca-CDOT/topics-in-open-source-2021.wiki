@@ -153,4 +153,5 @@ When you have completed all the requirements above, please add your details to t
 | Joshua Li | https://dev.to/jli/learning-to-make-pull-requests-25j | https://github.com/gusmccallum/GAS-ssg/pull/16 | https://github.com/joshuali7536/LennahSSG/pull/9 |
 | Francesco Menghi | https://dev.to/menghif/initial-pull-requests-4d7h | https://github.com/TueNguyen2911/tue-1st-ssg/pull/11 | https://github.com/menghif/dodo-SSG/pull/12 |
 | Antonio Bennett | https://dev.to/antoniobennett/the-world-of-pr-s-oca | https://github.com/roman-rezinkin/RomanStaticSG/pull/14 | https://github.com/Antonio-Bennett/rssg/pull/9 |
-| Jia Hua Zou | https://medium.com/@jhzou/week3-intro-to-pull-request-b9e5dd3b6e2b | https://github.com/juuuuuuun/jun-ssg/pull/11 | https://github.com/JiaHua-Zou/Jia_SSG/pull/14 | Tengzhen Zhao | https://dev.to/yodacanada/open-source-lets-us-help-each-other-and-improve-together-pfp | https://github.com/Loran-l/txt-to-html-converter/pull/9 | on going |
+| Jia Hua Zou | https://medium.com/@jhzou/week3-intro-to-pull-request-b9e5dd3b6e2b | https://github.com/juuuuuuun/jun-ssg/pull/11 | https://github.com/JiaHua-Zou/Jia_SSG/pull/14 | 
+|Tengzhen Zhao | https://dev.to/yodacanada/open-source-lets-us-help-each-other-and-improve-together-pfp | https://github.com/Loran-l/txt-to-html-converter/pull/9 | ongoing |
