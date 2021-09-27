@@ -171,3 +171,4 @@ When you have completed all the requirements above, please add your details to t
 | Gerardo Enrique Arriaga Rendon | [Writing My First Pull Request](https://dev.to/jerryhue/writing-my-first-pull-request-phm) | [`Markdown support for <h1> to <h6>`](https://github.com/Andrewnt219/paper/pull/28) | N/A |
 | Alex Romanova | [Wdym Swift is for apple???](https://dev.to/sirinoks/wdym-swift-is-for-apple-4ldn) | [ModernSSG, PR12](https://github.com/japneetsingh035/ModernSSG/pull/12) | [SSGNode, PR18](https://github.com/sirinoks/SSGNode/pull/18) |
 | Andrew Tassone | [Collaborating and Contributing](https://dev.to/drew5494/collaborating-and-contributing-1a63) | N/A | [Add initial support for Markdown](https://github.com/drew5494/the-great-site-generator/pull/11) |
+| Duc Bui Manh | (https://medium.com/@manhducdkcb/git-push-f-fe1d1869fea7) | (https://github.com/Kevan-Y/text-ssg/pull/16) | (https://github.com/DukeManh/OSD_SSG/pull/9) |
