@@ -193,7 +193,7 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-collaborating-on-projects | https://github.com/Andrewnt219/paper-csharp | https://paper-csharp.vercel.app/ | C#
 | Roman Rezinkin | https://dev.to/romanrezinkin/romanstaticsg-25gj | https://github.com/roman-rezinkin/RomanStaticSG | https://roman-rezinkin.github.io/RomanStaticSG/demo/ | Python
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/Qiwen-Yu/TextHTMLPress | http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas | Python
-| loran-l | TODO | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
+| loran-l | https://loran.hashnode.dev/release-1-journey | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
 |Amasia Nalbandian | https://dev.to/amasianalbandian/release0-1-ho6 | https://github.com/AmasiaNalbandian/static-site-generator | https://amasianalbandian.github.io/static-site-generator/ | JavaScript |
 |Antonio Bennett| https://dev.to/antoniobennett/rust-static-site-generator-rssg-release-0-1-0-3o9e | https://github.com/Antonio-Bennett/rssg| https://antonio-bennett.github.io/ | Rust|
 | Diana Belokon | https://dev.to/belokond/glazed-donut-release-0-1-22nc | https://github.com/dbelokon/glazed-donut | https://dbelokon.github.io/ | C# |
@@ -210,4 +210,4 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Tengzhen Zhao | [link](https://dev.to/yodacanada/release-0-1-1l49) | [link](https://github.com/Yoda-Canada/Magic-SSG) | [link](https://yoda-canada.github.io/Magic-SSG-Sample/) | Python |
 | Roman Rezinkin | [link](https://dev.to/romanrezinkin/romanstaticsg-25gj) | [link](https://github.com/roman-rezinkin/RomanStaticSG) | [link](https://roman-rezinkin.github.io/RomanStaticSG/demo/) | Python
 | Qiwen Yu | [link](https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8) | [link](https://github.com/Qiwen-Yu/TextHTMLPress) | [link](http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas) | Python
-| loran-l | TODO | [link](https://github.com/Loran-l/txt-to-html-converter) | TODO | Python
+| loran-l | [link](https://loran.hashnode.dev/release-1-journey) | [link](https://github.com/Loran-l/txt-to-html-converter) | TODO | Python
