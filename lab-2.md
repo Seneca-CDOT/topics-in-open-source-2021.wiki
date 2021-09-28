@@ -154,7 +154,7 @@ When you have completed all the requirements above, please add your details to t
 | Francesco Menghi | https://dev.to/menghif/initial-pull-requests-4d7h | https://github.com/TueNguyen2911/tue-1st-ssg/pull/11 | https://github.com/menghif/dodo-SSG/pull/12 |
 | Antonio Bennett | https://dev.to/antoniobennett/the-world-of-pr-s-oca | https://github.com/roman-rezinkin/RomanStaticSG/pull/14 | https://github.com/Antonio-Bennett/rssg/pull/9 |
 | Jia Hua Zou | https://medium.com/@jhzou/week3-intro-to-pull-request-b9e5dd3b6e2b | https://github.com/juuuuuuun/jun-ssg/pull/11 | https://github.com/JiaHua-Zou/Jia_SSG/pull/14 | 
-|Tengzhen Zhao | https://dev.to/yodacanada/open-source-lets-us-help-each-other-and-improve-together-pfp | https://github.com/Loran-l/txt-to-html-converter/pull/9 | ongoing |
+|Tengzhen Zhao | https://dev.to/yodacanada/open-source-lets-us-help-each-other-and-improve-together-pfp | https://github.com/Loran-l/txt-to-html-converter/pull/9 | https://github.com/Yoda-Canada/Magic-SSG/pulls |
 | Amasia Nalbandian | [It takes a village](https://dev.to/amasianalbandian/it-takes-a-village-2gab) | [StaticSiteGenerator, PR15](https://github.com/Reza9472/StaticSiteGenerator/pull/15) | [static-site-generator, PR9](https://github.com/AmasiaNalbandian/static-site-generator/pull/9) |
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/adding-markdown-parsing-to-ssg-9kn | https://github.com/menghif/dodo-SSG/pull/12 | https://github.com/TueNguyen2911/tue-1st-ssg/pull/11 |
 | Reza Poursafa | https://medium.com/@rezapscodes/contributing-to-my-friends-static-site-generator-app-11605187c97c | https://github.com/AmasiaNalbandian/static-site-generator/pull/9 | https://github.com/Reza9472/StaticSiteGenerator/pull/15 |
