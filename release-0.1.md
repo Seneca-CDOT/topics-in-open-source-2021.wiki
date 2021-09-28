@@ -190,7 +190,7 @@ Luigi Zaccagnini | https://dev.to/luigizaccagnini/open-source-static-site-genera
 | Tengzhen Zhao | https://dev.to/yodacanada/release-0-1-1l49 | https://github.com/Yoda-Canada/Magic-SSG | https://yoda-canada.github.io/Magic-SSG-Sample/ | Python |
 |Emily Phan | https://dev.to/hphan9/cli-tool-with-net-and-c-517k | https://github.com/hphan9/shinny-ssg | https://hphan9.github.io/shinny-ssg.html | C#
 |Suhhee Kim | https://dev.to/suhhee1011/suhheessgosd-release0-1-23jd | https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg | https://suhhee1011.github.io/suhheeKim_OSD_release0.1_create_ssg/ | Node.js
-| Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-collaborating-on-projects | https://github.com/Andrewnt219/paper | https://paper-sample.vercel.app | Rust
+| Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-series-collaborating-on-projects | https://github.com/Andrewnt219/paper-csharp | https://paper-csharp.vercel.app/ | C#
 | Roman Rezinkin | https://dev.to/romanrezinkin/romanstaticsg-25gj | https://github.com/roman-rezinkin/RomanStaticSG | https://roman-rezinkin.github.io/RomanStaticSG/demo/ | Python
 | Qiwen Yu | https://dev.to/qiwenyu/static-site-generator-texthtmlpress-jd8 | https://github.com/Qiwen-Yu/TextHTMLPress | http://localhost:63342/TextHTMLPress-main/dist/Silver%20Blaze.html?_ijt=a4fg8ul2uf3bb240job2c1boas | Python
 | loran-l | TODO | https://github.com/Loran-l/txt-to-html-converter | TODO | Python
