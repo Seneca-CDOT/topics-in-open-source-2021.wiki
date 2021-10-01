@@ -148,3 +148,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://student.blog.com/hacktoberfest-recap
 
 ***
+
+***
+
+#### [a-rokay](https://github.com/a-rokay) - Ahmad Rokay
+
+##### Issues
+
+* https://github.com/TroyTae/game-of-life/issues/1415
+
+##### Pull Requests
+
+1. https://github.com/TroyTae/game-of-life/pull/1418
+
+##### Blog Posts
+
+1. https://dev.to/ar/first-hacktoberfest-contribution-486m
+
+***
