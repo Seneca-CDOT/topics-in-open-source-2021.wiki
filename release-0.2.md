@@ -155,11 +155,13 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-* https://github.com/TroyTae/game-of-life/issues/1415
+1. https://github.com/TroyTae/game-of-life/issues/1415
+2. https://github.com/quelea-projection/Quelea/issues/409
 
 ##### Pull Requests
 
 1. https://github.com/TroyTae/game-of-life/pull/1418
+2. https://github.com/quelea-projection/Quelea/pull/410
 
 ##### Blog Posts
 
