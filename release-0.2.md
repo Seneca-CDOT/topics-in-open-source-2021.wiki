@@ -168,3 +168,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/ar/first-hacktoberfest-contribution-486m
 
 ***
+***
+#### [ycechungAI](https://github.com/ycechungAI)
+
+##### Issues
+1. https://github.com/microsoft/Quantum/issues/432
+
+##### Pull Requests
+1. https://github.com/microsoft/Quantum/pull/556
+
+##### Blog Posts
+1. 
+
+***
