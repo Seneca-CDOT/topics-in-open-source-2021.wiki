@@ -169,7 +169,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 ***
-#### [ycechungAI](https://github.com/ycechungAI)
+#### [ycechungAI](https://github.com/ycechungAI) - Eugene Chung
 
 ##### Issues
 1. https://github.com/microsoft/Quantum/issues/432
