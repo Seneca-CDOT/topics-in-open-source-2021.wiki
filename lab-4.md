@@ -193,4 +193,6 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Issue URL     | PR URL | Merge Commit URL on upstream default branch |
 |---------------|-------------------------|---------------|--------|-----------------------|
-|Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10)| [12](https://github.com/owner/repo/pull/12) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca) | Roman Rezinkin | future link | [Issue #10 Link](https://github.com/a-rokay/static-site-generator/issues/10) | [PR Link](https://github.com/a-rokay/static-site-generator/pull/11) | [Merge Commit URL] (https://github.com/a-rokay/static-site-generator/commit/fb0fd7276ca76b6c877e53fa0aea725cb47a981b)
+|Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10)| [12](https://github.com/owner/repo/pull/12) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)  |
+Roman Rezinkin | future link | [Issue #10 Link](https://github.com/a-rokay/static-site-generator/issues/10) | [PR Link](https://github.com/a-rokay/static-site-generator/pull/11) | [Merge Commit URL](https://github.com/a-rokay/static-site-generator/commit/fb0fd7276ca76b6c877e53fa0aea725cb47a981b)
+
