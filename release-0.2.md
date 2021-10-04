@@ -181,3 +181,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. 
 
 ***
+
+***
+#### [juuuuuuun](https://github.com/juuuuuuun) - Jun Song
+
+##### Issues
+1. https://github.com/nirajacharyaa/todo-app/issues/4
+
+##### Pull Requests
+1. https://github.com/nirajacharyaa/todo-app/pull/7
+
+##### Blog Posts
+1. 
+
+***
