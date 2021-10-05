@@ -211,3 +211,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/menghif/hacktoberfest-1-5721
 
 ***
+#### [Trebol Ecommerce](https://github.com/trangntt-016) - Trang Nguyen
+
+##### Issues
+1. https://github.com/trebol-ecommerce/spring-boot-backend/issues/14
+2. https://github.com/trebol-ecommerce/spring-boot-backend/issues/56
+
+##### Pull Requests
+1. https://github.com/trebol-ecommerce/spring-boot-backend/pull/59
+2. https://github.com/trebol-ecommerce/spring-boot-backend/pull/60
+
+##### Blog Posts
+
+1. https://tracy016.medium.com/osd600-first-hacktoberfest-contribution-d11d5cba7c58
