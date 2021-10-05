@@ -211,27 +211,3 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/menghif/hacktoberfest-1-5721
 
 ***
-#### [Kevan-Y](https://github.com/Kevan-Y) - Kevan Yang
-
-##### Issues
-
-1. https://github.com/WordPress/openverse-frontend/issues/215
-2. https://github.com/Canvasbird/canvasboard/issues/333
-3. https://github.com/heylinda/heylinda-app/issues/84
-4. (In process)
-
-##### Pull Requests
-
-1. https://github.com/WordPress/openverse-frontend/pull/272
-2. https://github.com/Canvasbird/canvasboard/pull/429
-3. https://github.com/heylinda/heylinda-app/pull/85
-4. (In process)
-
-##### Blog Posts
-
-1. (In process)
-2. (In process)
-3. (In process)
-4. (In process)
-
-***
