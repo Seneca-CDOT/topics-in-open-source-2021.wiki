@@ -211,7 +211,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/menghif/hacktoberfest-1-5721
 
 ***
-#### [Trebol Ecommerce](https://github.com/trangntt-016) - Trang Nguyen
+#### [Trang Nguyen](https://github.com/trangntt-016) - Trang Nguyen
 
 ##### Issues
 1. https://github.com/trebol-ecommerce/spring-boot-backend/issues/14
