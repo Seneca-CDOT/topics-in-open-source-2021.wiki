@@ -195,3 +195,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. 
 
 ***
+
+#### [menghif](https://github.com/menghif) - Francesco Menghi
+
+##### Issues
+
+* https://github.com/DenverCoder1/github-readme-streak-stats/issues/141
+
+##### Pull Requests
+
+1. https://github.com/DenverCoder1/github-readme-streak-stats/pull/165
+
+##### Blog Posts
+
+1. https://dev.to/menghif/hacktoberfest-1-5721
+
+***
