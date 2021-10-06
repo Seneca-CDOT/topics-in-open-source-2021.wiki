@@ -224,3 +224,23 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://tracy016.medium.com/osd600-first-hacktoberfest-contribution-d11d5cba7c58
+***
+
+#### [AmasiaNalbandian](https://github.com/AmasiaNalbandian) - Amasia Nalbandian
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2301
+<!--- * https://github.com/example2/issues/2
+* https://github.com/example3/issues/3
+* https://github.com/example4/issues/4 --->
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. 
+
+***
