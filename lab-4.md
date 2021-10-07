@@ -195,5 +195,4 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|---------------|--------|-----------------------|
 |Example Name   | https://example.com/blog/1 | [10](https://github.com/example/tool-name/issues/10)| [12](https://github.com/owner/repo/pull/12) | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)  |
 Roman Rezinkin | future link | [Issue #10 Link](https://github.com/a-rokay/static-site-generator/issues/10) | [PR Link](https://github.com/a-rokay/static-site-generator/pull/11) | [Merge Commit URL](https://github.com/a-rokay/static-site-generator/commit/fb0fd7276ca76b6c877e53fa0aea725cb47a981b)
-Japneet Singh Kalra | link to add | [Issue #13](https://github.com/abatomunkuev/static_site_generator/issues/13) | [Pull Request #14] 
-(https://github.com/abatomunkuev/static_site_generator/pull/14) | link to add
+Japneet Singh Kalra | link to add | [Issue #13](https://github.com/abatomunkuev/static_site_generator/issues/13) | [Pull Request #14(https://github.com/abatomunkuev/static_site_generator/pull/14) | link to add
