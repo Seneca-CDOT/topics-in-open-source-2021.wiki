@@ -178,7 +178,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/microsoft/Quantum/pull/556
 
 ##### Blog Posts
-1. 
+1. https://ycechung-opensource.blogspot.com/2021/10/osd600-first-hacktoberfest-issue.html
 
 ***
 
