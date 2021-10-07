@@ -244,3 +244,18 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. 
 
 ***
+#### [kiennguyenchi](https://github.com/kiennguyenchi) - Chi Kien Nguyen
+
+##### Issues
+
+1. https://github.com/Lol3rrr/waswolf/issues/4
+
+##### Pull Requests
+
+1. https://github.com/Lol3rrr/waswolf/pull/13
+
+##### Blog Posts
+
+1. https://dev.to/kiennguyenchi/osd600-week-5-release-0-2-hacktoberfest-3nl
+
+***
