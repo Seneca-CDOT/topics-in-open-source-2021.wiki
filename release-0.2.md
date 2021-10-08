@@ -168,7 +168,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/ar/first-hacktoberfest-contribution-486m
 
 ***
-***
 #### [ycechungAI](https://github.com/ycechungAI) - Eugene Chung
 
 ##### Issues
@@ -182,7 +181,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-***
 #### [juuuuuuun](https://github.com/juuuuuuun) - Jun Song
 
 ##### Issues
@@ -368,5 +366,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
+
+***
+#### [Le Minh Pham](https://www.github.com/lmpham1)
+
+##### Issues
+1. https://github.com/RosaliaNightsong/discord-bot/issues/124
+
+##### Pull Requests
+1. https://github.com/RosaliaNightsong/discord-bot/pull/126
+
+##### Blog Posts
+1. https://medium.com/@lmpham1/dps909-starting-off-hacktoberfest-with-an-easy-pull-request-10785b56334c
 
 ***
