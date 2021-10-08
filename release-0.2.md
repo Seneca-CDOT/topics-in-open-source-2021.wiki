@@ -392,3 +392,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
+
+***
+#### [oliver-pham](https://github.com/oliver-pham) - Oliver Pham
+
+##### Issues
+1. https://github.com/Seneca-CDOT/telescope/issues/2212
+
+##### Pull Requests 
+1. https://github.com/Seneca-CDOT/telescope/pull/2327
+
+##### Blog Posts
+1. https://dev.to/oliverpham/getting-started-with-hacktoberfest-4k3j
