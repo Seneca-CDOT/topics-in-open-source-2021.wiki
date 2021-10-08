@@ -346,3 +346,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/andrewillomitzer/openaq-my-first-open-source-pr-3k32
 
 ***
+#### [Antonio-Bennett](https://github.com/Antonio-Bennett) - Antonio Bennett
+
+##### Issues
+
+1. https://github.com/grzi/scion/issues/193
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+
+1. https://github.com/grzi/scion/pull/198
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+
+1. https://dev.to/antoniobennett/hacktoberfest-week-1-4ebc
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+***
