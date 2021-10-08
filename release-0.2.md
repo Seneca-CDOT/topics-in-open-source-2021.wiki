@@ -318,14 +318,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Pull Requests
 
-1. https://github.com/RajMhatre20/color-generator/pull/2
+1. [https://github.com/RajMhatre20/color-generator/pull/2](https://github.com/RajMhatre20/color-generator/pull/2)
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
 
-1. 
+1. [https://dev.to/mkim219/hacktoberfest-1-m88](https://dev.to/mkim219/hacktoberfest-1-m88)
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
