@@ -339,7 +339,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Pull Requests
 
-1. https://github.com/openaq/openaq-api/pull/482/commits/9e23cb4ca8a0187dc33621bff8d45041deeacada
+1. https://github.com/openaq/openaq-api/pull/482
 
 ##### Blog Posts
 
