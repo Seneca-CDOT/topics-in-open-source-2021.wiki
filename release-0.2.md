@@ -331,3 +331,18 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. (upcoming)
 
 ***
+#### [andrewillomitzer](https://github.com/AndreWillomitzer) - Andre Willomitzer
+
+##### Issues
+
+1. https://github.com/openaq/openaq-api/issues/467
+
+##### Pull Requests
+
+1. https://github.com/openaq/openaq-api/pull/482/commits/9e23cb4ca8a0187dc33621bff8d45041deeacada
+
+##### Blog Posts
+
+1. https://dev.to/andrewillomitzer/openaq-my-first-open-source-pr-3k32
+
+***
