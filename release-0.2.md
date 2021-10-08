@@ -380,3 +380,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://medium.com/@lmpham1/dps909-starting-off-hacktoberfest-with-an-easy-pull-request-10785b56334c
 
 ***
+#### [lyu4321](https://github.com/lyu4321) - Leyang Yu
+
+##### Issues
+1. https://github.com/Seneca-CDOT/telescope/issues/2299
+2. https://github.com/WordPress/openverse-catalog/issues/176
+
+##### Pull Requests 
+1. https://github.com/Seneca-CDOT/telescope/pull/2336
+2. https://github.com/WordPress/openverse-catalog/pull/230 (WIP)
+
+##### Blog Posts
+1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
