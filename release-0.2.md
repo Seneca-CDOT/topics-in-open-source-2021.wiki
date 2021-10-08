@@ -307,3 +307,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. (In process)
 
 ***
+#### [Minsu Kim](https://github.com/mkim219) - Minsu Kim
+
+##### Issues
+
+1. https://github.com/RajMhatre20/color-generator/issues/1
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+
+1. https://github.com/RajMhatre20/color-generator/pull/2
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+
+1. 
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+***
