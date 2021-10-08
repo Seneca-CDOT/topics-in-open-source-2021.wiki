@@ -404,3 +404,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 1. https://dev.to/oliverpham/getting-started-with-hacktoberfest-4k3j
+
+***
+#### [GMOTGIT](https://github.com/GMOTGIT) - Gustavo Tavares
+
+##### Issues
+
+1. https://github.com/arnav1776/Hogwarts/issues/3
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+
+1. https://github.com/arnav1776/Hogwarts/pull/7
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+
+1. https://dev.to/gmotgit/my-first-collaboration-40bi
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
