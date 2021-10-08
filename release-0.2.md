@@ -283,3 +283,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. (In process)
 
 ***
+#### [mqnguyen5](https://github.com/mqnguyen5) - Minh Quan Nguyen
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/2141
+2. (In process)
+3. (In process)
+4. (In process)
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2323
+2. (In process)
+3. (In process)
+4. (In process)
+
+##### Blog Posts
+
+1. (In process)
+2. (In process)
+3. (In process)
+4. (In process)
+
+***
