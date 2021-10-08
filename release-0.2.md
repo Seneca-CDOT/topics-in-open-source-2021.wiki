@@ -307,7 +307,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. (In process)
 
 ***
-#### [Minsu Kim](https://github.com/mkim219) - Minsu Kim
+#### [mkim219](https://github.com/mkim219) - Minsu Kim
 
 ##### Issues
 
