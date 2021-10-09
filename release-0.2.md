@@ -445,4 +445,26 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://medium.com/@Roxanne.Lee/hacktoberfest-week-1-fda1792d8d52
 
+***
+#### [roman-rezinkin](https://github.com/roman-rezinkin) - Roman Rezinkin
 
+##### Issues
+
+1. https://github.com/nocodb/nocodb/issues/627
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+
+1. (upcoming)
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+
+1. (upcoming)
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
