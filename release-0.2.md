@@ -553,3 +553,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
+
+***
+
+#### [TueNguyen2911](https://github.com/TueNguyen2911) - Tue Nguyen
+
+##### Issues
+
+1. https://github.com/fawazahmed0/youtube-uploader/issues/45
+2. https://github.com/codefordenver/partner-finder/issues/134
+
+##### Pull Requests
+
+1. https://github.com/fawazahmed0/youtube-uploader/pull/46
+2. https://github.com/codefordenver/partner-finder/pull/151
+
+##### Blog Posts
+
+1. https://dev.to/tuenguyen2911_67/hacktoberfest-s-first-commit-1oak
