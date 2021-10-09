@@ -498,7 +498,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Pull Requests
 
-1. https://github.com/amanjha8100/chords/pull/58
+1. https://github.com/amanjha8100/chords/pull/67
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
