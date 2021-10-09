@@ -510,6 +510,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 3. (upcoming)
 4. (upcoming)
 
+***
+
 #### [nguyenhung15913](https://github.com/nguyenhung15913) - Hung Nguyen
 
 ##### Issues
@@ -529,6 +531,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
+
+***
 
 #### [JerryHue](https://github.com/JerryHue) - Gerardo Enrique Arriaga Rendon
 
