@@ -486,4 +486,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/vivianvu/osd600-my-first-hacktoberfest-contribution-1cl6
 
+***
+#### [Yoda-Canada](https://github.com/Yoda-Canada) - Tengzhen Zhao
+
+##### Issues
+
+1. https://github.com/amanjha8100/chords/issues/32
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+
+1. https://github.com/amanjha8100/chords/pull/58
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+
+1. https://dev.to/yodacanada/release0-2-week-one-1a8n
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
 
