@@ -510,4 +510,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 3. (upcoming)
 4. (upcoming)
 
+#### [nguyenhung15913](https://github.com/nguyenhung15913) - Hung Nguyen
 
+##### Issues
+1. https://github.com/vikas-ukani/react-next-portfolio-dev/issues/6
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+1. https://github.com/vikas-ukani/react-next-portfolio-dev/pull/7
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+1. 
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
