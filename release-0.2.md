@@ -428,3 +428,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
+
+***
+#### [rclee91](https://github.com/rclee91) - Roxanne Lee
+
+##### Issues
+
+1. https://github.com/chesslablab/php-chess/issues/76
+
+##### Pull Requests
+
+1. https://github.com/chesslablab/php-chess/pull/82
+
+
+##### Blog Posts
+
+1. https://medium.com/@Roxanne.Lee/hacktoberfest-week-1-fda1792d8d52
+
+
