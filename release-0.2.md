@@ -468,3 +468,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
+
+#### [hlavu](https://github.com/hlavu) - Vivian 
+
+##### Issues
+
+1. https://github.com/MareikeW/dashboard-project/issues/34
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+
+1. https://github.com/MareikeW/dashboard-project/pull/38
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+
+1. https://dev.to/vivianvu/osd600-my-first-hacktoberfest-contribution-1cl6
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
