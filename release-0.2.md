@@ -525,7 +525,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. (upcoming)
 
 ##### Blog Posts
-1. 
+1. https://dev.to/nguyenhung15913/first-pull-request-in-hacktoberfest-1fkm
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
