@@ -469,6 +469,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 3. (upcoming)
 4. (upcoming)
 
+***
 #### [hlavu](https://github.com/hlavu) - Vivian 
 
 ##### Issues
