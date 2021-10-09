@@ -464,7 +464,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 
-1. (upcoming)
+1. https://dev.to/romanrezinkin/dps909-release-0-2-w1-11cf
 2. (upcoming)
 3. (upcoming)
 4. (upcoming)
