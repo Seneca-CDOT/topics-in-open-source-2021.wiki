@@ -571,3 +571,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/tuenguyen2911_67/hacktoberfest-s-first-commit-1oak
+
+***
+
+### [joshuali7536](https://github.com/joshuali7536) - Joshua Li
+
+##### Issues
+
+1. https://github.com/ustaxes/UsTaxes/issues/618
+1. 
+1.
+1.
+
+##### Pull Requests
+
+1. https://github.com/ustaxes/UsTaxes/pull/619
+1. 
+1.
+1.
+
+##### Blog Posts
+
+1. https://dev.to/jli/my-first-hacktoberfest-pr-3c9j
+1.
+1.
+1.
