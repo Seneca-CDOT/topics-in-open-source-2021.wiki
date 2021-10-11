@@ -596,3 +596,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 1.
 1.
 1.
+
+***
+
+#### [LuigiZaccagnini](https://github.com/LuigiZaccagnini) - Luigi Zaccagnini
+
+##### Issues
+1. https://github.com/Seneca-CDOT/telescope/issues/2325
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Pull Requests
+1. https://github.com/Seneca-CDOT/telescope/pull/2343
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+##### Blog Posts
+1. https://dev.to/luigizaccagnini/first-pr-during-hacktoberfest-2021-mf
+2. (upcoming)
+3. (upcoming)
+4. (upcoming)
+
+***
+
