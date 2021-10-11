@@ -621,3 +621,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+#### [aserputov](https://github.com/aserputov) - Anatoliy Serputov
+
+##### Issues
+1. https://github.com/antonioolf/backing-tracks-i18n/issues/11
+
+##### Pull Requests
+1. https://github.com/antonioolf/backing-tracks-i18n/pull/73
+2. 
+##### Blog Posts
+1. https://medium.com/@aserputov/release-2-0-2b24b7fcc64c
+
