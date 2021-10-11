@@ -190,7 +190,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/nirajacharyaa/todo-app/pull/7
 
 ##### Blog Posts
-1. 
+1. https://dev.to/juuuuuuun/first-time-my-hacktoberfest-55ig
 
 ***
 
