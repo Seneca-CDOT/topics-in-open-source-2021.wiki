@@ -646,3 +646,18 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 1. https://medium.com/@rezapscodes/my-first-contribution-to-hacktoberfest-8d7d91c64f22
 2.
+
+***
+
+#### [MizuhoOkimoto](https://github.com/MizuhoOkimoto) - Mizuho Okimoto
+
+##### Issues
+1. https://github.com/Artificial-Brix/artix-component-library/issues/63
+2.
+
+##### Pull Requests
+1. https://github.com/Artificial-Brix/artix-component-library/pull/68
+2. 
+##### Blog Posts
+1. 
+2.
