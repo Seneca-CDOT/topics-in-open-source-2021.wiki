@@ -653,11 +653,11 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/Artificial-Brix/artix-component-library/issues/63
-2.
 
 ##### Pull Requests
 1. https://github.com/Artificial-Brix/artix-component-library/pull/68
-2. 
 ##### Blog Posts
 1. 
-2.
+
+***
+
