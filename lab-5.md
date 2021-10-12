@@ -399,7 +399,7 @@ Our `main` branch should now include the changes from `refactoring` in a single 
 
 Based on the example refactoring walk-through you just read, it's your turn to improve some code.  You are asked to take your SSG repo and refactor it to improve the code's structure, readability, modularity, and maintainability.
 
-Use a similar method to the walkt-hrough above:
+Use a similar method to the walk-through above:
 
 1. create a `refactoring` branch off of your latest `main`
 1. look through your code to find **at least 3** improvements you could make.  For example:
