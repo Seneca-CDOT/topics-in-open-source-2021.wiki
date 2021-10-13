@@ -429,3 +429,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Single commit on `main` for merged refactoring work |
 |---------------|-------------------------|-------------------------------------------------------|
 |Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
+|Tuan Phong Nguyen| https://blog.andrewnt.dev/post/osd-600-series-rebase | [9c07965](https://github.com/Andrewnt219/paper-csharp/commit/9c07965f64929e9def82f14d1a6ecc9ea41671c4?branch=9c07965f64929e9def82f14d1a6ecc9ea41671c4)| 
