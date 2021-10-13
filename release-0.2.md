@@ -309,22 +309,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1. https://github.com/RajMhatre20/color-generator/issues/1
-2. (upcoming)
+1. [https://github.com/RajMhatre20/color-generator/issues/1](https://github.com/RajMhatre20/color-generator/issues/1)
+2. [https://github.com/neeleshio/login-form/issues/2](https://github.com/neeleshio/login-form/issues/2)
 3. (upcoming)
 4. (upcoming)
 
 ##### Pull Requests
 
 1. [https://github.com/RajMhatre20/color-generator/pull/2](https://github.com/RajMhatre20/color-generator/pull/2)
-2. (upcoming)
+2. [https://github.com/neeleshio/login-form/pull/6](https://github.com/neeleshio/login-form/pull/6)
 3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
 
 1. [https://dev.to/mkim219/hacktoberfest-1-m88](https://dev.to/mkim219/hacktoberfest-1-m88)
-2. (upcoming)
+2. [https://dev.to/mkim219/hacktoberfest-2-3c4l](https://dev.to/mkim219/hacktoberfest-2-3c4l)
 3. (upcoming)
 4. (upcoming)
 
