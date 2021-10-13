@@ -672,3 +672,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 ***
+
+#### [Andrew Tassone](https://github.com/drew5494?tab=repositories) - Andrew Tassone
+
+##### Issues
+1. https://github.com/SnapITSolutions/snapit-hacktoberfest/issues/114
+
+##### Pull Requests
+1. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/125
+
+##### Blog Posts
+
+***
