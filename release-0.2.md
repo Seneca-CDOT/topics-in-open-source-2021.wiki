@@ -661,3 +661,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+#### [JiaHua-Zou](https://github.com/JiaHua-Zou?tab=repositories) - Jia Hua Zou
+
+##### Issues
+1. https://github.com/arshadkazmi42/ak-cli/issues/193
+
+##### Pull Requests
+1. https://github.com/arshadkazmi42/ak-cli/pull/194
+
+##### Blog Posts
+
+***
