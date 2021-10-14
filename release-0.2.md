@@ -716,7 +716,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-#### Japneetsingh035(https://github.com/japneetsingh035) - Japneet Singh Kalra
+#### [Japneetsingh035](https://github.com/japneetsingh035) - Japneet Singh Kalra
 
 ##### Issues
 
