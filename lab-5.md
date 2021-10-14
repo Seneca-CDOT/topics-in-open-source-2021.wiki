@@ -435,3 +435,4 @@ When you have completed all the requirements above, please add your details to t
 |Minsu Kim| [https://dev.to/mkim219/code-refactoring-3577](https://dev.to/mkim219/code-refactoring-3577) | [970cb1b](https://github.com/mkim219/kimchi-ssg/commit/970cb1b2d41e97b565b0a152a5bc40d38b202ace) | 
 | Ahmad Rokay | https://dev.to/ar/refactoring-and-rebasing-lab-5-400k | [0ffa06c5](https://github.com/a-rokay/static-site-generator/commit/0ffa06c506b3fde2d91bbf4029b95f286428c4d5) |
 | Gus McCallum | [Blog](https://dev.to/gusmccallum/rebased-and-gitpilled-1k49) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/1210d7dcec18168daa4b7f76220400ee9dc121ce) |
+| Chi Kien Nguyen | https://dev.to/kiennguyenchi/rebase-squash-amend-in-git-20ih | [Commit](https://github.com/kiennguyenchi/potato-generator/commit/a0a986fd2be2c2d11f79dd725d880c4425e9b8a9)
