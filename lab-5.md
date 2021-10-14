@@ -431,4 +431,5 @@ When you have completed all the requirements above, please add your details to t
 |Example Name   | https://example.com/blog/1 | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca)| 
 |Tuan Phong Nguyen| https://blog.andrewnt.dev/post/osd-600-series-rebase | [9c07965](https://github.com/Andrewnt219/paper-csharp/commit/9c07965f64929e9def82f14d1a6ecc9ea41671c4?branch=9c07965f64929e9def82f14d1a6ecc9ea41671c4)| 
 |Trang Nguyen| https://tracy016.medium.com/osd600-refactor-and-rebase-208c66b195ca | [8fac32](https://github.com/trangntt-016/static-site-generator/commit/8fac323bc6201edd2c4acff4b4fbf392c7ed5cb3)
-|Anatioliy Serputov| https://medium.com/@aserputov/osd-lab-b5f0c62ee13 | [bdd7374](https://github.com/aserputov/qck-ssg-final/commit/bdd737453653a0296675781e90116bf2bfebe922)
+|Anatioliy Serputov| https://medium.com/@aserputov/osd-lab-b5f0c62ee13 | [bdd7374](https://github.com/aserputov/qck-ssg-final/commit/bdd737453653a0296675781e90116bf2bfebe922)|
+|Minsu Kim| [https://dev.to/mkim219/code-refactoring-3577](https://dev.to/mkim219/code-refactoring-3577) | [970cb1b](https://github.com/mkim219/kimchi-ssg/commit/970cb1b2d41e97b565b0a152a5bc40d38b202ace) | 
