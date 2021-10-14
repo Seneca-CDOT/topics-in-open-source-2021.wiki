@@ -433,3 +433,4 @@ When you have completed all the requirements above, please add your details to t
 |Trang Nguyen| https://tracy016.medium.com/osd600-refactor-and-rebase-208c66b195ca | [8fac32](https://github.com/trangntt-016/static-site-generator/commit/8fac323bc6201edd2c4acff4b4fbf392c7ed5cb3)
 |Anatioliy Serputov| https://medium.com/@aserputov/osd-lab-b5f0c62ee13 | [bdd7374](https://github.com/aserputov/qck-ssg-final/commit/bdd737453653a0296675781e90116bf2bfebe922)|
 |Minsu Kim| [https://dev.to/mkim219/code-refactoring-3577](https://dev.to/mkim219/code-refactoring-3577) | [970cb1b](https://github.com/mkim219/kimchi-ssg/commit/970cb1b2d41e97b565b0a152a5bc40d38b202ace) | 
+| Ahmad Rokay | https://dev.to/ar/refactoring-and-rebasing-lab-5-400k | [0ffa06c5](https://github.com/a-rokay/static-site-generator/commit/0ffa06c506b3fde2d91bbf4029b95f286428c4d5)
