@@ -684,3 +684,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 ***
+
+#### [Andrei Batomunkuev](https://github.com/abatomunkuev?tab=repositories) - Andrei Batomunkuev
+
+##### Issues
+1. https://github.com/pandas-dev/pandas/issues/41676
+
+##### Pull Requests
+1. https://github.com/pandas-dev/pandas/pull/44007
+
+##### Blog Posts
+1. https://medium.com/@andreibatomunkuev/my-first-contribution-to-data-science-open-source-project-300af1f8ac38
+
+***
