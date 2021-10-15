@@ -445,3 +445,4 @@ When you have completed all the requirements above, please add your details to t
 | Xiongye Jiang |https://dev.to/derekjxy/refactoring-with-git-4cn4 | [48515f1](https://github.com/DerekJxy/My-First-SSG/commit/48515f1a2fcd3e21f926df2106406685518842e6) |
 | Reza Poursafa | https://medium.com/@rezapscodes/osd600-rebase-squash-and-git-ammend-8b6b09437ea5 | [b84b79b](https://github.com/Reza9472/StaticSiteGenerator/commit/b84b79b7091fe265b7e745ae22ca72e146fb7d39)
 | James Mai | https://dev.to/beamazedvariable/week-6-refactoring-and-git-rebase-1ef7 | [6f20f71](https://github.com/BeAmazedVariable/TS-SSG/commit/6f20f71a78dcff2318f039d7b84e10d436e230c9)
+| Vivian Vu | https://dev.to/vivianvu/osd600-refactoring-my-ssg-5d7l | [92e007d](https://github.com/hlavu/my-ssg/commit/92e007db2f50f22d3b7407c63e1cee614aa04c4e) |
