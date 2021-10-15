@@ -442,3 +442,4 @@ When you have completed all the requirements above, please add your details to t
 | Kunwarvir Dhillon | https://dev.to/dhillonks/refactoring-existing-code-and-rebasing-5ae | [b406d2f](https://github.com/dhillonks/cli-ssg/commit/b406d2f2246d1ffeed0eda61e70eba24efa10683) |
 | Minh Hang Nguyen | https://dev.to/minhhang107/code-refactoring-and-rebase-1cnp | [2e0b2e9](https://github.com/minhhang107/mh-ssg/commit/2e0b2e9920d5fbc6ad498d16619efff7ed1c194c) |
 | Joshua Li | https://dev.to/jli/refactoring-lennah-ssg-141b | [fcb95d9](https://github.com/joshuali7536/LennahSSG/commit/fcb95d90da4c90eb54450112c625def0a21598e8) |
+| Xiongye Jiang |https://dev.to/derekjxy/refactoring-with-git-4cn4 | [48515f1](https://github.com/DerekJxy/My-First-SSG/commit/48515f1a2fcd3e21f926df2106406685518842e6) |
