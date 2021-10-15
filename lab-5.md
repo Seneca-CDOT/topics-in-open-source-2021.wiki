@@ -454,3 +454,4 @@ When you have completed all the requirements above, please add your details to t
 | Eugene Chung | [Refactoring Code cmd-ssg](https://ycechung-opensource.blogspot.com/2021/10/osd600-lab-5-refactoring-cmd-ssg.html) | [6a0e543](https://github.com/ycechungAI/cmd-ssg/commit/6a0e5437068bfb5ede932ccabef6ee0b547ac896)
 |Gustavo Tavares  | [Blog Post](https://dev.to/gmotgit/time-to-refactor-1713) | [7cd99f5f](https://github.com/GMOTGIT/GMOT-SSG/commit/7cd99f5f76e27b7f32fe39feb95ca5269870d5cd)| 
 | Francesco Menghi | https://dev.to/menghif/refactoring-and-git-rebase-245o | [4a009bb](https://github.com/menghif/dodo-SSG/commit/4a009bbe2cc9693262a2db195c0f73c4c4d2f978)
+| Jia Hua Zou | https://medium.com/@jhzou/git-refactor-and-rebase-78e8e5495e19 | [207e0d5](https://github.com/JiaHua-Zou/Jia_SSG/commit/207e0d5a5fe425c17db1b6f8f438a4aeb9b8ce5e#diff-ad4a5980d63aa762a2f34d0278456959ed0a2ff4c7cfb770df7ee7213a6a69d3R59-R71) |
