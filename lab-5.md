@@ -444,3 +444,4 @@ When you have completed all the requirements above, please add your details to t
 | Joshua Li | https://dev.to/jli/refactoring-lennah-ssg-141b | [fcb95d9](https://github.com/joshuali7536/LennahSSG/commit/fcb95d90da4c90eb54450112c625def0a21598e8) |
 | Xiongye Jiang |https://dev.to/derekjxy/refactoring-with-git-4cn4 | [48515f1](https://github.com/DerekJxy/My-First-SSG/commit/48515f1a2fcd3e21f926df2106406685518842e6) |
 | Reza Poursafa | https://medium.com/@rezapscodes/osd600-rebase-squash-and-git-ammend-8b6b09437ea5 | [b84b79b](https://github.com/Reza9472/StaticSiteGenerator/commit/b84b79b7091fe265b7e745ae22ca72e146fb7d39)
+| James Mai | https://dev.to/beamazedvariable/week-6-refactoring-and-git-rebase-1ef7 | [6f20f71](https://github.com/BeAmazedVariable/TS-SSG/commit/6f20f71a78dcff2318f039d7b84e10d436e230c9)
