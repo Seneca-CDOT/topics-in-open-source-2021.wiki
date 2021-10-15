@@ -286,14 +286,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/2141
-2. (In process)
+2. https://github.com/medusajs/medusa/issues/530
+   https://github.com/medusajs/medusa/issues/474
 3. (In process)
 4. (In process)
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/2323
-2. (In process)
+2. https://github.com/medusajs/medusa/pull/534#event-5458335301
+   https://github.com/medusajs/medusa/pull/545#event-5458875103
 3. (In process)
 4. (In process)
 
