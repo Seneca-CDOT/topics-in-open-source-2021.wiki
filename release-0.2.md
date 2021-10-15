@@ -679,7 +679,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/SnapITSolutions/snapit-hacktoberfest/issues/114
 
 ##### Pull Requests
-1. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/125
+1. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/127
+2. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/125
 
 ##### Blog Posts
 
