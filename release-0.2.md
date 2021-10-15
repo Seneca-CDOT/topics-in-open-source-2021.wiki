@@ -171,8 +171,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 #### [ycechungAI](https://github.com/ycechungAI) - Eugene Chung
 
 ##### Issues
-1. https://github.com/microsoft/Quantum/issues/432
-2. https://github.com/ycechungAI/manim/tree/issue-1172
+1. https://github.com/microsoft/Quantum/issues/432 (assigned)
+2. https://github.com/ManimCommunity/manim/issues/1172 (assigned)
    https://github.com/ManimCommunity/manim/issues/1846
 3. (upcoming)
 4. (upcoming)
