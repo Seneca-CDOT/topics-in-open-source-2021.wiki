@@ -273,20 +273,20 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/WordPress/openverse-frontend/issues/215
 2. https://github.com/heylinda/heylinda-app/issues/84
-3. (In process)
+3. https://github.com/Canvasbird/canvasboard/issues/327
 4. (In process)
 
 ##### Pull Requests
 
 1. https://github.com/WordPress/openverse-frontend/pull/272
 2. https://github.com/heylinda/heylinda-app/pull/85
-3. (In process)
+3. https://github.com/Canvasbird/canvasboard/pull/436
 4. (In process)
 
 ##### Blog Posts
 
 1. https://dev.to/pandanoxes/my-first-contribution-to-a-open-sources-p5j
-2. (In process)
+2. https://dev.to/pandanoxes/first-contribution-on-a-react-native-repo-29ee
 3. (In process)
 4. (In process)
 
