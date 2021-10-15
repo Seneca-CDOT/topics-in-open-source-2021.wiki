@@ -437,3 +437,4 @@ When you have completed all the requirements above, please add your details to t
 | Gus McCallum | [Blog](https://dev.to/gusmccallum/rebased-and-gitpilled-1k49) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/1210d7dcec18168daa4b7f76220400ee9dc121ce) |
 | Chi Kien Nguyen | https://dev.to/kiennguyenchi/rebase-squash-amend-in-git-20ih | [Commit](https://github.com/kiennguyenchi/potato-generator/commit/a0a986fd2be2c2d11f79dd725d880c4425e9b8a9)
 | Thanh Cong Van | https://dev.to/tcvan0707/refactoring-my-code-git-rebase-4lod | [0173054](https://github.com/tcvan0707/txt2html/commit/0173054fb7fe910c4fc6b7c83d42e9cc420f8ee9)| 
+| Minh Quan Nguyen | https://dev.to/mqnguyen/refactoring-rebasing-go0 | [f42e5b6](https://github.com/mqnguyen5/mini-ssg/commit/f42e5b673803399803db137ffac99826f6114176) |
