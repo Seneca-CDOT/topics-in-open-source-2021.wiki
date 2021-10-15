@@ -285,12 +285,11 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/2141
-2. https://github.com/medusajs/medusa/issues/530
-
-   https://github.com/medusajs/medusa/issues/474
-3. (In process)
-4. (In process)
+- https://github.com/Seneca-CDOT/telescope/issues/2141
+- https://github.com/medusajs/medusa/issues/530
+- https://github.com/medusajs/medusa/issues/474
+- (In process)
+- (In process)
 
 ##### Pull Requests
 
