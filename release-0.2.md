@@ -686,6 +686,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/125
 
 ##### Blog Posts
+1. https://dev.to/drew5494/first-pull-requests-snapit-hacktoberfest-434e
 
 ***
 
