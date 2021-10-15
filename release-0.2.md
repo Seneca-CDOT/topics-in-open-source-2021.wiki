@@ -334,15 +334,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/openaq/openaq-api/issues/467
-
+2. https://github.com/jasmine/jasmine/issues/1854
 ##### Pull Requests
 
 1. https://github.com/openaq/openaq-api/pull/482
-
+2. https://github.com/jasmine/jasmine/pull/1937
 ##### Blog Posts
 
 1. https://dev.to/andrewillomitzer/openaq-my-first-open-source-pr-3k32
-
+2. https://dev.to/andrewillomitzer/testing-the-testers-jasmine-contribution-2i1g
 ***
 #### [Antonio-Bennett](https://github.com/Antonio-Bennett) - Antonio Bennett
 
