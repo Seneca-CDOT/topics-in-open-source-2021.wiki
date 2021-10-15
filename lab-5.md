@@ -439,3 +439,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Cong Van | https://dev.to/tcvan0707/refactoring-my-code-git-rebase-4lod | [0173054](https://github.com/tcvan0707/txt2html/commit/0173054fb7fe910c4fc6b7c83d42e9cc420f8ee9)| 
 | Minh Quan Nguyen | https://dev.to/mqnguyen/refactoring-rebasing-go0 | [f42e5b6](https://github.com/mqnguyen5/mini-ssg/commit/f42e5b673803399803db137ffac99826f6114176) |
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/rewriting-history-in-git-428f | [Commit](https://github.com/tuanthanh2067/cv-ssg/commit/3fcb0c88b5d6149cd46f0c9b0ae1177fd2b5fe0e) |
+| Kunwarvir Dhillon | https://dev.to/dhillonks/refactoring-existing-code-and-rebasing-5ae | [b406d2f](https://github.com/dhillonks/cli-ssg/commit/b406d2f2246d1ffeed0eda61e70eba24efa10683) |
