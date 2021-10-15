@@ -438,3 +438,4 @@ When you have completed all the requirements above, please add your details to t
 | Chi Kien Nguyen | https://dev.to/kiennguyenchi/rebase-squash-amend-in-git-20ih | [Commit](https://github.com/kiennguyenchi/potato-generator/commit/a0a986fd2be2c2d11f79dd725d880c4425e9b8a9)
 | Thanh Cong Van | https://dev.to/tcvan0707/refactoring-my-code-git-rebase-4lod | [0173054](https://github.com/tcvan0707/txt2html/commit/0173054fb7fe910c4fc6b7c83d42e9cc420f8ee9)| 
 | Minh Quan Nguyen | https://dev.to/mqnguyen/refactoring-rebasing-go0 | [f42e5b6](https://github.com/mqnguyen5/mini-ssg/commit/f42e5b673803399803db137ffac99826f6114176) |
+| Tuan Thanh Tan | https://dev.to/tuanthanh2067/rewriting-history-in-git-428f | [Commit](https://github.com/tuanthanh2067/cv-ssg/commit/3fcb0c88b5d6149cd46f0c9b0ae1177fd2b5fe0e) |
