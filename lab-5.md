@@ -458,3 +458,4 @@ When you have completed all the requirements above, please add your details to t
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/refactoring-and-git-rebase-d3d37c5387dd | [6b5a1b1](https://github.com/rclee91/SiteGen/commit/6b5a1b1) |
 | Kevan Yang | https://dev.to/pandanoxes/lab-5-refectory-code-and-git-rebase-359d | [b092da9](https://github.com/Kevan-Y/text-ssg/commit/b092da9bd16a97e51e89fdeba052996b0d10c963) |
 | Leyang Yu | https://dev.to/lyu4321/refactor-and-rebase-5ad2 | [fc14895](https://github.com/lyu4321/jellybean/commit/fc14895b8681f445d926fecbf0b531741525b21e) |
+ Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-5-11hb | [1f76422](https://github.com/roman-rezinkin/RomanStaticSG/commit/1f76422c50f28a1c2c26829af6dcd639265b0c40) |
