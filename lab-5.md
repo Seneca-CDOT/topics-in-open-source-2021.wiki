@@ -449,3 +449,4 @@ When you have completed all the requirements above, please add your details to t
 | Le Minh Pham | [[DPS909] Refactoring My SSG Code](https://medium.com/@lmpham1/dps909-refactoring-my-ssg-code-70344d0e678d) | [Commit](https://github.com/lmpham1/cool_ssg_generator/commit/a9903bf3142b52c49c2b4357b857006b9089791a) |
 | Japneet Singh Kalra | [Refactoring](https://dev.to/japneetsingh035/refactoring-the-ssg-convertor-178) | [2271269](https://github.com/japneetsingh035/ModernSSG/commit/2271269d6cd8a0f28e2f474a7155ea3b104fa477)
 | Andre Willomitzer | [Code Custodian](https://dev.to/andrewillomitzer/code-custodian-a-lesson-in-refactoring-d9f) | [4dfe023](https://github.com/AndreWillomitzer/textToHTML_V2/commit/4dfe0232d46ea2e270b7bc7b81b6e026d701002d)
+| Andrew Tassone | [Refactoring](https://dev.to/drew5494/refactoring-the-great-site-generator-1gl5) | [Commit](https://github.com/drew5494/the-great-site-generator/commit/87ff668cb13ebb6c40451035daadc957de4cf210)
