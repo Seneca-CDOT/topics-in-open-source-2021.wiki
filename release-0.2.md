@@ -426,21 +426,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/arnav1776/Hogwarts/issues/3
-2. (upcoming)
+2. https://github.com/time-it-app/time-it-app/issues/2
 3. (upcoming)
 4. (upcoming)
 
 ##### Pull Requests
 
 1. https://github.com/arnav1776/Hogwarts/pull/7
-2. (upcoming)
+2. https://github.com/time-it-app/time-it-app/pull/6
 3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
 
 1. https://dev.to/gmotgit/my-first-collaboration-40bi
-2. (upcoming)
+2. https://dev.to/gmotgit/time-it-app-lets-go-59a
 3. (upcoming)
 4. (upcoming)
 
