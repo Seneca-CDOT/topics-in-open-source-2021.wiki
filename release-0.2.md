@@ -272,14 +272,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/WordPress/openverse-frontend/issues/215
-2. (In process)
+2. https://github.com/heylinda/heylinda-app/issues/84
 3. (In process)
 4. (In process)
 
 ##### Pull Requests
 
 1. https://github.com/WordPress/openverse-frontend/pull/272
-2. (In process)
+2. https://github.com/heylinda/heylinda-app/pull/85
 3. (In process)
 4. (In process)
 
