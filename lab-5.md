@@ -453,3 +453,4 @@ When you have completed all the requirements above, please add your details to t
 | Luigi Zaccagnini | [Refactoring Code in Octo!](https://dev.to/luigizaccagnini/refactoring-code-in-octo-3397) | [4372ad8](https://github.com/LuigiZaccagnini/octo/commit/4372ad80e6e9687fa8198e765d52cdedbc20192e)
 | Eugene Chung | [Refactoring Code cmd-ssg](https://ycechung-opensource.blogspot.com/2021/10/osd600-lab-5-refactoring-cmd-ssg.html) | [6a0e543](https://github.com/ycechungAI/cmd-ssg/commit/6a0e5437068bfb5ede932ccabef6ee0b547ac896)
 |Gustavo Tavares  | [Blog Post](https://dev.to/gmotgit/time-to-refactor-1713) | [7cd99f5f](https://github.com/GMOTGIT/GMOT-SSG/commit/7cd99f5f76e27b7f32fe39feb95ca5269870d5cd)| 
+| Francesco Menghi | https://dev.to/menghif/refactoring-and-git-rebase-245o | [4a009bb](https://github.com/menghif/dodo-SSG/commit/4a009bbe2cc9693262a2db195c0f73c4c4d2f978)
