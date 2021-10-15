@@ -450,3 +450,4 @@ When you have completed all the requirements above, please add your details to t
 | Japneet Singh Kalra | [Refactoring](https://dev.to/japneetsingh035/refactoring-the-ssg-convertor-178) | [2271269](https://github.com/japneetsingh035/ModernSSG/commit/2271269d6cd8a0f28e2f474a7155ea3b104fa477)
 | Andre Willomitzer | [Code Custodian](https://dev.to/andrewillomitzer/code-custodian-a-lesson-in-refactoring-d9f) | [4dfe023](https://github.com/AndreWillomitzer/textToHTML_V2/commit/4dfe0232d46ea2e270b7bc7b81b6e026d701002d)
 | Andrew Tassone | [Refactoring](https://dev.to/drew5494/refactoring-the-great-site-generator-1gl5) | [Commit](https://github.com/drew5494/the-great-site-generator/commit/87ff668cb13ebb6c40451035daadc957de4cf210)
+| Luigi Zaccagnini | [Refactoring Code in Octo!](https://dev.to/luigizaccagnini/refactoring-code-in-octo-3397) | [4372ad8](https://github.com/LuigiZaccagnini/octo/commit/4372ad80e6e9687fa8198e765d52cdedbc20192e)
