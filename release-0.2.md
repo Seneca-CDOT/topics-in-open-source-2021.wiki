@@ -680,6 +680,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/SnapITSolutions/snapit-hacktoberfest/issues/114
+2. https://github.com/SnapITSolutions/snapit-hacktoberfest/issues/113
 
 ##### Pull Requests
 1. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/127
