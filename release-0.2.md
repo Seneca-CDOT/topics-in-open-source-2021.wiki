@@ -394,7 +394,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Pull Requests
 1. https://github.com/RosaliaNightsong/discord-bot/pull/126
-2. https://github.com/osmlab/name-suggestion-index/pull/5484
+2. https://github.com/osmlab/name-suggestion-index/pull/5484  
 2.5 https://github.com/robotichead/NearBeach/pull/269
 3.
 4.
