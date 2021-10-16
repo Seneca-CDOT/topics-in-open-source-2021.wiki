@@ -532,7 +532,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/yodacanada/release0-2-week-one-1a8n
-2. (upcoming)
+2. https://dev.to/yodacanada/release02-week-two-366o
 3. (upcoming)
 4. (upcoming)
 
