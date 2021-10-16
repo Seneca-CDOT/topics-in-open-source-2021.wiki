@@ -469,4 +469,4 @@ Tengzhen Zhao | [My blog](https://dev.to/yodacanada/improving-my-code-through-re
 |Antonio Bennett| [Blog](https://dev.to/antoniobennett/refactoring-code-2gf4)|[239c5ed7](https://github.com/Antonio-Bennett/rssg/commit/239c5ed7)|
 | Tue Nguyen | [Blog](https://dev.to/tuenguyen2911_67/refactoring-code-5hel) | [949bf80](https://github.com/TueNguyen2911/tue-1st-ssg/commit/949bf805ba76b5b60b024fac6fff7aba5fc5b39d) |
 | Andrei Batomunkuev | [Refactoring & Working with Git Rebase](https://medium.com/@andreibatomunkuev/refactoring-working-with-git-rebase-cb3d8a11f637) | [3196947](https://github.com/abatomunkuev/static_site_generator/commit/31969477bd6640935ea8f80eb8989f8ccc98d139) |
-| Emily Phan | [ Blog ]() | [c25f78](https://github.com/hphan9/shinny-ssg/commit/c25f781614d3e4693473d68a519b36fec9120bdb)
+| Emily Phan | [ Blog ]( https://dev.to/hphan9/refactoring-code-1aob) | [c25f78](https://github.com/hphan9/shinny-ssg/commit/c25f781614d3e4693473d68a519b36fec9120bdb)
