@@ -518,14 +518,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/amanjha8100/chords/issues/32
-2. (upcoming)
+2. https://github.com/fossology/Nirjas/issues/36
 3. (upcoming)
 4. (upcoming)
 
 ##### Pull Requests
 
 1. https://github.com/amanjha8100/chords/pull/67
-2. (upcoming)
+2. https://github.com/fossology/Nirjas/pull/42
 3. (upcoming)
 4. (upcoming)
 
