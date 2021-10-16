@@ -364,21 +364,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/grzi/scion/issues/193
-2. (upcoming)
+2. https://github.com/aquelemiguel/parrot/issues/10
 3. (upcoming)
 4. (upcoming)
 
 ##### Pull Requests
 
 1. https://github.com/grzi/scion/pull/198
-2. (upcoming)
+2. https://github.com/aquelemiguel/parrot/pull/24
 3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
 
 1. https://dev.to/antoniobennett/hacktoberfest-week-1-4ebc
-2. (upcoming)
+2. https://dev.to/antoniobennett/hacktoberfest-week-2-39l9
 3. (upcoming)
 4. (upcoming)
 
