@@ -462,4 +462,4 @@ When you have completed all the requirements above, please add your details to t
 Suhhee Kim | https://dev.to/suhhee1011/refactoring-the-codes-4hgj | [8690eb4](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/8690eb4132e95d317cc7eae9835f0d21315d8c59) |
 Oliver Pham | https://dev.to/oliverpham/how-i-refactored-my-code-ibf | [22003aa](https://github.com/oliver-pham/silkie/commit/22003aa) |
 Jun Song | [My Blog](https://dev.to/juuuuuuun/refactoring-13c1) | [10b5254](https://github.com/juuuuuuun/jun-ssg/commit/10b5254e98ca6dbbfd4982dc671ec14487164821) | 
-Jiyun Jung | https://dev.to/jjung99/improving-code-through-refactoring-58p9 | [commits](https://github.com/jjung99/a1-ssg/commits/refactoring) | 
+Jiyun Jung | https://dev.to/jjung99/improving-code-through-refactoring-58p9 | [a9a2b5e](https://github.com/jjung99/a1-ssg/commit/a9a2b5e45dd7c61fb55a56b0d1fefa78f8d4666f) | 
