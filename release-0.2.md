@@ -387,7 +387,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/RosaliaNightsong/discord-bot/issues/124
-2. https://github.com/osmlab/name-suggestion-index/issues/5482
+2. https://github.com/osmlab/name-suggestion-index/issues/5482  
 2.5. https://github.com/robotichead/NearBeach/issues/268
 3.
 4.
