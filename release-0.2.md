@@ -548,6 +548,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Pull Requests
 1. https://github.com/vikas-ukani/react-next-portfolio-dev/pull/7
 2. https://github.com/time-it-app/time-it-app/pull/7
+   https://github.com/time-it-app/time-it-app/pull/9
 3. https://github.com/Yashdew/Assessor/pull/41
 4. (upcoming)
 
