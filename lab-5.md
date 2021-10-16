@@ -459,3 +459,4 @@ When you have completed all the requirements above, please add your details to t
 | Kevan Yang | https://dev.to/pandanoxes/lab-5-refectory-code-and-git-rebase-359d | [b092da9](https://github.com/Kevan-Y/text-ssg/commit/b092da9bd16a97e51e89fdeba052996b0d10c963) |
 | Leyang Yu | https://dev.to/lyu4321/refactor-and-rebase-5ad2 | [fc14895](https://github.com/lyu4321/jellybean/commit/fc14895b8681f445d926fecbf0b531741525b21e) |
  Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-5-11hb | [d7fba98](https://github.com/roman-rezinkin/RomanStaticSG/commit/d7fba985840c60241f572285818428db685896a5) |
+Suhhee Kim | https://dev.to/suhhee1011/refactoring-the-codes-4hgj | [8690eb4](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/8690eb4132e95d317cc7eae9835f0d21315d8c59) | 
