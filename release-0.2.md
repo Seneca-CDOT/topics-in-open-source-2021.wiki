@@ -403,7 +403,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Pull Requests 
 1. https://github.com/Seneca-CDOT/telescope/pull/2336
-2. https://github.com/WordPress/openverse-catalog/pull/230 (WIP)
+2. https://github.com/WordPress/openverse-catalog/pull/230
 
 ##### Blog Posts
 1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
