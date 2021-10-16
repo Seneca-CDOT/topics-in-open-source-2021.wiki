@@ -387,12 +387,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/RosaliaNightsong/discord-bot/issues/124
+2. https://github.com/osmlab/name-suggestion-index/issues/5482
+2.5. https://github.com/robotichead/NearBeach/issues/268
+3.
+4.
 
 ##### Pull Requests
 1. https://github.com/RosaliaNightsong/discord-bot/pull/126
+2. https://github.com/osmlab/name-suggestion-index/pull/5484
+2.5 https://github.com/robotichead/NearBeach/pull/269
+3.
+4.
 
 ##### Blog Posts
 1. https://medium.com/@lmpham1/dps909-starting-off-hacktoberfest-with-an-easy-pull-request-10785b56334c
+2. https://medium.com/@lmpham1/dps909-continuing-my-hacktoberfest-journey-f3b221ed13af
 
 ***
 #### [lyu4321](https://github.com/lyu4321) - Leyang Yu
