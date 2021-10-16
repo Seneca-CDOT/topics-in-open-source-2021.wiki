@@ -461,4 +461,4 @@ When you have completed all the requirements above, please add your details to t
  Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-5-11hb | [d7fba98](https://github.com/roman-rezinkin/RomanStaticSG/commit/d7fba985840c60241f572285818428db685896a5) |
 Suhhee Kim | https://dev.to/suhhee1011/refactoring-the-codes-4hgj | [8690eb4](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/8690eb4132e95d317cc7eae9835f0d21315d8c59) |
 Oliver Pham | https://dev.to/oliverpham/how-i-refactored-my-code-ibf | [22003aa](https://github.com/oliver-pham/silkie/commit/22003aa) |
-Jun Song | [My Blog]() | [8690eb4](https://github.com/juuuuuuun/jun-ssg/commit/master) | 
+Jun Song | [My Blog]() | [10b5254](https://github.com/juuuuuuun/jun-ssg/commit/10b5254e98ca6dbbfd4982dc671ec14487164821) | 
