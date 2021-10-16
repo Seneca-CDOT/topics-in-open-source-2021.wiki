@@ -387,7 +387,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/RosaliaNightsong/discord-bot/issues/124
-2. https://github.com/osmlab/name-suggestion-index/issues/5482  
+2. https://github.com/osmlab/name-suggestion-index/issues/5482
 2.5. https://github.com/robotichead/NearBeach/issues/268
 3.
 4.
@@ -553,7 +553,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 1. https://dev.to/nguyenhung15913/first-pull-request-in-hacktoberfest-1fkm
-2. (upcoming)
+2. https://dev.to/nguyenhung15913/contribution-to-time-it-2iad
 3. (upcoming)
 4. (upcoming)
 
