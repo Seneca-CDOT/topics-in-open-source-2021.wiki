@@ -173,21 +173,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1.  https://github.com/microsoft/Quantum/issues/432 (assigned)
-2.  https://github.com/ManimCommunity/manim/issues/1172 (assigned)
+2.  https://github.com/sevazhidkov/prompts-ai/issues/9 (created)
+3.  https://github.com/ManimCommunity/manim/issues/1172 (assigned)
     https://github.com/ManimCommunity/manim/issues/1846
-3.  https://github.com/sevazhidkov/prompts-ai/issues/9 (created)
 4.  (upcoming)
 
 ##### Pull Requests
 1.  https://github.com/microsoft/Quantum/pull/556 (done)
-2.  https://github.com/ManimCommunity/manim/pull/2184 (in progress)
+2.  https://github.com/sevazhidkov/prompts-ai/pull/10 (waiting for merge)
+3.  https://github.com/ManimCommunity/manim/pull/2184 (in progress)
     https://github.com/ManimCommunity/manim/pull/2198 (in progress)
-3.  https://github.com/sevazhidkov/prompts-ai/pull/10 (waiting for merge)
 4.  (upcoming)
 
 ##### Blog Posts
 1.  https://ycechung-opensource.blogspot.com/2021/10/osd600-first-hacktoberfest-issue.html
-2.  (upcoming)
+2.  https://ycechung-opensource.blogspot.com/2021/10/deadlines-and-backup-plan-in.html
 3.  (upcoming)
 4.  (upcoming)
 
