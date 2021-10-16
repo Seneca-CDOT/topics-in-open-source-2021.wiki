@@ -407,6 +407,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
+2. https://dev.to/lyu4321/hacktoberfest-week-2-2hlp
 
 ***
 #### [oliver-pham](https://github.com/oliver-pham) - Oliver Pham
