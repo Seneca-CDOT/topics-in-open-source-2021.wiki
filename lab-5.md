@@ -466,3 +466,4 @@ Jiyun Jung | https://dev.to/jjung99/improving-code-through-refactoring-58p9 | [a
 Mizuho Okimoto | [Open Source: Rewriting git history(amend/rebase)](https://dev.to/okimotomizuho/open-source-rewriting-git-historyamendrebase-ada) | [9a1ea54](https://github.com/MizuhoOkimoto/pajama-ssg/commit/9a1ea5482d954657f8bcd18408092b7c668cf1c6) | 
 Amasia Nalbandian | [Five birds one stone](https://dev.to/amasianalbandian/five-birds-one-stone-294f) | [2a95ec1](https://github.com/AmasiaNalbandian/static-site-generator/commit/2a95ec155678210dc8a83e4fd0136f0bb2c73c8f) | 
 Tengzhen Zhao | [My blog](https://dev.to/yodacanada/improving-my-code-through-refactoring-170e) | [f37b03e](https://github.com/Yoda-Canada/Magic-SSG/commit/f37b03e07cad7bc5b6cbf8baeb385b233c0bd506) |
+|Antonio Bennett| [Blog](https://dev.to/antoniobennett/refactoring-code-2gf4)|[239c5ed7](https://github.com/Antonio-Bennett/rssg/commit/239c5ed7)|
