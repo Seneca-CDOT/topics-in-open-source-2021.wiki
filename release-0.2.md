@@ -166,6 +166,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/ar/first-hacktoberfest-contribution-486m
+2. https://dev.to/ar/second-hacktoberfest-contribution-3164
 
 ***
 #### [ycechungAI](https://github.com/ycechungAI) - Eugene Chung
