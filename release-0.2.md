@@ -227,14 +227,18 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/trebol-ecommerce/spring-boot-backend/issues/14
 2. https://github.com/trebol-ecommerce/spring-boot-backend/issues/56
+3. https://github.com/meilisearch/meilisearch-java/issues/128
+
 
 ##### Pull Requests
 1. https://github.com/trebol-ecommerce/spring-boot-backend/pull/59
 2. https://github.com/trebol-ecommerce/spring-boot-backend/pull/60
+3. https://github.com/meilisearch/meilisearch-java/pull/251
 
 ##### Blog Posts
 
 1. https://tracy016.medium.com/osd600-first-hacktoberfest-contribution-d11d5cba7c58
+2. https://tracy016.medium.com/osd600-contributing-to-melisearchs-documentation-c34443da356b
 ***
 
 #### [AmasiaNalbandian](https://github.com/AmasiaNalbandian) - Amasia Nalbandian
