@@ -163,7 +163,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/TroyTae/game-of-life/pull/1418
 2. https://github.com/quelea-projection/Quelea/pull/410
-3. https://github.com/runelite/runelite/pull/14280
+3. https://github.com/runelite/runelite/pull/14280 (waiting)
 
 ##### Blog Posts
 
