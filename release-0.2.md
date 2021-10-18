@@ -697,9 +697,11 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/arshadkazmi42/ak-cli/issues/193
+2. https://github.com/EddieHubCommunity/LinkFree/issues/525
 
 ##### Pull Requests
 1. https://github.com/arshadkazmi42/ak-cli/pull/194
+2. https://github.com/EddieHubCommunity/LinkFree/pull/529
 
 ##### Blog Posts
 
