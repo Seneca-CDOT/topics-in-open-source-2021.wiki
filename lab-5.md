@@ -471,3 +471,4 @@ Tengzhen Zhao | [My blog](https://dev.to/yodacanada/improving-my-code-through-re
 | Andrei Batomunkuev | [Refactoring & Working with Git Rebase](https://medium.com/@andreibatomunkuev/refactoring-working-with-git-rebase-cb3d8a11f637) | [3196947](https://github.com/abatomunkuev/static_site_generator/commit/31969477bd6640935ea8f80eb8989f8ccc98d139) |
 | Emily Phan | [ Blog ]( https://dev.to/hphan9/refactoring-code-1aob) | [c25f78](https://github.com/hphan9/shinny-ssg/commit/c25f781614d3e4693473d68a519b36fec9120bdb) |
 | Irene Park | [Blog Post](https://dev.to/irenejoeunpark/refactoring-code-from-ssg-23fg) | [63ee4eb](https://github.com/irenejoeunpark/ssgApplication/commit/63ee4eb812eccea0c60590533408e2f1a623a5fd) |
+|Qiwen Yu|[Blog](https://dev.to/qiwenyu/refactoring-code-rewriting-git-history-cf2)|[85a4e67](https://github.com/Qiwen-Yu/TextHTMLPress/commit/85a4e67b535b8c8cacf6a08e85fdefd1bb8d2031#diff-5b63cf71490a87d1d0956d82c6eb688a4c95c7b0633c145c2164865eb4c0a8ce)|
