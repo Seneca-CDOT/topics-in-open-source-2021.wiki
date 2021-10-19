@@ -200,12 +200,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/nirajacharyaa/todo-app/issues/4
+2. https://github.com/code4charity/YouTube-Extension/issues/1073
+3. In the progress (~‾⌣‾)~
+4. In the progress (~‾⌣‾)~
 
 ##### Pull Requests
 1. https://github.com/nirajacharyaa/todo-app/pull/7
+2. https://github.com/code4charity/YouTube-Extension/pull/1075
+3. In the progress (~‾⌣‾)~
+4. In the progress (~‾⌣‾)~
 
 ##### Blog Posts
 1. https://dev.to/juuuuuuun/first-time-my-hacktoberfest-55ig
+2. In the progress (~‾⌣‾)~
+3. In the progress (~‾⌣‾)~
+4. In the progress (~‾⌣‾)~
 
 ***
 
