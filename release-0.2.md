@@ -698,7 +698,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Pull Requests
 1. https://github.com/Artificial-Brix/artix-component-library/pull/68
 ##### Blog Posts
-1. 
+1. https://dev.to/okimotomizuho/hacktoberfest-my-first-contribution-4enf
 
 ***
 
