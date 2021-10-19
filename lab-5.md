@@ -474,3 +474,4 @@ Tengzhen Zhao | [My blog](https://dev.to/yodacanada/improving-my-code-through-re
 |Qiwen Yu|[Blog](https://dev.to/qiwenyu/refactoring-code-rewriting-git-history-cf2)|[85a4e67](https://github.com/Qiwen-Yu/TextHTMLPress/commit/85a4e67b535b8c8cacf6a08e85fdefd1bb8d2031#diff-5b63cf71490a87d1d0956d82c6eb688a4c95c7b0633c145c2164865eb4c0a8ce)|
 |Alex Romanova|https://dev.to/sirinoks/git-rebase-amend-and-refactoring-3m9b |[8d5ff17](https://github.com/sirinoks/SSGNode/commit/9e70243b2094e78a36d86ddd7dc7fee12584fd4e)|
 |Diana Belokon | [blog](https://dev.to/belokond/crazy-cleaning-marathon-and-rebasing-torturing-317b) |  [merge](https://github.com/dbelokon/glazed-donut/commit/2c658385ca6005aad439f8475058e66a690ba3e3) |
+| Hung Nguyen | [blog](https://dev.to/nguyenhung15913/refactoring-and-rebase-57g7) | [merge](https://github.com/nguyenhung15913/OSD600-SSG/commit/e27246018b2bf325c25f5a63fdae1994f8e0990b#diff-51a1f05af85e342e3c849b47d387086476282d5f50dc240c19216d6edfb1eb5a) |
