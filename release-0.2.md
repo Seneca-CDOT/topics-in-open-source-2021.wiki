@@ -766,14 +766,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1. https://github.com/example/issues/1
+1. https://github.com/mozilla-mobile/focus-ios/issues/1851
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
+1. https://github.com/mozilla-mobile/focus-ios/pull/2589
 
 ##### Blog Posts
 
-1. https://student.blog.com/hacktoberfest-week-one
+1. 
 
 ***
