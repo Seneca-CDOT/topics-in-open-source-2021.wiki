@@ -223,14 +223,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * https://github.com/DenverCoder1/github-readme-streak-stats/issues/141
+* https://github.com/JoschuaSchneider/mehrzahl/issues/2
 
 ##### Pull Requests
 
 1. https://github.com/DenverCoder1/github-readme-streak-stats/pull/165
+2. https://github.com/JoschuaSchneider/mehrzahl/pull/3
 
 ##### Blog Posts
 
 1. https://dev.to/menghif/hacktoberfest-1-5721
+2. https://dev.to/menghif/hacktoberfest-2-3j2j
 
 ***
 #### [trangntt-016](https://github.com/trangntt-016) - Trang Nguyen
