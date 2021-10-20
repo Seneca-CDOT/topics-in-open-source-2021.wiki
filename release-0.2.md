@@ -615,6 +615,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/tuenguyen2911_67/hacktoberfest-s-first-commit-1oak
+2. dev.to/tuenguyen2911_67/hacktoberfest-2-3ffl
 
 ***
 
