@@ -345,14 +345,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. [https://github.com/RajMhatre20/color-generator/issues/1](https://github.com/RajMhatre20/color-generator/issues/1)
 2. [https://github.com/neeleshio/login-form/issues/2](https://github.com/neeleshio/login-form/issues/2)
-3. (upcoming)
+3. [https://github.com/mohitjaisal/VXPlayer/issues/14](https://github.com/mohitjaisal/VXPlayer/issues/14)
 4. (upcoming)
 
 ##### Pull Requests
 
 1. [https://github.com/RajMhatre20/color-generator/pull/2](https://github.com/RajMhatre20/color-generator/pull/2)
 2. [https://github.com/neeleshio/login-form/pull/6](https://github.com/neeleshio/login-form/pull/6)
-3. (upcoming)
+3. [https://github.com/mohitjaisal/VXPlayer/pull/15](https://github.com/mohitjaisal/VXPlayer/pull/15)
 4. (upcoming)
 
 ##### Blog Posts
