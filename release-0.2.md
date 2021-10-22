@@ -781,3 +781,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. 
 
 ***
+
+#### [jjung99](https://github.com/jjung99?tab=repositories) - Jiyun Jung
+
+##### Issues
+1. https://github.com/taosdata/TDengine/issues/8297
+
+##### Pull Requests
+1. https://github.com/taosdata/TDengine/pull/8300
+
+##### Blog Posts
+1. https://dev.to/jjung99/stepping-into-the-real-open-source-by-first-contribution-bac
+
+***
