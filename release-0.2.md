@@ -771,11 +771,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/mozilla-mobile/focus-ios/issues/1851
+  1.1.https://github.com/mozilla-mobile/focus-ios/issues/2566
+2. https://github.com/redxzeta/Awesome-Adoption/issues/173
+3. 
 
 ##### Pull Requests
 
 1. https://github.com/mozilla-mobile/focus-ios/pull/2589
-
+  1.1 
+2. 
 ##### Blog Posts
 
 1. 
