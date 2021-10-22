@@ -649,19 +649,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2325
-2. (upcoming)
+2. https://github.com/google/site-kit-wp/issues/4227
 3. (upcoming)
 4. (upcoming)
 
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/2343
-2. (upcoming)
+2. https://github.com/google/site-kit-wp/pull/4233
 3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
 1. https://dev.to/luigizaccagnini/first-pr-during-hacktoberfest-2021-mf
-2. (upcoming)
+2. https://dev.to/luigizaccagnini/contributing-to-a-google-open-source-project-5e37
 3. (upcoming)
 4. (upcoming)
 
