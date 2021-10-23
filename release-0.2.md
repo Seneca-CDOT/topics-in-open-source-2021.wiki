@@ -428,14 +428,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2299
 2. https://github.com/WordPress/openverse-catalog/issues/176
+3. https://github.com/microsoft/fluentui/issues/20166
 
 ##### Pull Requests 
 1. https://github.com/Seneca-CDOT/telescope/pull/2336
 2. https://github.com/WordPress/openverse-catalog/pull/230
+3. https://github.com/microsoft/fluentui/pull/20229
 
 ##### Blog Posts
 1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
 2. https://dev.to/lyu4321/hacktoberfest-week-2-2hlp
+3. https://dev.to/lyu4321/hacktoberfest-week3-b99
 
 ***
 #### [oliver-pham](https://github.com/oliver-pham) - Oliver Pham
