@@ -356,7 +356,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. [https://dev.to/mkim219/hacktoberfest-1-m88](https://dev.to/mkim219/hacktoberfest-1-m88)
 2. [https://dev.to/mkim219/hacktoberfest-2-3c4l](https://dev.to/mkim219/hacktoberfest-2-3c4l)
 3. [https://dev.to/mkim219/hacktoberfest-3-2615](https://dev.to/mkim219/hacktoberfest-3-2615)
-4. (upcoming)
+4. [https://dev.to/mkim219/hacktoberfest-4-1844](https://dev.to/mkim219/hacktoberfest-4-1844)
 
 ***
 #### [andrewillomitzer](https://github.com/AndreWillomitzer) - Andre Willomitzer
