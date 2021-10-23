@@ -802,3 +802,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/jjung99/stepping-into-the-real-open-source-by-first-contribution-bac
 
 ***
+
+#### [Andrewnt219](https://github.com/Andrewnt219) - Tuan Phong Nguyen
+
+##### Issues
+
+1. https://github.com/microsoft/vscode-vsce/issues/603
+2. https://github.com/transitive-bullshit/nextjs-notion-starter-kit/issues/162
+3. https://github.com/Seneca-CDOT/telescope/issues/2360
+4. https://github.com/microsoft/vscode-jupyter/issues/7829
+
+##### Pull Requests
+
+1. https://github.com/microsoft/vscode-vsce/pull/628
+2. https://github.com/transitive-bullshit/nextjs-notion-starter-kit/pull/175
+3. https://github.com/Seneca-CDOT/telescope/issues/2360
+4. https://github.com/microsoft/vscode-jupyter/pull/7955
+
+##### Blog Posts
+
+1. https://blog.andrewnt.dev/post/microsoft-vsce-warn-users-about-missing-LICENSE
+2. https://blog.andrewnt.dev/post/transitive-bullshitnextjs-notion-starter-kit-fix-embedded-video-overflows
+3. (pending)
+4. (pending)
+
