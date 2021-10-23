@@ -825,4 +825,5 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://blog.andrewnt.dev/post/transitive-bullshitnextjs-notion-starter-kit-fix-embedded-video-overflows
 3. (pending)
 4. (pending)
+5. Bonus, I would send a PR if there's an open repo: https://blog.andrewnt.dev/post/using-backface-visiblity-in-flipping-cards
 
