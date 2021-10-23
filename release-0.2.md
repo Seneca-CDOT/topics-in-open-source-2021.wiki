@@ -823,7 +823,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://blog.andrewnt.dev/post/microsoft-vsce-warn-users-about-missing-LICENSE
 2. https://blog.andrewnt.dev/post/transitive-bullshitnextjs-notion-starter-kit-fix-embedded-video-overflows
-3. (pending)
+3. https://blog.andrewnt.dev/post/vscode-jupyter-fix-cell-matcher
 4. (pending)
 5. Bonus, I would send a PR if there was an open repo: https://andrewnt.dev/using-backface-visiblity-in-flipping-cards
 
