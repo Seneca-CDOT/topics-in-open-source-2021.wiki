@@ -177,16 +177,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1.  https://github.com/microsoft/Quantum/issues/432 (assigned)
-2.  https://github.com/sevazhidkov/prompts-ai/issues/9 (created)
-3.  https://github.com/ManimCommunity/manim/issues/1172 (assigned)
- .  https://github.com/ManimCommunity/manim/issues/1846
+2.  https://github.com/ManimCommunity/manim/issues/1172 (assigned)
+3.  https://github.com/sevazhidkov/prompts-ai/issues/9 (created)
 4.  (upcoming)
 
 ##### Pull Requests
 1.  https://github.com/microsoft/Quantum/pull/556 (done)
-2.  https://github.com/sevazhidkov/prompts-ai/pull/10 (waiting for merge)
-3.  https://github.com/ManimCommunity/manim/pull/2184 (waiting for merge)
- .  https://github.com/ManimCommunity/manim/pull/2198 (in progress)
+2.  https://github.com/ManimCommunity/manim/pull/2184 (done)
+3.  https://github.com/sevazhidkov/prompts-ai/pull/10
 4.  (upcoming)
 
 ##### Blog Posts
