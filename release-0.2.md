@@ -182,15 +182,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 4.  (upcoming)
 
 ##### Pull Requests
-1.  https://github.com/microsoft/Quantum/pull/556 (done)
-2.  https://github.com/ManimCommunity/manim/pull/2184 (done)
+1.  https://github.com/microsoft/Quantum/pull/556
+2.  https://github.com/ManimCommunity/manim/pull/2184
 3.  https://github.com/sevazhidkov/prompts-ai/pull/10
 4.  (upcoming)
 
 ##### Blog Posts
 1.  https://ycechung-opensource.blogspot.com/2021/10/osd600-first-hacktoberfest-issue.html
-2.  https://ycechung-opensource.blogspot.com/2021/10/deadlines-and-backup-plan-in.html
-3.  (upcoming)
+2.  https://ycechung-opensource.blogspot.com/2021/10/yet-another-successful-hacktoberfest.html
+3.  https://ycechung-opensource.blogspot.com/2021/10/deadlines-and-backup-plan-in.html
 4.  (upcoming)
 
 ***
