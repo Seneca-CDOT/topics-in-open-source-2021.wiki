@@ -773,8 +773,9 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/mozilla-mobile/focus-ios/issues/1851
 2. https://github.com/mozilla-mobile/focus-ios/issues/2566
 3. https://github.com/redxzeta/Awesome-Adoption/issues/173
-4. 
-5. 
+4. https://github.com/ACM-VIT/fludget/issues/284
+5. https://github.com/bacloud14/WeatherVenue/issues/49
+
 ##### Pull Requests
 
 1. https://github.com/mozilla-mobile/focus-ios/pull/2589
