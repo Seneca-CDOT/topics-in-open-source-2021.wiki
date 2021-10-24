@@ -770,23 +770,25 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1.1. https://github.com/mozilla-mobile/focus-ios/issues/1851
-1.2. https://github.com/mozilla-mobile/focus-ios/issues/2566
-2. https://github.com/redxzeta/Awesome-Adoption/issues/173
-3. 
-
+1. https://github.com/mozilla-mobile/focus-ios/issues/1851
+2. https://github.com/mozilla-mobile/focus-ios/issues/2566
+3. https://github.com/redxzeta/Awesome-Adoption/issues/173
+4. 
+5. 
 ##### Pull Requests
 
-1.1. https://github.com/mozilla-mobile/focus-ios/pull/2589
-1.2. 
-2. https://github.com/redxzeta/Awesome-Adoption/pull/175
-3.
+1. https://github.com/mozilla-mobile/focus-ios/pull/2589
+2.
+3. https://github.com/redxzeta/Awesome-Adoption/pull/175
+4.
+5. 
 
 ##### Blog Posts
 
 1. https://dev.to/japneetsingh035/hacktoberfest-progress-week-1-2-16gg
 2.
 3.
+
 ***
 
 #### [jjung99](https://github.com/jjung99?tab=repositories) - Jiyun Jung
