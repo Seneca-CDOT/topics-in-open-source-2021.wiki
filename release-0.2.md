@@ -841,3 +841,23 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. (pending)
 5. Bonus, I would send a PR if there was an open repo: https://andrewnt.dev/using-backface-visiblity-in-flipping-cards
 
+***
+
+#### [gusmccallum](https://github.com/gusmccallum) - Gus McCallum
+
+##### Issues
+
+* [Issue 1](https://github.com/SuperFola/pataro/issues/13)
+
+
+##### Pull Requests
+
+
+
+##### Blog Posts
+
+1. [Blog 1](https://dev.to/gusmccallum/hacktoberfest-1-3f1j)
+
+
+***
+
