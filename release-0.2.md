@@ -201,7 +201,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/nirajacharyaa/todo-app/issues/4
 2. https://github.com/code4charity/YouTube-Extension/issues/1073
 3. In the progress (｡･ω･)ﾉﾞ
-4. -https://github.com/nirajacharyaa/todo-app/issues/34
+4. -https://github.com/nirajacharyaa/todo-app/issues/34</br>
    -https://github.com/nirajacharyaa/todo-app/issues/33
 
 ##### Pull Requests
