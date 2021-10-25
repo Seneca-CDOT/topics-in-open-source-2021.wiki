@@ -780,24 +780,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/mozilla-mobile/focus-ios/issues/1851
-2. https://github.com/mozilla-mobile/focus-ios/issues/2566
-3. https://github.com/redxzeta/Awesome-Adoption/issues/173
-4. https://github.com/ACM-VIT/fludget/issues/284
-5. https://github.com/bacloud14/WeatherVenue/issues/49
+2. https://github.com/redxzeta/Awesome-Adoption/issues/173
+3. https://github.com/ACM-VIT/fludget/issues/284
+4. https://github.com/bacloud14/WeatherVenue/issues/49
 
 ##### Pull Requests
 
 1. https://github.com/mozilla-mobile/focus-ios/pull/2589
-2.
-3. https://github.com/redxzeta/Awesome-Adoption/pull/175
-4. https://github.com/ACM-VIT/fludget/pull/295
-5. 
+2. https://github.com/redxzeta/Awesome-Adoption/pull/175
+3. https://github.com/ACM-VIT/fludget/pull/295
+4. 
 
 ##### Blog Posts
 
 1. https://dev.to/japneetsingh035/hacktoberfest-progress-week-1-2-16gg
-2. 
-3.
+2. https://dev.to/japneetsingh035/hacktoberfest-progress-week-3-17i9
+3. 
 
 ***
 
