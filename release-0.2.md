@@ -279,22 +279,22 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/Lol3rrr/waswolf/issues/4
-2. https://github.com/dylan-snyder/site-color-visualizer/issues/10
-3. https://github.com/jpalacio0612/react-neon-ui-demo/issues/18
+2. https://github.com/jpalacio0612/react-neon-ui-demo/issues/18
+3. https://github.com/dylan-snyder/site-color-visualizer/issues/10
 4. https://github.com/ACM-VIT/sticky-links/issues/2
 
 ##### Pull Requests
 
 1. https://github.com/Lol3rrr/waswolf/pull/13
-2. https://github.com/dylan-snyder/site-color-visualizer/pull/13
-3. https://github.com/jpalacio0612/react-neon-ui-demo/pull/20
+2. https://github.com/jpalacio0612/react-neon-ui-demo/pull/20
+3. https://github.com/dylan-snyder/site-color-visualizer/pull/13
 4. https://github.com/ACM-VIT/sticky-links/pull/32 (Waiting to approve)
 
 ##### Blog Posts
 
 1. https://dev.to/kiennguyenchi/osd600-week-5-release-0-2-hacktoberfest-3nl
-2. 
-3. 
+2. https://dev.to/kiennguyenchi/hacktoberfest-working-with-react-4ihd
+3. https://dev.to/kiennguyenchi/hacktoberfest-working-with-v-tooltip-22o3
 4. 
 
 ***
