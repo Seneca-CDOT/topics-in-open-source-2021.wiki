@@ -225,16 +225,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 * https://github.com/DenverCoder1/github-readme-streak-stats/issues/141
 * https://github.com/JoschuaSchneider/mehrzahl/issues/2
+* https://github.com/mozilla/bedrock/issues/10255
 
 ##### Pull Requests
 
 1. https://github.com/DenverCoder1/github-readme-streak-stats/pull/165
 2. https://github.com/JoschuaSchneider/mehrzahl/pull/3
+3. https://github.com/mozilla/bedrock/pull/10583
 
 ##### Blog Posts
 
 1. https://dev.to/menghif/hacktoberfest-1-5721
 2. https://dev.to/menghif/hacktoberfest-2-3j2j
+3. https://dev.to/menghif/contributing-to-mozilla-45l2
 
 ***
 #### [trangntt-016](https://github.com/trangntt-016) - Trang Nguyen
