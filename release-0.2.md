@@ -514,7 +514,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/nocodb/nocodb/pull/632
 2. https://github.com/Alexandria/match-three-game/pull/60
-3. (upcoming)
+3. https://github.com/tallboy/snowgo.at/pull/22
 4. (upcoming)
 
 ##### Blog Posts
