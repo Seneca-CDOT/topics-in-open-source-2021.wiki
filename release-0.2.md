@@ -213,9 +213,9 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 1. https://dev.to/juuuuuuun/first-time-my-hacktoberfest-55ig
-2. In the progress (｡･ω･)ﾉﾞ
+2. https://dev.to/juuuuuuun/fixed-function-in-repo-550j
 3. In the progress (｡･ω･)ﾉﾞ
-4. In the progress (｡･ω･)ﾉﾞ
+4. https://dev.to/juuuuuuun/comeback-to-first-project-2h33
 
 ***
 
