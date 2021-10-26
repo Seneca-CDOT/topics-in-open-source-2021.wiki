@@ -506,14 +506,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/nocodb/nocodb/issues/627
-2. (upcoming)
-3. (upcoming)
+2. https://github.com/Alexandria/match-three-game/issues/59
+3. https://github.com/tallboy/snowgo.at/issues/18
 4. (upcoming)
 
 ##### Pull Requests
 
 1. https://github.com/nocodb/nocodb/pull/632
-2. (upcoming)
+2. https://github.com/Alexandria/match-three-game/pull/60
 3. (upcoming)
 4. (upcoming)
 
