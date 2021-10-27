@@ -865,3 +865,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
+
+#### [minhhang107](https://github.com/minhhang107) - Minh Hang Nguyen
+
+##### Issues
+
+1. https://github.com/smaranjitghose/awesome-portfolio-websites/issues/1066
+2. https://github.com/space-voyager-21/space-voyager/issues/44
+3. https://github.com/tyler-morales/game-night/issues/30
+4. 
+
+##### Pull Requests
+
+1. https://github.com/smaranjitghose/awesome-portfolio-websites/pull/1088
+2. https://github.com/space-voyager-21/space-voyager/pull/45
+3. https://github.com/tyler-morales/game-night/pull/50
+4. 
+
+##### Blog Posts
+
+1. https://dev.to/minhhang107/hacktoberfest-1st-contribution-2jne
+2. https://dev.to/minhhang107/hacktoberfest-2nd-contribution-3i5h
+3. https://dev.to/minhhang107/hacktoberfest-3rd-contribution-1mhh
+4. 
+
+***
