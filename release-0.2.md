@@ -345,7 +345,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/mqnguyen/happy-hacktoberfest-part-1-71i
 2. https://dev.to/mqnguyen/happy-hacktoberfest-part-2-1od0
-3. (In process)
+3. https://dev.to/mqnguyen/happy-hacktoberfest-part-3-4deb
 4. (In process)
 
 ***
