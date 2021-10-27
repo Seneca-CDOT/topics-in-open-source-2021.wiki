@@ -344,7 +344,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/mqnguyen/happy-hacktoberfest-part-1-71i
-2. (In process)
+2. https://dev.to/mqnguyen/happy-hacktoberfest-part-2-1od0
 3. (In process)
 4. (In process)
 
