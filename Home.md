@@ -15,6 +15,7 @@ Our [[community is made up of these amazing people|people]].
 1. [[Week 1|week-01]]
 2. [[Week 2|week-02]]
 3. [[Week 3|week-03]]
+3. [[Week 3|week-03]]
 4. [[Week 4|week-04]]
 5. [[Week 5|week-05]]
 6. [[Week 6|week-06]]
