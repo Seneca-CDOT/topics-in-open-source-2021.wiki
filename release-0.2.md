@@ -923,4 +923,30 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. 
 
 ***
+***
 
+#### [DukeManh](https://github.com/Dukemanh) - Duc Bui Manh
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2223
+* https://github.com/grafana/grafana/issues/40121
+* https://github.com/redwoodjs/redwood/issues/3542
+* https://github.com/Seneca-CDOT/telescope/issues/2393
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2348
+1. https://github.com/grafana/grafana/pull/40544
+1. https://github.com/redwoodjs/redwood/pull/3616
+1. https://github.com/Seneca-CDOT/telescope/pull/2406
+
+##### Blog Posts
+
+1. TODO
+2. TODO
+3. TODO
+4. TODO
+
+
+***
