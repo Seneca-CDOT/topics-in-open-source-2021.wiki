@@ -526,7 +526,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/romanrezinkin/dps909-release-0-2-w1-11cf
-2. (upcoming)
+2. https://dev.to/romanrezinkin/dps909-release-02-w2-d75
 3. (upcoming)
 4. (upcoming)
 
