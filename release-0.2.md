@@ -901,10 +901,10 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1.https://github.com/kubernetes/website/issues/29027 
+1. https://github.com/kubernetes/website/issues/29027 
 2. https://github.com/kubernetes/website/issues/28616
 3. https://github.com/sButtons/sbuttons/issues/1563
-4. 
+4. https://github.com/Alexandria/match-three-game/issues/33
 
 ##### Pull Requests
 
