@@ -291,14 +291,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Lol3rrr/waswolf/pull/13
 2. https://github.com/jpalacio0612/react-neon-ui-demo/pull/20
 3. https://github.com/dylan-snyder/site-color-visualizer/pull/13
-4. https://github.com/ACM-VIT/sticky-links/pull/32 (Waiting to approve)
+4. https://github.com/ACM-VIT/sticky-links/pull/32
 
 ##### Blog Posts
 
 1. https://dev.to/kiennguyenchi/osd600-week-5-release-0-2-hacktoberfest-3nl
 2. https://dev.to/kiennguyenchi/hacktoberfest-working-with-react-4ihd
 3. https://dev.to/kiennguyenchi/hacktoberfest-working-with-v-tooltip-22o3
-4. 
+4. https://dev.to/kiennguyenchi/hacktoberfest-working-with-swift-7m
 
 ***
 #### [Kevan-Y](https://github.com/Kevan-Y) - Kevan Yang
