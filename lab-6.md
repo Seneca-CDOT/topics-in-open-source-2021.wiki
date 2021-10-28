@@ -85,3 +85,4 @@ When you have completed all the requirements above, please add your details to t
 |--------|------------------|--------------------------|---------------------|
 |Name    | https://example.com/blog/1 | https://username.github.io/docusaurus-sample | [ddeaf180](https://github.com/Seneca-CDOT/topics-in-open-source-2020/commit/ddeaf180bcde5ebed04b695453fa52cf6b410aca) |
 |Anatoliy Serputov  | https://medium.com/p/75fee49f8e43/edit |   https://aserputov.github.io/docu/ | [e215f95](https://github.com/aserputov/qck-ssg-final/commit/e215f95d757c26b0eef2769436f206e8f104b5d2) |
+|Trang Nguyen  | https://tracy016.medium.com/osd600-cloning-a-docusauruss-feature-2330e552f16d |   https://trangntt-016.github.io/docusaurus-sample/ | [834eea](https://github.com/trangntt-016/static-site-generator/commit/834eea9d2ee3b289a2f793d27a0603072b7c8b20) |
