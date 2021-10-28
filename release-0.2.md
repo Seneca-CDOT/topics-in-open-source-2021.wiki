@@ -772,15 +772,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/web3community/devprotocol.xyz/issues/14  
 2.1. https://github.com/mylorik/King-of-the-Garbage-Hill/issues/2  
 2.2. https://github.com/mylorik/King-of-the-Garbage-Hill/issues/1
-
+3. https://github.com/arsdever/lcd/issues/22
 
 ##### Pull Requests
 1. https://github.com/web3community/devprotocol.xyz/pull/30  
 2.1. https://github.com/mylorik/King-of-the-Garbage-Hill/commit/fa343038c26387c2c62e342cbe01b7668a5bf378  
 2.2. https://github.com/mylorik/King-of-the-Garbage-Hill/commit/00aa315374ec6d543190b3c40bbd0b83ccfe13d5
+3. https://github.com/arsdever/lcd/pull/34
 
 ##### Blog Posts
 1. https://dev.to/sirinoks/first-batch-of-prs-1ibd
+2. https://dev.to/sirinoks/small-fixes-big-projects-21n8
 
 ***
 
