@@ -200,21 +200,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/nirajacharyaa/todo-app/issues/4
 2. https://github.com/code4charity/YouTube-Extension/issues/1073
-3. In the progress (｡･ω･)ﾉﾞ
+3. https://github.com/watson-hex/frontend-collabamigo/issues/78
 4. -https://github.com/nirajacharyaa/todo-app/issues/34  
    -https://github.com/nirajacharyaa/todo-app/issues/33
 
 ##### Pull Requests
 1. https://github.com/nirajacharyaa/todo-app/pull/7
 2. https://github.com/code4charity/YouTube-Extension/pull/1075
-3. In the progress (｡･ω･)ﾉﾞ
+3. https://github.com/watson-hex/frontend-collabamigo/pull/88
 4. -https://github.com/nirajacharyaa/todo-app/pull/35  
    -In the progress (｡･ω･)ﾉﾞ
 
 ##### Blog Posts
 1. https://dev.to/juuuuuuun/first-time-my-hacktoberfest-55ig
 2. https://dev.to/juuuuuuun/fixed-function-in-repo-550j
-3. In the progress (｡･ω･)ﾉﾞ
+3. https://dev.to/juuuuuuun/applied-design-part-gpc
 4. https://dev.to/juuuuuuun/comeback-to-first-project-2h33
 
 ***
