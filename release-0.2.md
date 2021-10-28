@@ -908,14 +908,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/kubernetes/website/pull/30287
 2. 
 3. 
 4. 
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/suhhee1011/my-first-blog-post-for-hactoberfest-386b
 2. 
 3. 
 4. 
