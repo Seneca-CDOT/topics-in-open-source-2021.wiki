@@ -96,4 +96,5 @@ When you have completed all the requirements above, please add your details to t
 |Gustavo Tavares  | https://dev.to/gmotgit/osd600-lab-06-4c9i| https://osd-600-lab-06-site.vercel.app/ | [37d7bfd9](https://github.com/GMOTGIT/GMOT-SSG/commit/37d7bfd9f9393e6b57d30a52d32bb9bc497e38e6) |
 |Emily Phan | [blog]() | https://hphan9.github.io/emilyPage/ | [issue]()
 |Minh Hang Nguyen | https://dev.to/minhhang107/static-site-generator-support-static-files-f73| https://minhhang107.github.io/sample-docusaurus | [4ffc2e9](https://github.com/minhhang107/mh-ssg/commit/4ffc2e934d1266eecd8f349cd652c3632afb0b68) |
-| Japneet Singh Kalra | ()[] | https://japneetsingh035.github.io/docusaurus/ | [418540a](https://github.com/japneetsingh035/ModernSSG/commit/418540ab667144281e1c9b30207acf2d9a6814a0)
+| Japneet Singh Kalra | ()[] | https://japneetsingh035.github.io/docusaurus/ | [418540a](https://github.com/japneetsingh035/ModernSSG/commit/418540ab667144281e1c9b30207acf2d9a6814a0) |
+| Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-customize-your-own-sidebar-with-this-new-feature-of-cool-ssg-generator-a4a84140c525) | [Hosted Docusaurus Site](https://lmpham1.github.io/docusaurus-hello-world/) | [0f719ac](https://github.com/lmpham1/cool_ssg_generator/commit/0f719ac0b4df0aed8e0a1c404ff5109f1b9d20e7) |
