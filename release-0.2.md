@@ -692,13 +692,25 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/antonioolf/backing-tracks-i18n/issues/11
-
+1.1 https://github.com/kubernetes/website/issues/30281
+1.2 https://github.com/taosdata/TDengine/issues/8451
+2.1 https://github.com/Heptagram-Bot/heptagram.xyz/issues/65
+2.2 https://github.com/Heptagram-Bot/heptagram.xyz/issues/68
+3. https://github.com/ustaxes/UsTaxes/issues/650
+4. https://github.com/vimcolorschemes/vimcolorschemes/issues/408
 ##### Pull Requests
 1. https://github.com/antonioolf/backing-tracks-i18n/pull/73
-2. 
+1.1 https://github.com/kubernetes/website/pull/30282
+1.2 https://github.com/taosdata/TDengine/pull/8460
+2.1 https://github.com/Heptagram-Bot/heptagram.xyz/pull/72
+2.2 https://github.com/Heptagram-Bot/heptagram.xyz/pull/75
+3. https://github.com/ustaxes/UsTaxes/pull/668
+4. https://github.com/vimcolorschemes/vimcolorschemes/pull/411
 ##### Blog Posts
 1. https://medium.com/@aserputov/release-2-0-2b24b7fcc64c
-
+2. https://medium.com/p/deb7ebba53ca/edit
+3. https://medium.com/p/bf6286d428c5/edit
+4. https://medium.com/p/20e69745be67/edit
 ***
 
 #### [Reza9472](https://github.com/Reza9472) - Reza Poursafa
