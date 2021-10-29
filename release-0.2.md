@@ -158,12 +158,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/TroyTae/game-of-life/issues/1415
 2. https://github.com/quelea-projection/Quelea/issues/409
 3. https://github.com/runelite/runelite/issues/14233
+4. https://github.com/takelley1/OCVBot/issues/4
 
 ##### Pull Requests
 
 1. https://github.com/TroyTae/game-of-life/pull/1418
 2. https://github.com/quelea-projection/Quelea/pull/410
 3. https://github.com/runelite/runelite/pull/14280 (waiting)
+4. https://github.com/takelley1/OCVBot/pull/6 (waiting)
 
 ##### Blog Posts
 
