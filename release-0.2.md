@@ -625,16 +625,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/fawazahmed0/youtube-uploader/issues/45
 2. https://github.com/codefordenver/partner-finder/issues/134
+3. https://github.com/codefordenver/partner-finder/issues/170
 
 ##### Pull Requests
 
 1. https://github.com/fawazahmed0/youtube-uploader/pull/46
 2. https://github.com/codefordenver/partner-finder/pull/151
+3. https://github.com/codefordenver/partner-finder/pull/206
 
 ##### Blog Posts
 
 1. https://dev.to/tuenguyen2911_67/hacktoberfest-s-first-commit-1oak
-2. dev.to/tuenguyen2911_67/hacktoberfest-2-3ffl
+2. https://dev.to/tuenguyen2911_67/hacktoberfest-2-3ffl
+3. https://dev.to/tuenguyen2911_67/python-and-sql-17ko
 
 ***
 
