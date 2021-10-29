@@ -745,10 +745,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/SnapITSolutions/snapit-hacktoberfest/issues/114
 2. https://github.com/SnapITSolutions/snapit-hacktoberfest/issues/113
+3. https://github.com/redxzeta/Awesome-Adoption/issues/198
+4. https://github.com/questdb/questdb/issues/1420
 
 ##### Pull Requests
 1. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/127
 2. https://github.com/SnapITSolutions/snapit-hacktoberfest/pull/125
+3. https://github.com/redxzeta/Awesome-Adoption/pull/202
+4. https://github.com/questdb/questdb/pull/1475
 
 ##### Blog Posts
 1. https://dev.to/drew5494/first-pull-requests-snapit-hacktoberfest-434e
