@@ -692,8 +692,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/antonioolf/backing-tracks-i18n/issues/11
- 1.1 https://github.com/kubernetes/website/issues/30281
- 1.2 https://github.com/taosdata/TDengine/issues/8451
+1.1 https://github.com/kubernetes/website/issues/30281
+1.2 https://github.com/taosdata/TDengine/issues/8451
 2 https://github.com/Heptagram-Bot/heptagram.xyz/issues/65
 2.1 https://github.com/Heptagram-Bot/heptagram.xyz/issues/68
 3. https://github.com/ustaxes/UsTaxes/issues/650
