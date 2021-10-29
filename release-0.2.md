@@ -527,7 +527,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/romanrezinkin/dps909-release-0-2-w1-11cf
 2. https://dev.to/romanrezinkin/dps909-release-02-w2-d75
-3. (upcoming)
+3. https://dev.to/romanrezinkin/dps909-release-02-w3-29p3
 4. (upcoming)
 
 ***
