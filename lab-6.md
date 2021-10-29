@@ -95,3 +95,4 @@ When you have completed all the requirements above, please add your details to t
 | Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-6-3j4c | https://roman-rezinkin.github.io/DPS909_Docusaurus/ | [109fe39](https://github.com/roman-rezinkin/RomanStaticSG/commit/109fe39e5e604c22fddb12044cfe4fc04bc9efa4) |
 |Gustavo Tavares  | https://dev.to/gmotgit/osd600-lab-06-4c9i| https://osd-600-lab-06-site.vercel.app/ | [37d7bfd9](https://github.com/GMOTGIT/GMOT-SSG/commit/37d7bfd9f9393e6b57d30a52d32bb9bc497e38e6) |
 |Emily Phan | [blog]() | https://hphan9.github.io/emilyPage/ | [issue]()
+|Minh Hang Nguyen | https://dev.to/minhhang107/static-site-generator-support-static-files-f73| https://minhhang107.github.io/sample-docusaurus | [4ffc2e9](https://github.com/minhhang107/mh-ssg/commit/4ffc2e934d1266eecd8f349cd652c3632afb0b68) |
