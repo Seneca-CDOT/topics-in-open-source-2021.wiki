@@ -422,22 +422,23 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/RosaliaNightsong/discord-bot/issues/124
-2. https://github.com/osmlab/name-suggestion-index/issues/5482
+2. https://github.com/osmlab/name-suggestion-index/issues/5482  
 2.5. https://github.com/robotichead/NearBeach/issues/268
 3. https://github.com/Greenstand/treetracker-admin-client/issues/170
-4.
+4. https://github.com/Tetracyl/EarTensifier/issues/59
 
 ##### Pull Requests
 1. https://github.com/RosaliaNightsong/discord-bot/pull/126
 2. https://github.com/osmlab/name-suggestion-index/pull/5484  
 2.5 https://github.com/robotichead/NearBeach/pull/269
 3. https://github.com/Greenstand/treetracker-admin-client/pull/175
-4.
+4. https://github.com/Tetracyl/EarTensifier/pull/67
 
 ##### Blog Posts
 1. https://medium.com/@lmpham1/dps909-starting-off-hacktoberfest-with-an-easy-pull-request-10785b56334c
 2. https://medium.com/@lmpham1/dps909-continuing-my-hacktoberfest-journey-f3b221ed13af
 3. https://medium.com/@lmpham1/dps909-third-week-of-hacktoberfest-8eeecf1df80f
+4. https://medium.com/@lmpham1/dps909-adding-a-new-command-to-a-discord-bot-for-hacktoberfest-2984f92bc024
 
 ***
 #### [lyu4321](https://github.com/lyu4321) - Leyang Yu
