@@ -514,7 +514,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/nocodb/nocodb/issues/627
 2. https://github.com/Alexandria/match-three-game/issues/59
 3. https://github.com/tallboy/snowgo.at/issues/18
-4. (upcoming)
+4. https://github.com/rubyforgood/inkind-admin/issues/133
 
 ##### Pull Requests
 
