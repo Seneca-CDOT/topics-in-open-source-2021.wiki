@@ -109,4 +109,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Quan Nguyen | https://dev.to/mqnguyen/prototype-markdown-and-static-assets-support-for-ssg-547e | https://mqnguyen5.github.io/docusaurus-demo/ | [9741451](https://github.com/mqnguyen5/mini-ssg/commit/9741451725e997c504976c2a0c37e36b50e69a00) |
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/implement-cool-features-for-my-static-site-generator-6k2 | https://tuanthanh2067.github.io/docusaurus-sample-repo/build/index.html | [d1e0f28](https://github.com/tuanthanh2067/cv-ssg/commit/d1e0f28c17e66f02fa564bf6538a48a5157aa4ed) |
 | Antonio Bennett | [Blog](https://dev.to/antoniobennett/meta-programming-56j3) | [Docusaurus Demo](https://antonio-bennett.github.io/docusaurus-demo/) | [fb117cf4](https://github.com/Antonio-Bennett/rssg/commit/fb117cf4) |
-|Gus McCallum | [Blog](https://dev.to/gusmccallum/lab-6-1e40) | | 
+|Gus McCallum | [Blog](https://dev.to/gusmccallum/lab-6-1e40) | | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/4311327116a319d3c4cc6781010c2bc2a930ab89) |
