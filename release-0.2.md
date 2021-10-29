@@ -781,6 +781,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 1. https://dev.to/drew5494/first-pull-requests-snapit-hacktoberfest-434e
+2. https://dev.to/drew5494/my-last-pull-requests-for-hacktoberfest-jch
 
 ***
 
