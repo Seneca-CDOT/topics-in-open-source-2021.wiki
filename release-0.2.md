@@ -475,21 +475,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/arnav1776/Hogwarts/issues/3
 2. https://github.com/time-it-app/time-it-app/issues/2
-3. (upcoming)
+3. https://github.com/ortelius/ortelius/issues/403
 4. (upcoming)
 
 ##### Pull Requests
 
 1. https://github.com/arnav1776/Hogwarts/pull/7
 2. https://github.com/time-it-app/time-it-app/pull/6
-3. (upcoming)
+3. https://github.com/ortelius/ortelius/pull/405
 4. (upcoming)
 
 ##### Blog Posts
 
 1. https://dev.to/gmotgit/my-first-collaboration-40bi
 2. https://dev.to/gmotgit/time-it-app-lets-go-59a
-3. (upcoming)
+3. https://dev.to/gmotgit/ortelius-simplifying-the-implementation-of-microservices-joe
 4. (upcoming)
 
 ***
