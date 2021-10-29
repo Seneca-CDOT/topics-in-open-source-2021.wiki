@@ -571,7 +571,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/yodacanada/release0-2-week-one-1a8n
 2. https://dev.to/yodacanada/release02-week-two-366o
 3. https://dev.to/yodacanada/release02-week-three-4mo2
-4. (upcoming)
+4. https://dev.to/yodacanada/release02-week-four-3aj9
 
 ***
 
