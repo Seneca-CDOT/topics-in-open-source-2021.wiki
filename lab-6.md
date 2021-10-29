@@ -94,3 +94,4 @@ When you have completed all the requirements above, please add your details to t
 | Kunwarvir Dhillon | https://dev.to/dhillonks/exploring-docusaurus-and-enhancing-cli-ssg-1cn6 | https://dhillonks.github.io/docusaurus-sample/ | [eb670a37](https://github.com/dhillonks/cli-ssg/commit/eb670a37b618bf784a16b2bcf52374ec62dc043b) |
 | Roman Rezinkin | https://dev.to/romanrezinkin/dps909-lab-6-3j4c | https://roman-rezinkin.github.io/DPS909_Docusaurus/ | [109fe39](https://github.com/roman-rezinkin/RomanStaticSG/commit/109fe39e5e604c22fddb12044cfe4fc04bc9efa4) |
 |Gustavo Tavares  | https://dev.to/gmotgit/osd600-lab-06-4c9i| https://osd-600-lab-06-site.vercel.app/ | [37d7bfd9](https://github.com/GMOTGIT/GMOT-SSG/commit/37d7bfd9f9393e6b57d30a52d32bb9bc497e38e6) |
+|Emily Phan | [blog]() | https://hphan9.github.io/emilyPage/ | [issue]()
