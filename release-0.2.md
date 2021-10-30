@@ -1019,3 +1019,30 @@ Please add a section for yourself to this document, copy/pasting the template be
 4.
 
 ***
+
+***
+
+#### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
+
+##### Issues
+
+1. https://github.com/befreestudios-io/web-components-sandbox/issues/5
+2. https://github.com/dschandrasekara/learn-typescript/issues/86
+3. https://github.com/trebol-ecommerce/ngx-trebol-frontend/issues/80
+4. In process
+
+##### Pull Requests
+
+1. https://github.com/befreestudios-io/web-components-sandbox/pull/7
+2. https://github.com/dschandrasekara/learn-typescript/pull/93
+3. https://github.com/trebol-ecommerce/ngx-trebol-frontend/pull/95
+4. In process
+
+##### Blog Posts
+
+1. https://dev.to/tcvan0707/osd600-hacktoberfest-1-552c
+2. https://dev.to/tcvan0707/osd600-hacktoberfest-2-1fmk
+3. https://dev.to/tcvan0707/osd600-hacktoberfest-3-15li
+4. In process
+
+***
