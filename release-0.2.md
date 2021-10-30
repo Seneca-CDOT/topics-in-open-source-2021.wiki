@@ -330,7 +330,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/pandanoxes/my-first-contribution-to-a-open-sources-p5j
 2. https://dev.to/pandanoxes/first-contribution-on-a-react-native-repo-29ee
-3. (In process)
+3. https://dev.to/pandanoxes/hacktoberfest-3-canvasboard-401o
 4. (In process)
 
 ***
