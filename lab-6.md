@@ -111,5 +111,4 @@ When you have completed all the requirements above, please add your details to t
 | Antonio Bennett | [Blog](https://dev.to/antoniobennett/meta-programming-56j3) | [Docusaurus Demo](https://antonio-bennett.github.io/docusaurus-demo/) | [fb117cf4](https://github.com/Antonio-Bennett/rssg/commit/fb117cf4) |
 |Gus McCallum | [Blog](https://dev.to/gusmccallum/lab-6-1e40) | | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/4311327116a319d3c4cc6781010c2bc2a930ab89) |
 | Reza Poursafa | https://medium.com/@rezapscodes/osd600-using-docusaurus-for-documentation-be69ce9a63a2 | https://reza9472.github.io/Docusaurus/ | [3e26a86](https://github.com/Reza9472/StaticSiteGenerator/pull/25/commits/3e26a8606e6fbac706962de64331a7cc1c02df45)
-| Vivian Vu | https://dev.to/vivianvu/osd600-adding-new-feature-from-docusaurus-1k7l | https://hlavu.github.io/Docusaurus-Sample/ | [fbdf8e4](https://github.com/hlavu/my-ssg/commit/fbdf8e4866787c48425fab5a1303c25004f286ae)
- |
+| Vivian Vu | https://dev.to/vivianvu/osd600-adding-new-feature-from-docusaurus-1k7l | https://hlavu.github.io/Docusaurus-Sample/ | [fbdf8e4](https://github.com/hlavu/my-ssg/commit/fbdf8e4866787c48425fab5a1303c25004f286ae)|
