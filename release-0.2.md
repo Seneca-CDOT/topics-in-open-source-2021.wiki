@@ -178,16 +178,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1.  https://github.com/microsoft/Quantum/issues/432 (assigned)
-2.  https://github.com/ManimCommunity/manim/issues/1172 (assigned)
-3.  https://github.com/sevazhidkov/prompts-ai/issues/9 (created)
-4.  (upcoming)
+1.  https://github.com/microsoft/Quantum/issues/432
+2.  https://github.com/ManimCommunity/manim/issues/1172
+3.  https://github.com/sevazhidkov/prompts-ai/issues/9
+4.  https://github.com/chengstone/cchess-zero/issues/16
 
 ##### Pull Requests
 1.  https://github.com/microsoft/Quantum/pull/556
 2.  https://github.com/ManimCommunity/manim/pull/2184
 3.  https://github.com/sevazhidkov/prompts-ai/pull/10
-4.  (upcoming)
+4.  https://github.com/chengstone/cchess-zero/pull/17
 
 ##### Blog Posts
 1.  https://ycechung-opensource.blogspot.com/2021/10/osd600-first-hacktoberfest-issue.html
