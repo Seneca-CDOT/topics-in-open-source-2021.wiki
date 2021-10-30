@@ -983,3 +983,31 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 
 ***
+
+***
+
+#### [tuanthanh2067](https://github.com/tuanthanh2067) - Tuan Thanh Tan
+
+##### Issues
+
+* https://github.com/code4romania/seismic-risc/issues/743
+* https://github.com/redxzeta/Awesome-Adoption/issues/88#event-5389901775
+* https://github.com/rosekamallove/youtemy/issues/67#event-5535743028
+* https://github.com/NotWoods/maskable/issues/29#event-5508934394
+
+##### Pull Requests
+
+1. https://github.com/code4romania/seismic-risc/pull/748
+1. https://github.com/redxzeta/Awesome-Adoption/pull/90
+1. https://github.com/rosekamallove/youtemy/pull/75
+1. https://github.com/NotWoods/maskable/pull/65
+
+##### Blog Posts
+
+1. https://dev.to/tuanthanh2067/my-first-pr-in-hacktoberfest-2021-2dcf
+1. https://dev.to/tuanthanh2067/my-second-accepted-pr-for-hacktoberfest-4ip2
+1. https://dev.to/tuanthanh2067/my-third-accepted-pr-on-github-hacktoberfest-51bm
+1. https://dev.to/tuanthanh2067/my-fourth-accepted-pr-on-github-hacktoberfest-jla
+1. https://student.blog.com/hacktoberfest-recap
+
+***
