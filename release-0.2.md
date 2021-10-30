@@ -251,17 +251,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/trebol-ecommerce/spring-boot-backend/issues/14
 2. https://github.com/trebol-ecommerce/spring-boot-backend/issues/56
 3. https://github.com/meilisearch/meilisearch-java/issues/128
+4. https://github.com/assertj/assertj-core/issues/2378
 
 
 ##### Pull Requests
 1. https://github.com/trebol-ecommerce/spring-boot-backend/pull/59
 2. https://github.com/trebol-ecommerce/spring-boot-backend/pull/60
 3. https://github.com/meilisearch/meilisearch-java/pull/251
+4. https://github.com/assertj/assertj-core/pull/2387
 
 ##### Blog Posts
 
 1. https://tracy016.medium.com/osd600-first-hacktoberfest-contribution-d11d5cba7c58
-2. https://tracy016.medium.com/osd600-contributing-to-melisearchs-documentation-c34443da356b
+2. https://tracy016.medium.com/osd600-week3-35c679040f48
+3. https://tracy016.medium.com/osd600-contributing-to-melisearchs-documentation-c34443da356b
+4. https://tracy016.medium.com/osd600-contributing-to-assertj-core-87c7007388cb ​
 ***
 
 #### [AmasiaNalbandian](https://github.com/AmasiaNalbandian) - Amasia Nalbandian
