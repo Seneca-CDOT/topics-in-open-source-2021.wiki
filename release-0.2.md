@@ -450,12 +450,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2299
 2. https://github.com/WordPress/openverse-catalog/issues/176
-3. https://github.com/microsoft/fluentui/issues/20166
+3. https://github.com/mihaiborbea/recipe-app/issues/25
+4. https://github.com/Mayank0255/Atari-Space-Invaders/issues/19
 
 ##### Pull Requests 
 1. https://github.com/Seneca-CDOT/telescope/pull/2336
 2. https://github.com/WordPress/openverse-catalog/pull/230
-3. https://github.com/microsoft/fluentui/pull/20229
+3. https://github.com/mihaiborbea/recipe-app/pull/28
+4. https://github.com/Mayank0255/Atari-Space-Invaders/pull/23
 
 ##### Blog Posts
 1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
