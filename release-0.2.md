@@ -1020,8 +1020,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-***
-
 #### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
 
 ##### Issues
