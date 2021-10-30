@@ -994,7 +994,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/tuanthanh2067/my-second-accepted-pr-for-hacktoberfest-4ip2
 1. https://dev.to/tuanthanh2067/my-third-accepted-pr-on-github-hacktoberfest-51bm
 1. https://dev.to/tuanthanh2067/my-fourth-accepted-pr-on-github-hacktoberfest-jla
-1. https://student.blog.com/hacktoberfest-recap
+1. https://dev.to/tuanthanh2067/recap-of-my-experience-with-hacktoberfest-2021-22j5
 
 ***
 
