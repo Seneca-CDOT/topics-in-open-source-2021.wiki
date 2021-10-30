@@ -543,16 +543,25 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/MareikeW/dashboard-project/issues/34
+2. https://github.com/vaishnav-sh/todo-app/issues/29
+3. https://github.com/MSTC-DA-IICT/REST-API-Node/issues/59
+4. https://github.com/aadityamp01/Androapps/issues/53
 
 
 ##### Pull Requests
 
 1. https://github.com/MareikeW/dashboard-project/pull/38
+2. https://github.com/vaishnav-sh/todo-app/pull/45
+3. https://github.com/MSTC-DA-IICT/REST-API-Node/pull/60
+4. https://github.com/aadityamp01/Androapps/pull/67
 
 
 ##### Blog Posts
 
 1. https://dev.to/vivianvu/osd600-my-first-hacktoberfest-contribution-1cl6
+2.
+3.
+4.
 
 ***
 #### [Yoda-Canada](https://github.com/Yoda-Canada) - Tengzhen Zhao
