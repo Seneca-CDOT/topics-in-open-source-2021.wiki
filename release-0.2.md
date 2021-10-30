@@ -995,7 +995,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ***
 
-#### [hlavu](https://github.com/hlavu) - Vivian 
+#### [hlavu](https://github.com/hlavu) - Vivian Vu
 
 ##### Issues
 
@@ -1015,7 +1015,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/vivianvu/osd600-my-first-hacktoberfest-contribution-1cl6
 2. https://dev.to/vivianvu/osd600-my-second-hacktoberfest-contribution-4530
-3.
+3. https://dev.to/vivianvu/osd600-my-third-hacktoberfest-contribution-pie
 4.
 
 ***
