@@ -117,3 +117,4 @@ When you have completed all the requirements above, please add your details to t
 |Roxanne Lee | https://medium.com/@Roxanne.Lee/lab-6-docusaurus-2e1d31e15c83 | [Sample Site](https://rclee91.github.io/sampleDocu/) |[3384cee](https://github.com/rclee91/SiteGen/commit/3384cee) | 
 |Ritik Bheda| https://dev.to/ritikbheda/adding-docusaurus-site-4gih | [GitHub Page](https://ritikbheda.github.io/docusaurus) |[commit](https://github.com/ritikbheda/docusaurus) | 
 |Jun Song| https://dev.to/ritikbheda/adding-docusaurus-site-4gih | [GitHub Page](https://ritikbheda.github.io/docusaurus) |[commit](https://github.com/ritikbheda/docusaurus) | 
+|Andrei Batomunkuev| https://medium.com/@andreibatomunkuev/implementing-features-from-docusaurus-b76e5515f984 | [Docusaurus Example](https://abatomunkuev.github.io/docusaurus_OSD600/) | [Squashed commit](https://github.com/abatomunkuev/static_site_generator/commit/2e40e9b2d4a04d3dc5637161ffdc96a4e78abcb9) |
