@@ -1016,7 +1016,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/vivianvu/osd600-my-first-hacktoberfest-contribution-1cl6
 2. https://dev.to/vivianvu/osd600-my-second-hacktoberfest-contribution-4530
 3. https://dev.to/vivianvu/osd600-my-third-hacktoberfest-contribution-pie
-4.
+4. https://dev.to/vivianvu/osd600-my-fourth-hacktoberfest-contribution-1a17
 
 ***
 
