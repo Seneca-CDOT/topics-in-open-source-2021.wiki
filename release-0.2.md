@@ -193,7 +193,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1.  https://ycechung-opensource.blogspot.com/2021/10/osd600-first-hacktoberfest-issue.html
 2.  https://ycechung-opensource.blogspot.com/2021/10/yet-another-successful-hacktoberfest.html
 3.  https://ycechung-opensource.blogspot.com/2021/10/deadlines-and-backup-plan-in.html
-4.  (upcoming)
+4.  https://ycechung-opensource.blogspot.com/2021/10/translated-chinese-version-of-alphazero.html
 
 ***
 
