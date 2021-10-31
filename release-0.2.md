@@ -474,6 +474,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/lyu4321/hacktoberfest-week-1-khe
 2. https://dev.to/lyu4321/hacktoberfest-week-2-2hlp
 3. https://dev.to/lyu4321/hacktoberfest-week3-b99
+4. https://dev.to/lyu4321/hacktoberfest-week-4-22ni
+5. https://dev.to/lyu4321/hacktoberfest-recap-f91
 
 ***
 #### [oliver-pham](https://github.com/oliver-pham) - Oliver Pham
