@@ -1099,3 +1099,26 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. 
 
 ***
+#### [tpmai](https://github.com/BeAmazedVariable) - James Mai
+
+##### Issues
+
+1. 
+2. 
+3. 
+4. 
+
+##### Pull Requests
+
+1. 
+2. 
+3. 
+4. 
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+4. 
+***
