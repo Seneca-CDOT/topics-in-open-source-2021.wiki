@@ -668,8 +668,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/jli/my-first-hacktoberfest-pr-3c9j
-1. 
-1. 
+1. https://dev.to/jli/hacktoberfest-pr-2-ji3
+1. https://dev.to/jli/my-3rd-hacktoberfest-pr-2p8h
 1. 
 
 ***
