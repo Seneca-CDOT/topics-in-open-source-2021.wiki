@@ -351,7 +351,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Seneca-CDOT/telescope/pull/2323
 2. https://github.com/medusajs/medusa/pull/534#event-5458335301
 3. https://github.com/medusajs/medusa/pull/545#event-5458875103
-4. https://github.com/Greenstand/treetracker-admin-client/pull/182 (waiting for review)
+4. https://github.com/Greenstand/treetracker-admin-client/pull/182
 
 ##### Blog Posts
 
