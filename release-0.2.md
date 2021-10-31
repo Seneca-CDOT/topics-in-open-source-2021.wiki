@@ -738,12 +738,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/Artificial-Brix/artix-component-library/issues/63
 2. https://github.com/akshat157/meditate-app/issues/32
+3. https://github.com/cisco-sbg-ui/atomic-react/issues/987
 ##### Pull Requests
 1. https://github.com/Artificial-Brix/artix-component-library/pull/68
 2. https://github.com/akshat157/meditate-app/pull/35
+3. https://github.com/cisco-sbg-ui/atomic-react/pull/992
 ##### Blog Posts
 1. https://dev.to/okimotomizuho/hacktoberfest-my-first-contribution-4enf
 2. https://dev.to/okimotomizuho/hacktoberfest-2021-my-second-contribution-50nl
+3. 
 ***
 
 #### [JiaHua-Zou](https://github.com/JiaHua-Zou?tab=repositories) - Jia Hua Zou
