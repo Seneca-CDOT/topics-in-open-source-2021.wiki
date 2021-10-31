@@ -404,6 +404,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/andrewillomitzer/openaq-my-first-open-source-pr-3k32
 2. https://dev.to/andrewillomitzer/testing-the-testers-jasmine-contribution-2i1g
 3. https://dev.to/andrewillomitzer/sometimes-its-the-little-things-3rd-pr-51hd
+4. https://dev.to/andrewillomitzer/setinterval-and-the-32-bit-debacle-5bnm
 ***
 #### [Antonio-Bennett](https://github.com/Antonio-Bennett) - Antonio Bennett
 
