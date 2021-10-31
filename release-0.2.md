@@ -612,19 +612,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2314
-2. (upcoming)
+2. https://github.com/MichaelCurrin/badge-generator/issues/117
 3. (upcoming)
 4. (upcoming)
 
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/2342
-2. (upcoming)
+2. https://github.com/MichaelCurrin/badge-generator/pull/125
 3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
 1. https://dev.to/jerryhue/my-first-time-contributing-to-telescope-5bfp
-2. (upcoming)
+2. https://dev.to/jerryhue/contributing-to-badge-generator-5a9
 3. (upcoming)
 4. (upcoming)
 
