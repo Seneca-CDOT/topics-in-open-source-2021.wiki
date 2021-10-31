@@ -962,14 +962,14 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/kubernetes/website/pull/30287
 2. https://github.com/Alexandria/match-three-game/pull/70
 3. https://github.com/Alexandria/match-three-game/pull/72
-4. 
+4. https://github.com/redxzeta/Awesome-Adoption/pull/214
 
 ##### Blog Posts
 
 1. https://dev.to/suhhee1011/my-first-blog-post-for-hactoberfest-386b
 2. https://dev.to/suhhee1011/adding-new-feature-on-open-source-project-p4e
 3. https://dev.to/suhhee1011/create-pull-request-of-what-i-found-4m2p
-4. 
+4. https://dev.to/suhhee1011/last-pull-request-for-hacktoberfest-5fle
 
 ***
 
