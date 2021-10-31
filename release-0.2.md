@@ -1105,21 +1105,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-1. 
-2. 
+1. https://github.com/aniket328/hacktober_website/issues/22
+2. https://github.com/pxblue/progress-icons/issues/19
 3. 
 4. 
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/aniket328/hacktober_website/pull/26
+2. https://github.com/pxblue/progress-icons/pull/20
 3. 
 4. 
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/beamazedvariable/joining-hackoctorbefest-and-the-first-2-pr-388k
 2. 
 3. 
 4. 
