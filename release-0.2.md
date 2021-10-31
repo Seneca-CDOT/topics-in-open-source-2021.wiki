@@ -445,6 +445,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://medium.com/@lmpham1/dps909-continuing-my-hacktoberfest-journey-f3b221ed13af
 3. https://medium.com/@lmpham1/dps909-third-week-of-hacktoberfest-8eeecf1df80f
 4. https://medium.com/@lmpham1/dps909-adding-a-new-command-to-a-discord-bot-for-hacktoberfest-2984f92bc024
+5. https://medium.com/@lmpham1/dps909-hacktoberfest-recap-ea3af09c6a7
 
 ***
 #### [lyu4321](https://github.com/lyu4321) - Leyang Yu
