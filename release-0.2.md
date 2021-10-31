@@ -474,16 +474,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Seneca-CDOT/telescope/issues/2212
 2. https://github.com/vector-im/element-web/issues/19180
 3. https://github.com/stepzen-samples/stepzen-spacex-graphql/issues/14
+4. https://github.com/appwrite/appwrite/issues/1920
 
 ##### Pull Requests 
 1. https://github.com/Seneca-CDOT/telescope/pull/2327
 2. https://github.com/matrix-org/matrix-react-sdk/pull/6898
 3. https://github.com/stepzen-samples/stepzen-spacex-graphql/pull/30
+4. https://github.com/appwrite/demos-for-functions/pull/248
 
 ##### Blog Posts
 1. https://dev.to/oliverpham/getting-started-with-hacktoberfest-4k3j
 2. https://dev.to/oliverpham/mistakes-to-avoid-before-submitting-your-pull-request-3nl8
 3. https://dev.to/oliverpham/learn-graphql-through-contributing-to-stepzen-6op
+4. https://dev.to/oliverpham/3-ways-to-get-unstuck-while-fixing-bugs-4ec9
 
 ***
 #### [GMOTGIT](https://github.com/GMOTGIT) - Gustavo Tavares
