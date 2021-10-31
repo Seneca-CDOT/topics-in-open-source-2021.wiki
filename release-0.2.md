@@ -834,7 +834,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/mozilla-mobile/focus-ios/pull/2589
 2. https://github.com/redxzeta/Awesome-Adoption/pull/175
 3. https://github.com/ACM-VIT/fludget/pull/295
-4. 
+4. https://github.com/bacloud14/WeatherVenue/pull/66
 
 ##### Blog Posts
 
