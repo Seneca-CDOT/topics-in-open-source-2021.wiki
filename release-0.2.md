@@ -392,11 +392,13 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/openaq/openaq-api/issues/467
 2. https://github.com/jasmine/jasmine/issues/1854
 3. https://github.com/openaq/openaq.org/issues/760
+4. https://github.com/kibertoad/toad-scheduler/issues/24
 ##### Pull Requests
 
 1. https://github.com/openaq/openaq-api/pull/482
 2. https://github.com/jasmine/jasmine/pull/1937
 3. https://github.com/openaq/openaq.org/pull/764/commits/63542a43055879de1092069d0e9d6cca3403d083
+4. https://github.com/kibertoad/toad-scheduler/pull/53
 ##### Blog Posts
 
 1. https://dev.to/andrewillomitzer/openaq-my-first-open-source-pr-3k32
