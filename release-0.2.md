@@ -1122,3 +1122,30 @@ Please add a section for yourself to this document, copy/pasting the template be
 3. 
 4. 
 ***
+
+***
+
+#### [dbelokon](https://github.com/dbelokon) - Diana Belokon
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2347
+* https://github.com/Seneca-CDOT/telescope/issues/2370 
+* https://github.com/MichaelCurrin/badge-generator/issues/122 
+* https://github.com/ustaxes/UsTaxes/issues/549 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2356 
+1. https://github.com/Seneca-CDOT/telescope/pull/2391 
+1. https://github.com/MichaelCurrin/badge-generator/pull/124 
+1. https://github.com/ustaxes/UsTaxes/pull/699 
+
+##### Blog Posts
+
+1. https://dev.to/belokond/first-time-participating-in-hacktoberfest-3ijb
+1. https://dev.to/belokond/hacktoberfest-contribution-one-line-of-code-36hb 
+1. https://dev.to/belokond/hacktoberfest-challenge-3-1482
+1. https://dev.to/belokond/hacktoberfest-final-challenge-42d 
+
+***
