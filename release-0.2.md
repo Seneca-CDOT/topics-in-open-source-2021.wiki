@@ -1057,3 +1057,27 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. In process
 
 ***
+#### [Xiongye Jiang](https://github.com/DerekJxy) - Xiongye Jiang
+
+##### Issues
+
+1. https://github.com/iamHrithikRaj/AMIMUN/issues/19
+2. https://github.com/TogaTech/helpful.js/issues/16
+3. 
+4. 
+
+##### Pull Requests
+
+1. https://github.com/iamHrithikRaj/AMIMUN/pull/24
+2. https://github.com/TogaTech/helpful.js/pull/20/files
+3. 
+4. 
+
+##### Blog Posts
+
+1. https://dev.to/derekjxy/first-hacktoberfest-contribution-2e8e
+2. https://dev.to/derekjxy/second-hacktoberfest-contribution-1o0p
+3. 
+4. 
+
+***
