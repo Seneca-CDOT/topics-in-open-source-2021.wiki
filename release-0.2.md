@@ -544,22 +544,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/nocodb/nocodb/issues/627
 2. https://github.com/Alexandria/match-three-game/issues/59
 3. https://github.com/tallboy/snowgo.at/issues/18
-4. https://github.com/rubyforgood/inkind-admin/issues/133
+4. https://github.com/askbuddie/buddies-tube/issues/24
 
 ##### Pull Requests
 
 1. https://github.com/nocodb/nocodb/pull/632
 2. https://github.com/Alexandria/match-three-game/pull/60
 3. https://github.com/tallboy/snowgo.at/pull/22
-4. (upcoming)
+4. https://github.com/askbuddie/buddies-tube/pull/25
 
 ##### Blog Posts
 
 1. https://dev.to/romanrezinkin/dps909-release-0-2-w1-11cf
 2. https://dev.to/romanrezinkin/dps909-release-02-w2-d75
 3. https://dev.to/romanrezinkin/dps909-release-02-w3-29p3
-4. (upcoming)
-
+4. https://dev.to/romanrezinkin/dps909-release-02-w4-55k9
 ***
 #### [Yoda-Canada](https://github.com/Yoda-Canada) - Tengzhen Zhao
 
