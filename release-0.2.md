@@ -645,23 +645,23 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/ustaxes/UsTaxes/issues/618
-1. 
-1.
-1.
+1. https://github.com/Project-Reclass/toynet-react/issues/248
+1. https://github.com/Seneca-CDOT/telescope/issues/653
+1. https://github.com/stxarixdust/looperman-desktop/issues/7
 
 ##### Pull Requests
 
 1. https://github.com/ustaxes/UsTaxes/pull/619
-1. 
-1.
-1.
+1. https://github.com/Project-Reclass/toynet-react/pull/250
+1. https://github.com/Seneca-CDOT/telescope/pull/2388
+1. https://github.com/stxarixdust/looperman-desktop/pull/13
 
 ##### Blog Posts
 
 1. https://dev.to/jli/my-first-hacktoberfest-pr-3c9j
-1.
-1.
-1.
+1. 
+1. 
+1. 
 
 ***
 
