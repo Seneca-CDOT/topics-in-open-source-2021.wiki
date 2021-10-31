@@ -934,25 +934,24 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/kubernetes/website/issues/29027 
-2. https://github.com/suhhee1011/match-three-game
-3. https://github.com/sButtons/sbuttons/issues/1563
-4. https://github.com/Alexandria/match-three-game/issues/33
+2. https://github.com/Alexandria/match-three-game/issues/33
+3. https://github.com/Alexandria/match-three-game/issues/71
+4. https://github.com/redxzeta/Awesome-Adoption/issues/145
 
 ##### Pull Requests
 
 1. https://github.com/kubernetes/website/pull/30287
 2. https://github.com/Alexandria/match-three-game/pull/70
-3. 
+3. https://github.com/Alexandria/match-three-game/pull/72
 4. 
 
 ##### Blog Posts
 
 1. https://dev.to/suhhee1011/my-first-blog-post-for-hactoberfest-386b
 2. https://dev.to/suhhee1011/adding-new-feature-on-open-source-project-p4e
-3. 
+3. https://dev.to/suhhee1011/create-pull-request-of-what-i-found-4m2p
 4. 
 
-***
 ***
 
 #### [DukeManh](https://github.com/Dukemanh) - Duc Bui Manh
