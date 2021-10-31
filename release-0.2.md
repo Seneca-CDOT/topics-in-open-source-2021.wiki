@@ -833,6 +833,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://github.com/redxzeta/Awesome-Adoption/issues/173
 3. https://github.com/ACM-VIT/fludget/issues/284
 4. https://github.com/bacloud14/WeatherVenue/issues/49
+5. https://github.com/Seneca-CDOT/telescope/issues/2377
 
 ##### Pull Requests
 
@@ -845,7 +846,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/japneetsingh035/hacktoberfest-progress-week-1-2-16gg
 2. https://dev.to/japneetsingh035/hacktoberfest-progress-week-3-17i9
-3. 
+3. https://dev.to/japneetsingh035/hacktoberfest-final-week-1056
 
 ***
 
