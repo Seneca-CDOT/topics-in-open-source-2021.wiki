@@ -970,6 +970,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/suhhee1011/adding-new-feature-on-open-source-project-p4e
 3. https://dev.to/suhhee1011/create-pull-request-of-what-i-found-4m2p
 4. https://dev.to/suhhee1011/last-pull-request-for-hacktoberfest-5fle
+5. https://dev.to/suhhee1011/ending-the-hacktoberfeset-kib
 
 ***
 
