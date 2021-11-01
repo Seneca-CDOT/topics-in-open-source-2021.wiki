@@ -1273,8 +1273,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://dev.to/qiwenyu/hacktoberfest-quelea-remove-redundant-import-statements-24mk
 2. https://dev.to/qiwenyu/hacktoberfest-ploomber-add-venv-directory-to-gitignore-363a
-3. https://student.blog.com/hacktoberfest-week-three
-4. https://student.blog.com/hacktoberfest-week-four
+3. https://dev.to/qiwenyu/hacktoberfest-flytekit-project-update-tuple-output-examples-3300
+4. https://dev.to/qiwenyu/hacktoberfest-flytesnacks-project-update-tuple-output-examples-2k4n
 5. https://dev.to/qiwenyu/hacktoberfest-recap-20
 
 ***
