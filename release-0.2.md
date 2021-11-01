@@ -634,13 +634,13 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/vikas-ukani/react-next-portfolio-dev/issues/6
 2. https://github.com/time-it-app/time-it-app/issues/3
 3. https://github.com/Yashdew/Assessor/issues/37
-4. (upcoming)
+4. https://github.com/drph4nt0m/avbot-charts/issues/353
 
 ##### Pull Requests
 1. https://github.com/vikas-ukani/react-next-portfolio-dev/pull/7
 2. https://github.com/time-it-app/time-it-app/pull/7, https://github.com/time-it-app/time-it-app/pull/9
 3. https://github.com/Yashdew/Assessor/pull/41
-4. (upcoming)
+4. https://github.com/drph4nt0m/avbot-charts/pull/356
 
 ##### Blog Posts
 1. https://dev.to/nguyenhung15913/first-pull-request-in-hacktoberfest-1fkm
