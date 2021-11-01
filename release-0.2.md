@@ -656,19 +656,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Seneca-CDOT/telescope/issues/2314
 2. https://github.com/MichaelCurrin/badge-generator/issues/117
 3. https://github.com/libp2p/rust-libp2p/issues/2259
-4. (upcoming)
+4. https://github.com/google/blockly/issues/5273
 
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/2342
 2. https://github.com/MichaelCurrin/badge-generator/pull/125
 3. https://github.com/libp2p/rust-libp2p/pull/2322
-4. (upcoming)
+4. https://github.com/google/blockly/pull/5656
 
 ##### Blog Posts
 1. https://dev.to/jerryhue/my-first-time-contributing-to-telescope-5bfp
 2. https://dev.to/jerryhue/contributing-to-badge-generator-5a9
 3. https://dev.to/jerryhue/contributing-to-rust-libp2p-cdd
-4. (upcoming)
+4. https://dev.to/jerryhue/contributing-to-blockly-46h2
 
 ***
 
