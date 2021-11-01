@@ -536,15 +536,25 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 1. https://github.com/chesslablab/php-chess/issues/76
+2. https://github.com/ACM-VIT/fludget/issues/279
+3. a. https://github.com/grommet/grommet/issues/5735
+3. b. https://github.com/DavidGolodetsky/GeekScore/issues/132
+4. https://github.com/directus/directus/issues/9167
 
 ##### Pull Requests
 
 1. https://github.com/chesslablab/php-chess/pull/82
-
+2. https://github.com/ACM-VIT/fludget/pull/312
+3. a. https://github.com/grommet/grommet/pull/5764
+3. b. https://github.com/DavidGolodetsky/GeekScore/pull/208
+4. https://github.com/directus/directus/pull/9267
 
 ##### Blog Posts
 
 1. https://medium.com/@Roxanne.Lee/hacktoberfest-week-1-fda1792d8d52
+2. https://medium.com/@Roxanne.Lee/hacktober-02-c508182532a1
+3. https://medium.com/@Roxanne.Lee/hacktober-03-498c2aaf5dd1
+4. https://medium.com/@Roxanne.Lee/hacktober-04-b7c4cd479e45
 
 ***
 #### [roman-rezinkin](https://github.com/roman-rezinkin) - Roman Rezinkin
