@@ -729,13 +729,13 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2325
 2. https://github.com/google/site-kit-wp/issues/4227
-3. (upcoming)
-4. (upcoming)
+3. https://github.com/notifirehq/notifire/issues/57
+4. https://github.com/Seneca-CDOT/telescope/issues/2387
 
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/2343
 2. https://github.com/google/site-kit-wp/pull/4233
-3. (upcoming)
+3. https://github.com/notifirehq/notifire/pull/65
 4. (upcoming)
 
 ##### Blog Posts
