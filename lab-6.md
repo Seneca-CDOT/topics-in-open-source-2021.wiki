@@ -124,3 +124,5 @@ When you have completed all the requirements above, please add your details to t
 | James Mai | [Blog](https://dev.to/beamazedvariable/lab-6-experience-a-mature-ssg-project-hb9) | [Docusaurus demo](https://beamazedvariable.github.io/docusaurus_testing/) | [051a53](https://github.com/BeAmazedVariable/TS-SSG/commit/051a53ccf4a35ee47a03760cc0fb406bcce5bdf9) |
 | Jia Hua Zou | https://medium.com/@jhzou/inspired-by-docusaurus-1ee44a9ef823 | https://jiahua-zou.github.io/JiaHua-Zou-docusaurus-demo/ | [72af92a](https://github.com/JiaHua-Zou/Jia_SSG/commit/8712f47824bfb41491e269d4ed49cdd0c68a2e1b) |
 | Luigi Zaccagnini | https://dev.to/luigizaccagnini/inspired-to-improve-octo-4gmj | https://luigizaccagnini.github.io/docusaurus-demo/ | [1aa2423](https://github.com/LuigiZaccagnini/octo/commit/1aa2423ed0a119141a0901871fb2e94e3a8b63dd) |
+|Qiwen Yu|[blog](https://dev.to/qiwenyu/lab-6-learn-from-docusaurus-for-my-ssg-texthtmlpress-15ie)|https://qiwen-yu.github.io/docusarus-example/|
+[9a3b38e](https://github.com/Qiwen-Yu/TextHTMLPress/commit/9a3b38e8964426c1da4149767cd4e41c56853828)|
