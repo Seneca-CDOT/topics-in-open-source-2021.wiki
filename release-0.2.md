@@ -789,7 +789,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 1. https://dev.to/okimotomizuho/hacktoberfest-my-first-contribution-4enf
 2. https://dev.to/okimotomizuho/hacktoberfest-2021-my-second-contribution-50nl
-3. 
+3. https://dev.to/okimotomizuho/hacktoberfest-2021-my-third-contribution-5h51
 ***
 
 #### [JiaHua-Zou](https://github.com/JiaHua-Zou?tab=repositories) - Jia Hua Zou
