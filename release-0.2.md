@@ -1257,7 +1257,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/irenejoeunpark/my-first-pull-request-on-hacktoberfest-2021-3mho
 2. 
 3. 
 4. 
