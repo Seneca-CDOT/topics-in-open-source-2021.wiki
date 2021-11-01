@@ -245,6 +245,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/menghif/hacktoberfest-2-3j2j
 3. https://dev.to/menghif/contributing-to-mozilla-45l2
 4. https://dev.to/menghif/adding-a-feature-to-telescope-adi
+5. https://dev.to/menghif/hacktoberfest-recap-2bbp
 
 ***
 #### [trangntt-016](https://github.com/trangntt-016) - Trang Nguyen
