@@ -1274,7 +1274,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/qiwenyu/hacktoberfest-quelea-remove-redundant-import-statements-24mk
-1. https://student.blog.com/hacktoberfest-week-two
+1. https://dev.to/qiwenyu/hacktoberfest-ploomber-add-venv-directory-to-gitignore-363a
 1. https://student.blog.com/hacktoberfest-week-three
 1. https://student.blog.com/hacktoberfest-week-four
 1. https://student.blog.com/hacktoberfest-recap
