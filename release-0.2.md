@@ -1267,16 +1267,16 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Pull Requests
 
 1. https://github.com/quelea-projection/Quelea/pull/498
-1. https://github.com/ploomber/ploomber/pull/394
-1. https://github.com/flyteorg/flytekit/pull/726
-1. https://github.com/flyteorg/flytesnacks/pull/465
+2. https://github.com/ploomber/ploomber/pull/394
+3. https://github.com/flyteorg/flytekit/pull/726
+4. https://github.com/flyteorg/flytesnacks/pull/465
 
 ##### Blog Posts
 
 1. https://dev.to/qiwenyu/hacktoberfest-quelea-remove-redundant-import-statements-24mk
-1. https://dev.to/qiwenyu/hacktoberfest-ploomber-add-venv-directory-to-gitignore-363a
-1. https://student.blog.com/hacktoberfest-week-three
-1. https://student.blog.com/hacktoberfest-week-four
-1. https://student.blog.com/hacktoberfest-recap
+2. https://dev.to/qiwenyu/hacktoberfest-ploomber-add-venv-directory-to-gitignore-363a
+3. https://student.blog.com/hacktoberfest-week-three
+4. https://student.blog.com/hacktoberfest-week-four
+5. https://dev.to/qiwenyu/hacktoberfest-recap-20
 
 ***
