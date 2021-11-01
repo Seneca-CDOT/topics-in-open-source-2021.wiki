@@ -729,13 +729,13 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2325
 2. https://github.com/google/site-kit-wp/issues/4227
-3. https://github.com/notifirehq/notifire/issues/57
-4. https://github.com/Seneca-CDOT/telescope/issues/2387
+3. (upcoming)
+4. (upcoming)
 
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/2343
 2. https://github.com/google/site-kit-wp/pull/4233
-3. https://github.com/notifirehq/notifire/pull/65
+3. (upcoming)
 4. (upcoming)
 
 ##### Blog Posts
@@ -855,12 +855,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/pandas-dev/pandas/issues/41676
+2. https://github.com/optuna/optuna/issues/3037
 
 ##### Pull Requests
 1. https://github.com/pandas-dev/pandas/pull/44007
+2. https://github.com/optuna/optuna/pull/3070
 
 ##### Blog Posts
 1. https://medium.com/@andreibatomunkuev/my-first-contribution-to-data-science-open-source-project-300af1f8ac38
+2. https://medium.com/@andreibatomunkuev/contributing-to-machine-learning-open-source-project-writing-unit-tests-84ccfbc2a86b
 
 ***
 
