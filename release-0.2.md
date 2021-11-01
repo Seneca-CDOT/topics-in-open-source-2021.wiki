@@ -756,14 +756,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/hakash/termit/issues/11
-2.
+2. https://github.com/pixijs/pixijs/issues/7159
+3. https://github.com/anjali1102/Hacktober2021/issues/11
+4. https://github.com/lablnet/board/issues/17
 
 ##### Pull Requests
 1. https://github.com/hakash/termit/pull/20
-2. 
+2. https://github.com/pixijs/pixijs/pull/7876/files
+3. https://github.com/anjali1102/Hacktober2021/pull/85
+4. https://github.com/lablnet/board/pull/19
+
 ##### Blog Posts
 1. https://medium.com/@rezapscodes/my-first-contribution-to-hacktoberfest-8d7d91c64f22
-2.
+2. https://medium.com/@rezapscodes/my-second-project-in-hacktoberfest-6f45bb835b58
+3. https://medium.com/@rezapscodes/my-third-contribution-to-hacktoberfest-bb8b67f450a6
+4. https://medium.com/@rezapscodes/my-last-contribution-to-hacktobrefest-906f8c86e8a6
 
 ***
 
