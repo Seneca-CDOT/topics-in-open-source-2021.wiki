@@ -1254,3 +1254,29 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. 
 
 ***
+
+#### [Qiwen-Yu](https://github.com/Qiwen-Yu) - Qiwen Yu
+
+##### Issues
+
+* https://github.com/quelea-projection/Quelea/issues/393
+* https://github.com/ploomber/ploomber/issues/330
+* https://github.com/flyteorg/flyte/issues/1710
+* https://github.com/flyteorg/flyte/issues/1710
+
+##### Pull Requests
+
+1. https://github.com/quelea-projection/Quelea/pull/498
+1. https://github.com/ploomber/ploomber/pull/394
+1. https://github.com/flyteorg/flytekit/pull/726
+1. https://github.com/flyteorg/flytesnacks/pull/465
+
+##### Blog Posts
+
+1. https://student.blog.com/hacktoberfest-week-one
+1. https://student.blog.com/hacktoberfest-week-two
+1. https://student.blog.com/hacktoberfest-week-three
+1. https://student.blog.com/hacktoberfest-week-four
+1. https://student.blog.com/hacktoberfest-recap
+
+***
