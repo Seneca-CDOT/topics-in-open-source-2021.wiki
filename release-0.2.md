@@ -970,16 +970,18 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 
 * [Issue 1](https://github.com/SuperFola/pataro/issues/13)
-
+* [Issue 2](https://github.com/Cockatrice/Cockatrice/issues/4332)
 
 ##### Pull Requests
-
+1. TODO
+2. [PR 2](https://github.com/Cockatrice/Cockatrice/pull/4455)
 
 
 ##### Blog Posts
 
 1. [Blog 1](https://dev.to/gusmccallum/hacktoberfest-1-3f1j)
 2. [Blog 2](https://dev.to/gusmccallum/hacktoberfest-2-35m0)
+3. [Blog 3](https://dev.to/gusmccallum/hacktoberfest-3-3kdb)
 
 ***
 
