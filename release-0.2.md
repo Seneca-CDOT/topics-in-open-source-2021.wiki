@@ -854,6 +854,8 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Issues
 1. https://github.com/pandas-dev/pandas/issues/41676
 2. https://github.com/optuna/optuna/issues/3037
+3. https://github.com/numpy/numpy/issues/20239
+4. https://github.com/mlflow/mlflow/issues/4897
 
 ##### Pull Requests
 1. https://github.com/pandas-dev/pandas/pull/44007
