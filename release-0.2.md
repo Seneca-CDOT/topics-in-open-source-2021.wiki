@@ -1160,23 +1160,23 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/aniket328/hacktober_website/issues/22
 2. https://github.com/pxblue/progress-icons/issues/19
-3. 
-4. 
+3. https://github.com/Seneca-CDOT/telescope/issues/2362
+4. https://github.com/Seneca-CDOT/telescope/issues/2407
 
 ##### Pull Requests
 
 1. https://github.com/aniket328/hacktober_website/pull/26
 2. https://github.com/pxblue/progress-icons/pull/20
-3. 
-4. 
+3. https://github.com/Seneca-CDOT/telescope/pull/2386
+4. https://github.com/Seneca-CDOT/telescope/pull/2408#event-5544732573
+5. https://github.com/Seneca-CDOT/telescope/pull/2400   
 
 ##### Blog Posts
 
 1. https://dev.to/beamazedvariable/joining-hackoctorbefest-and-the-first-2-pr-388k
-2. 
-3. 
-4. 
-***
+2. https://dev.to/beamazedvariable/my-third-pr-contribute-to-telescope-4h1f
+3. https://dev.to/beamazedvariable/my-last-contributions-for-hackoctoberfest-19bo
+4. https://dev.to/beamazedvariable/hackoctober-recap-5a1g
 
 ***
 
