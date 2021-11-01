@@ -1201,3 +1201,28 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/belokond/hacktoberfest-final-challenge-42d 
 
 ***
+
+#### [ritikbheda](https://github.com/ritikbheda) - Ritik Bheda
+
+##### Issues
+
+* https://github.com/refined-github/refined-github/issues/4871
+* https://github.com/npmhub/npmhub/issues/143
+* https://github.com/fregante/github-issue-link-status/issues/59
+* https://github.com/npmhub/npmhub/issues/145
+
+##### Pull Requests
+
+1. https://github.com/refined-github/refined-github/pull/4875
+1. https://github.com/npmhub/npmhub/pull/144
+1. https://github.com/fregante/github-issue-link-status/pull/65
+1. https://github.com/npmhub/npmhub/pull/146
+
+##### Blog Posts
+
+1. https://dev.to/ritikbheda/removing-the-white-node-from-1fe0
+1. https://dev.to/ritikbheda/fixing-csshtml-for-match-the-format-on-the-page-12da
+1. https://dev.to/ritikbheda/using-npm-package-icons-instead-of-local-4p5c
+1. https://dev.to/ritikbheda/showing-versions-of-the-dependencies-kme
+
+***
