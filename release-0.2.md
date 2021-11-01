@@ -556,6 +556,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://medium.com/@Roxanne.Lee/hacktober-02-c508182532a1
 3. https://medium.com/@Roxanne.Lee/hacktober-03-498c2aaf5dd1
 4. https://medium.com/@Roxanne.Lee/hacktober-04-b7c4cd479e45
+5. https://medium.com/@Roxanne.Lee/hacktober-recap-8f695ca6ef17
 
 ***
 #### [roman-rezinkin](https://github.com/roman-rezinkin) - Roman Rezinkin
