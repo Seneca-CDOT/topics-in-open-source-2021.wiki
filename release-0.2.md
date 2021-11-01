@@ -919,16 +919,19 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/taosdata/TDengine/issues/8297
 2. https://github.com/dschandrasekara/learn-typescript/issues/72
 3. https://github.com/atapas/webapis-playground/issues/25
+4.
 
 ##### Pull Requests
 1. https://github.com/taosdata/TDengine/pull/8300
-2. https://github.com/atapas/webapis-playground/pull/103
-3.
+2. https://github.com/dschandrasekara/learn-typescript/pull/98
+3. https://github.com/atapas/webapis-playground/pull/103
+4.
 
 ##### Blog Posts
 1. https://dev.to/jjung99/stepping-into-the-real-open-source-by-first-contribution-bac
 2. https://dev.to/jjung99/code-design-pattern-singleton-55nk
 3. https://dev.to/jjung99/og-image-error-2n7p
+4.
 
 ***
 
