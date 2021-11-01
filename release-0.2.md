@@ -274,18 +274,26 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-* https://github.com/Seneca-CDOT/telescope/issues/2301
-<!--- * https://github.com/example2/issues/2
-* https://github.com/example3/issues/3
-* https://github.com/example4/issues/4 --->
+##### Issues
+
+* [Issue 1](https://github.com/Seneca-CDOT/telescope/issues/2301)
+* [Issue 2](https://github.com/mgreiler/se-unlocked/issues/113)
+* [Issue 3](https://github.com/Seneca-CDOT/telescope/issues/1974)
+* 
 
 ##### Pull Requests
 
-1. 
+1. [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2338)
+2. [PR 2](https://github.com/mgreiler/se-unlocked/pull/116)
+3. [PR 3](https://github.com/Seneca-CDOT/telescope/pull/2422)
+4. 
 
 ##### Blog Posts
 
-1. 
+1. [Small changes make a big impact](https://dev.to/amasianalbandian/hacktoberfest-small-changes-make-a-big-impact-29aj)
+2. [Different uses of GitHub](https://dev.to/amasianalbandian/hacktoberfest-different-uses-of-github-1ahl)
+3. [Learning new technologies](https://dev.to/amasianalbandian/hacktoberfest-learning-new-technologies-14j4)
+4. 
 
 ***
 #### [kiennguyenchi](https://github.com/kiennguyenchi) - Chi Kien Nguyen
