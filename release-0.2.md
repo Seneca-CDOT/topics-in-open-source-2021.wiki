@@ -394,29 +394,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. [https://dev.to/mkim219/hacktoberfest-4-1844](https://dev.to/mkim219/hacktoberfest-4-1844)
 
 ***
-#### [dhillonks](https://github.com/GitHubUserName) - Kunwarvir Dhillon
-##### Issues
-
-* https://github.com/Seneca-CDOT/telescope/issues/2384
-* https://github.com/grommet/grommet/issues/5735
-* https://github.com/grommet/grommet/issues/5735
-* https://github.com/redxzeta/Awesome-Adoption/issues/207
-
-##### Pull Requests
-
-1. https://github.com/Seneca-CDOT/telescope/pull/2392
-2. https://github.com/grommet/grommet/pull/5737
-3. https://github.com/grommet/grommet/pull/5740
-4. https://github.com/redxzeta/Awesome-Adoption/pull/210
-
-##### Blog Posts
-
-1. https://dev.to/dhillonks/fixing-a-bug-in-an-open-source-project-telescope-akc
-2. https://dev.to/dhillonks/working-on-grommet-8lc
-3. https://dev.to/dhillonks/hacktoberfest-3rd-contribution-5bdl
-4. https://dev.to/dhillonks/adding-a-new-component-for-my-fourth-hacktoberfest-contribution-4k0o
-
-***
 #### [andrewillomitzer](https://github.com/AndreWillomitzer) - Andre Willomitzer
 
 ##### Issues
@@ -460,6 +437,29 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/antoniobennett/hacktoberfest-week-2-39l9
 3. (upcoming)
 4. (upcoming)
+
+***
+#### [dhillonks](https://github.com/GitHubUserName) - Kunwarvir Dhillon
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2384
+* https://github.com/grommet/grommet/issues/5735
+* https://github.com/grommet/grommet/issues/5735
+* https://github.com/redxzeta/Awesome-Adoption/issues/207
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2392
+2. https://github.com/grommet/grommet/pull/5737
+3. https://github.com/grommet/grommet/pull/5740
+4. https://github.com/redxzeta/Awesome-Adoption/pull/210
+
+##### Blog Posts
+
+1. https://dev.to/dhillonks/fixing-a-bug-in-an-open-source-project-telescope-akc
+2. https://dev.to/dhillonks/working-on-grommet-8lc
+3. https://dev.to/dhillonks/hacktoberfest-3rd-contribution-5bdl
+4. https://dev.to/dhillonks/adding-a-new-component-for-my-fourth-hacktoberfest-contribution-4k0o
 
 ***
 #### [Le Minh Pham](https://www.github.com/lmpham1)
