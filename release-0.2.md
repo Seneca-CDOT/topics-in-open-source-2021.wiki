@@ -538,7 +538,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/chesslablab/php-chess/issues/76
 2. https://github.com/ACM-VIT/fludget/issues/279
 3. a. https://github.com/grommet/grommet/issues/5735
-3. b. https://github.com/DavidGolodetsky/GeekScore/issues/132
+   b. https://github.com/DavidGolodetsky/GeekScore/issues/132
 4. https://github.com/directus/directus/issues/9167
 
 ##### Pull Requests
@@ -546,7 +546,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/chesslablab/php-chess/pull/82
 2. https://github.com/ACM-VIT/fludget/pull/312
 3. a. https://github.com/grommet/grommet/pull/5764
-3. b. https://github.com/DavidGolodetsky/GeekScore/pull/208
+   b. https://github.com/DavidGolodetsky/GeekScore/pull/208
 4. https://github.com/directus/directus/pull/9267
 
 ##### Blog Posts
