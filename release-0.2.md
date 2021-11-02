@@ -739,7 +739,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 1. https://dev.to/luigizaccagnini/first-pr-during-hacktoberfest-2021-mf
 2. https://dev.to/luigizaccagnini/contributing-to-a-google-open-source-project-5e37
-3 and 4. https://dev.to/luigizaccagnini/final-hacktoberfest-pull-requests-39p6
+3. https://dev.to/luigizaccagnini/final-hacktoberfest-pull-requests-39p6
 
 ***
 
