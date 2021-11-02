@@ -726,21 +726,20 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 1. https://github.com/Seneca-CDOT/telescope/issues/2325
-2. https://github.com/google/site-kit-wp/issues/4227
-3. (upcoming)
-4. (upcoming)
+2. https://github.com/google/site-kit-wp/issues/4227 + https://github.com/microsoft/playwright/issues/9434
+3. https://github.com/notifirehq/notifire/issues/57
+4. https://github.com/Seneca-CDOT/telescope/issues/2387
 
 ##### Pull Requests
 1. https://github.com/Seneca-CDOT/telescope/pull/2343
 2. https://github.com/google/site-kit-wp/pull/4233
-3. (upcoming)
+3. https://github.com/notifirehq/notifire/pull/65
 4. (upcoming)
 
 ##### Blog Posts
 1. https://dev.to/luigizaccagnini/first-pr-during-hacktoberfest-2021-mf
 2. https://dev.to/luigizaccagnini/contributing-to-a-google-open-source-project-5e37
-3. (upcoming)
-4. (upcoming)
+3 and 4. https://dev.to/luigizaccagnini/final-hacktoberfest-pull-requests-39p6
 
 ***
 
