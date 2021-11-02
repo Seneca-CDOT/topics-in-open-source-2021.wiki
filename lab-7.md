@@ -41,7 +41,7 @@ Pick a source code formatter for your SSG's language and add it to your repo.  H
 - JavaScript [Prettier](https://prettier.io/) or [Standard](https://standardjs.com/) 
 - Java [Google Java Format](https://github.com/google/google-java-format) 
 - Python [Black](https://pypi.org/project/black/) 
-- C# [CodeFormatter](https://github.com/dotnet/codeformatter) or [Reshaper](https://www.jetbrains.com/resharper/) 
+- C# [CodeFormatter](https://github.com/dotnet/codeformatter) or [Reshaper](https://www.jetbrains.com/resharper/) or [dotnet-format](https://github.com/dotnet/format)
 - Go [gofmt](https://golang.org/cmd/gofmt/)
 - Rust [rustfmt](https://rust-lang.github.io/rustfmt)
 - C++ [clang-format](https://www.clangpowertools.com/blog/getting-started-with-clang-format-style-options.html)
