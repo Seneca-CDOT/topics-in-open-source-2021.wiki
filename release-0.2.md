@@ -827,6 +827,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. https://github.com/Planet-NULLCAST/curriculum/pull/355
 
 ##### Blog Posts
+1. https://medium.com/@jhzou/hacktoberfest-ada786bc759a
 
 ***
 
