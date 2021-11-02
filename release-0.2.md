@@ -1245,7 +1245,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 * https://github.com/meilisearch/meilisearch-java/issues/270
 * https://github.com/gdscjgec/gdscjgec.github.io/issues/38#issuecomment-953101856
 * https://github.com/mohitbalwani/Citi-site/issues/1
-* https://github.com/aposin/gem/issues/35#issuecomment-954457563
+* https://github.com/meilisearch/meilisearch-java/issues/269
 
 ##### Pull Requests
 
