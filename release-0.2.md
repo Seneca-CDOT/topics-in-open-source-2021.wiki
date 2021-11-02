@@ -862,6 +862,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Pull Requests
 1. https://github.com/pandas-dev/pandas/pull/44007
 2. https://github.com/optuna/optuna/pull/3070
+3. https://github.com/numpy/numpy/pull/20282
 
 ##### Blog Posts
 1. https://medium.com/@andreibatomunkuev/my-first-contribution-to-data-science-open-source-project-300af1f8ac38
