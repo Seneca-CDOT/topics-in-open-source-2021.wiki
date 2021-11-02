@@ -1057,10 +1057,10 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Blog Posts
 
-1. TODO
-2. TODO
-3. TODO
-4. TODO
+1. [#1](https://medium.com/@manhducdkcb/hacktoberfest-1-contributing-to-telescope-841090a6c11)
+2. [#2](https://medium.com/@manhducdkcb/hacktoberfest-2-contributing-to-grafana-80f196d57402)
+3. [#3](https://medium.com/@manhducdkcb/hacktoberfest-3-contributing-to-redwoodjs-e8b0e7d874e2)
+4. [#4](https://medium.com/@manhducdkcb/hacktoberfest-4-integrating-gitpod-to-telescope-37b73229fe52)
 
 
 ***
