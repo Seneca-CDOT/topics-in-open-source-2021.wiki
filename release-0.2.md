@@ -1309,7 +1309,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 
 1. https://dev.to/hphan9/hacktoberfest-first-pr-32m6
-2. 
+2. https://dev.to/hphan9/working-on-generating-api-fixture-3amd
 3.
 4.
 5.
