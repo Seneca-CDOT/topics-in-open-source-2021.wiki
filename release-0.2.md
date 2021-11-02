@@ -1289,3 +1289,29 @@ Please add a section for yourself to this document, copy/pasting the template be
 5. https://dev.to/qiwenyu/hacktoberfest-recap-20
 
 ***
+
+#### [Emily Phan](https://github.com/hphan9) - Emily Phan
+
+##### Issues
+
+* https://github.com/kylecorry31/Trail-Sense/issues/213
+* https://github.com/medusajs/medusa/issues/468
+* https://github.com/xtreamsrl/clockify-nlp-bot/issues/67
+* https://github.com/code4romania/monitorizare-vot/issues/377
+
+##### Pull Requests
+
+1. https://hosted.weblate.org/projects/trail-sense/trail-sense-android/vi/
+2. https://github.com/medusajs/medusa/pull/541
+3. https://github.com/xtreamsrl/clockify-nlp-bot/pull/113
+4. https://github.com/code4romania/monitorizare-vot/pull/387
+
+##### Blog Posts
+
+1. https://dev.to/hphan9/hacktoberfest-first-pr-32m6
+2. 
+3.
+4.
+5.
+
+***
