@@ -132,4 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------|
 | Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-lab-7 | [fd61344](https://github.com/Andrewnt219/paper-csharp/commit/fd61344a96c7d31f980486de184626434c90003d) | 
-| Anatoliy Serputov | https://medium.com/p/42ffdb29b263/edit| [523858b](https://github.com/aserputov/QckStaticSiteGenerator/commit/523858b9e6a229652a815973ddd5cba2895cdc28) | 
+| Anatoliy Serputov | https://medium.com/@aserputov/how-to-follow-open-source-standards-42ffdb29b263| [523858b](https://github.com/aserputov/QckStaticSiteGenerator/commit/523858b9e6a229652a815973ddd5cba2895cdc28) | 
