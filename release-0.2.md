@@ -645,7 +645,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 1. https://dev.to/nguyenhung15913/first-pull-request-in-hacktoberfest-1fkm
 2. https://dev.to/nguyenhung15913/contribution-to-time-it-2iad
-3. (upcoming)
+3. https://dev.to/nguyenhung15913/contributed-to-assessor-2pn8
 4. https://dev.to/nguyenhung15913/contributed-to-avbot-charts-3389
 
 ***
