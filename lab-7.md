@@ -131,4 +131,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Git Commit URL                                                     |
 |---------------|-------------------------|--------------------------------------------------------------------|
-| Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-lab-7 | [0f910b9](https://github.com/Andrewnt219/paper-csharp/commit/0f910b9db6aeee9ae64918c2829ae3fbaad15a11) | 
+| Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-lab-7 | [fd61344](https://github.com/Andrewnt219/paper-csharp/commit/fd61344a96c7d31f980486de184626434c90003d) | 
