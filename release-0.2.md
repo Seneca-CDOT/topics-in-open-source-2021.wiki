@@ -867,6 +867,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 ##### Blog Posts
 1. https://medium.com/@andreibatomunkuev/my-first-contribution-to-data-science-open-source-project-300af1f8ac38
 2. https://medium.com/@andreibatomunkuev/contributing-to-machine-learning-open-source-project-writing-unit-tests-84ccfbc2a86b
+3. https://medium.com/@andreibatomunkuev/contributing-to-open-source-library-numpy-working-with-environment-variables-949df072110d
 
 ***
 
