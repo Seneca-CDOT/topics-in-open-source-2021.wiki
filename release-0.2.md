@@ -1255,7 +1255,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/meilisearch/meilisearch-java/pull/271#pullrequestreview-791560872
 2. https://github.com/gdscjgec/gdscjgec.github.io/pull/40
 3. https://github.com/mohitbalwani/Citi-site/pull/4
-4. 
+4. https://github.com/meilisearch/meilisearch-java/pull/274
 
 ##### Blog Posts
 
