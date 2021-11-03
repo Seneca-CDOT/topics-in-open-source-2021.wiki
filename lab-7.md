@@ -133,4 +133,5 @@ When you have completed all the requirements above, please add your details to t
 |---------------|-------------------------|--------------------------------------------------------------------|
 | Tuan Phong Nguyen | https://blog.andrewnt.dev/post/osd-600-lab-7 | [fd61344](https://github.com/Andrewnt219/paper-csharp/commit/fd61344a96c7d31f980486de184626434c90003d) | 
 | Anatoliy Serputov | https://medium.com/@aserputov/how-to-follow-open-source-standards-42ffdb29b263| [523858b](https://github.com/aserputov/QckStaticSiteGenerator/commit/523858b9e6a229652a815973ddd5cba2895cdc28) | 
-| Ahmad Rokay | https://dev.to/ar/formatting-and-linting-lab-7-5ff0 | [eb5a6f35](https://github.com/a-rokay/static-site-generator/commit/eb5a6f35d2877a0356a50287d40351f2429ea536)
+| Ahmad Rokay | https://dev.to/ar/formatting-and-linting-lab-7-5ff0 | [eb5a6f35](https://github.com/a-rokay/static-site-generator/commit/eb5a6f35d2877a0356a50287d40351f2429ea536) |
+| Eugene Chung | https://ycechung-opensource.blogspot.com/2021/11/osd600-lab-7-static-analysis-tooling.html | [cc92dc8](https://github.com/ycechungAI/cmd-ssg/commit/cc92dc8498a3540fec6469373430197fb58ee567) |
