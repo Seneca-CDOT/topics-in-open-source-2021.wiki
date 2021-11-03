@@ -983,7 +983,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. [Blog 1](https://dev.to/gusmccallum/hacktoberfest-1-3f1j)
 2. [Blog 2](https://dev.to/gusmccallum/hacktoberfest-2-35m0)
 3. [Blog 3](https://dev.to/gusmccallum/hacktoberfest-3-3kdb)
-
+4. [Blog 4](https://dev.to/gusmccallum/hacktoberfest-4-25bo)
 ***
 
 
