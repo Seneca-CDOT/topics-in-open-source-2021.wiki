@@ -78,3 +78,20 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-code-reviews
 
 ***
+
+#### [arokay](https://github.com/a-rokay) - Ahmad Rokay
+
+##### Issues
+
+1. https://github.com/takelley1/OCVBot/issues/7
+
+##### Pull Requests
+
+1. * https://github.com/takelley1/OCVBot/pull/8
+   * https://github.com/takelley1/OCVBot/pull/9
+
+##### Blog Posts
+
+1. 
+
+***
