@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/11/osd600-lab-7-static-analysis-tooling.html | [cc92dc8](https://github.com/ycechungAI/cmd-ssg/commit/cc92dc8498a3540fec6469373430197fb58ee567) |
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/osd-600-lab-07-4dl8 | [6a068c](https://github.com/tuanthanh2067/cv-ssg/commit/6a068cf0cce994bd61668d82d0c415ae2807559e) |
 | Diana Belokon | coming soon | coming soon |
+| Minsu Kim | https://dev.to/mkim219/formatter-linter-for-c-cb0 | [commit](https://github.com/mkim219/kimchi-ssg/commits/main) | 
