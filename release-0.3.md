@@ -94,7 +94,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/ar/first-pr-for-release-03-ii9
 2. 
 3. 
 
