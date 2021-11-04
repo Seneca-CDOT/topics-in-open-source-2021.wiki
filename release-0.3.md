@@ -88,8 +88,8 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. * https://github.com/takelley1/OCVBot/pull/8
-   * https://github.com/takelley1/OCVBot/pull/9
+1. https://github.com/takelley1/OCVBot/pull/8 \
+   https://github.com/takelley1/OCVBot/pull/9
 2. 
 
 ##### Blog Posts
