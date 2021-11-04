@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/osd-600-lab-07-4dl8 | [6a068c](https://github.com/tuanthanh2067/cv-ssg/commit/6a068cf0cce994bd61668d82d0c415ae2807559e) |
 | Diana Belokon | coming soon | coming soon |
 | Minsu Kim | https://dev.to/mkim219/formatter-linter-for-c-cb0 | [commit](https://github.com/mkim219/kimchi-ssg/commits/main) | 
+| Andre Willomitzer | https://dev.to/andrewillomitzer/linting-oxyclean-for-your-code-5jg | [f9591ce](https://github.com/AndreWillomitzer/textToHTML_V2/commit/f9591ce0215c88c7da3b54bc34cc5cd704e937d4) |
