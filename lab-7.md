@@ -139,3 +139,4 @@ When you have completed all the requirements above, please add your details to t
 | Diana Belokon | coming soon | coming soon |
 | Minsu Kim | https://dev.to/mkim219/formatter-linter-for-c-cb0 | [commit](https://github.com/mkim219/kimchi-ssg/commits/main) | 
 | Andre Willomitzer | https://dev.to/andrewillomitzer/linting-oxyclean-for-your-code-5jg | [f9591ce](https://github.com/AndreWillomitzer/textToHTML_V2/commit/f9591ce0215c88c7da3b54bc34cc5cd704e937d4) |
+| Minh Hang Nguyen | https://dev.to/minhhang107/adding-static-analysis-tools-to-ssg-5ao0 | [cb42061](https://github.com/minhhang107/mh-ssg/commit/cb420610496d510591b01dcc39be56dd564f714b) |
