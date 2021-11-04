@@ -141,4 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Andre Willomitzer | https://dev.to/andrewillomitzer/linting-oxyclean-for-your-code-5jg | [f9591ce](https://github.com/AndreWillomitzer/textToHTML_V2/commit/f9591ce0215c88c7da3b54bc34cc5cd704e937d4) |
 | Minh Hang Nguyen | https://dev.to/minhhang107/adding-static-analysis-tools-to-ssg-5ao0 | [cb42061](https://github.com/minhhang107/mh-ssg/commit/cb420610496d510591b01dcc39be56dd564f714b) |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/static-analysis-tooling-22e21a51d473 | [fcb00c2](https://github.com/rclee91/SiteGen/commit/fcb00c2) |
-| Chi Kien Nguyen | https://github.com/kiennguyenchi/potato-generator/commit/b5f1015d6f10895d42fb25259d458e5d9312fa32 | [commit](https://github.com/kiennguyenchi/potato-generator/commit/b5f1015d6f10895d42fb25259d458e5d9312fa32) |
+| Chi Kien Nguyen | https://dev.to/kiennguyenchi/c-static-analysis-tool-4f46 | [commit](https://github.com/kiennguyenchi/potato-generator/commit/b5f1015d6f10895d42fb25259d458e5d9312fa32) |
