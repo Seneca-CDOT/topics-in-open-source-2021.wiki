@@ -84,14 +84,18 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/takelley1/OCVBot/issues/7
+2. https://github.com/Seneca-ICTOER/IPC144/issues/33
 
 ##### Pull Requests
 
 1. * https://github.com/takelley1/OCVBot/pull/8
    * https://github.com/takelley1/OCVBot/pull/9
+2. 
 
 ##### Blog Posts
 
 1. 
+2. 
+3. 
 
 ***
