@@ -149,3 +149,4 @@ When you have completed all the requirements above, please add your details to t
 | Gustavo Tavares          | https://dev.to/gmotgit/osd600-lab-07-3pbj      | [8770a47](https://github.com/GMOTGIT/GMOT-SSG/commit/8770a47a838fd2952643154a851f473d028343aa)                                                    |
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/adding-more-tools-to-dev-environment-502e | [PR](https://github.com/TueNguyen2911/tue-1st-ssg/pulls?q=is%3Apr+is%3Aclosed) |
 | Joshua Li | https://dev.to/jli/learning-how-to-use-static-analysis-tools-jie | [3107d05](https://github.com/joshuali7536/LennahSSG/commit/3107d0551b2279491dc0ccdea08f196c4708edf4) |
+| Xiongye Jiang | https://dev.to/derekjxy/prettier-eslint-4ebj | [cdf3b06](https://github.com/DerekJxy/My-First-SSG/commit/cdf3b060b0cc11b72e485b8dd73584a52ae9a61f) |
