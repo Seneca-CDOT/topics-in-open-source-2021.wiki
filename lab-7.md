@@ -158,3 +158,4 @@ When you have completed all the requirements above, please add your details to t
 | Japneet Singh Kalra | Coming soon | Coming soon
 | Luigi Zaccagnini | [Blog](https://dev.to/luigizaccagnini/using-static-analysis-tooling-with-open-source-67n) |[1d442bb forgot to squish](https://github.com/LuigiZaccagnini/octo/commit/1d442bbadf7dc78713e9c0b9a0d2f4361cd70ee6)
 | Francesco Menghi | https://dev.to/menghif/formatter-linter-and-more-4gen | [f7cb851](https://github.com/menghif/dodo-SSG/commit/f7cb85121f27a25718252e0532b15e5667eab927) |
+| Alex Romanova | https://dev.to/sirinoks/linters-and-formatters-414m | [See 5 previous](https://github.com/sirinoks/SSGNode/commit/3ac024f9e3182e53baf9d845260751f2702a6129) |
