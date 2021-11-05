@@ -151,3 +151,4 @@ When you have completed all the requirements above, please add your details to t
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/adding-more-tools-to-dev-environment-502e | [PR](https://github.com/TueNguyen2911/tue-1st-ssg/pulls?q=is%3Apr+is%3Aclosed) |
 | Joshua Li | https://dev.to/jli/learning-how-to-use-static-analysis-tools-jie | [3107d05](https://github.com/joshuali7536/LennahSSG/commit/3107d0551b2279491dc0ccdea08f196c4708edf4) |
 | Xiongye Jiang | https://dev.to/derekjxy/prettier-eslint-4ebj | [cdf3b06](https://github.com/DerekJxy/My-First-SSG/commit/cdf3b060b0cc11b72e485b8dd73584a52ae9a61f) |
+| Irene Park | https://dev.to/irenejoeunpark/useful-tools-for-contribution-2ei0 | [5be3d6b](https://github.com/irenejoeunpark/ssgApplication/commit/5be3d6b654ab8c07448ec571b1802be4c84dd230) |
