@@ -988,6 +988,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 3. [Blog 3](https://dev.to/gusmccallum/hacktoberfest-3-3kdb)
 4. [Blog 4](https://dev.to/gusmccallum/hacktoberfest-4-25bo)
 5. [Blog 5](https://dev.to/gusmccallum/hacktoberfest-5-6cp)
+6. [Blog 6](https://dev.to/gusmccallum/hacktoberfest-6-51mj)
 ***
 
 
