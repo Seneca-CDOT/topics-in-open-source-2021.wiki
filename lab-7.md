@@ -154,4 +154,5 @@ When you have completed all the requirements above, please add your details to t
 | Irene Park | https://dev.to/irenejoeunpark/useful-tools-for-contribution-2ei0 | [5be3d6b](https://github.com/irenejoeunpark/ssgApplication/commit/5be3d6b654ab8c07448ec571b1802be4c84dd230) |
 | Jia Hua Zou | https://medium.com/@jhzou/prettier-eslint-40eec86655f6 |[389263b ](https://github.com/JiaHua-Zou/Jia_SSG/commit/fffed19eff456e182d269e311f85b9edc9436579)
 | Gus McCallum | [Blog](https://dev.to/gusmccallum/lint-lint-boom-5c3a) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/87128d1561e43fe7fb4b8cfb5f74522279603609) | 
-| Kevan Yang | Coming soon |[06c2779](https://github.com/Kevan-Y/text-ssg/commit/06c27793a6e732637253aed0af18f4ed1e005d43)
+| Kevan Yang | Coming soon |[06c2779](https://github.com/Kevan-Y/text-ssg/commit/06c27793a6e732637253aed0af18f4ed1e005d43) |
+| Japneet Singh Kalra | Coming soon | Coming soon
