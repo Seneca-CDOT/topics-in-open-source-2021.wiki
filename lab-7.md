@@ -148,4 +148,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Cong Van | https://dev.to/tcvan0707/osd600-lab-7-1pn9 |[dd325fd](https://github.com/tcvan0707/txt2html/commit/dd325fd3c04017da5c6c75afd08ea3c4b8432ad7)|
 | Gustavo Tavares          | https://dev.to/gmotgit/osd600-lab-07-3pbj      | [8770a47](https://github.com/GMOTGIT/GMOT-SSG/commit/8770a47a838fd2952643154a851f473d028343aa)                                                    |
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/adding-more-tools-to-dev-environment-502e | [PR](https://github.com/TueNguyen2911/tue-1st-ssg/pulls?q=is%3Apr+is%3Aclosed) |
-| Joshua Li | WIP | [3107d05](https://github.com/joshuali7536/LennahSSG/commit/3107d0551b2279491dc0ccdea08f196c4708edf4) |
+| Joshua Li | https://dev.to/jli/learning-how-to-use-static-analysis-tools-jie | [3107d05](https://github.com/joshuali7536/LennahSSG/commit/3107d0551b2279491dc0ccdea08f196c4708edf4) |
