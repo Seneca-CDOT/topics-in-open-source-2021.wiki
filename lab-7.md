@@ -157,3 +157,4 @@ When you have completed all the requirements above, please add your details to t
 | Kevan Yang | Coming soon |[06c2779](https://github.com/Kevan-Y/text-ssg/commit/06c27793a6e732637253aed0af18f4ed1e005d43) |
 | Japneet Singh Kalra | Coming soon | Coming soon
 | Luigi Zaccagnini | [Blog](https://dev.to/luigizaccagnini/using-static-analysis-tooling-with-open-source-67n) |[1d442bb forgot to squish](https://github.com/LuigiZaccagnini/octo/commit/1d442bbadf7dc78713e9c0b9a0d2f4361cd70ee6)
+| Francesco Menghi | https://dev.to/menghif/formatter-linter-and-more-4gen | [f7cb851](https://github.com/menghif/dodo-SSG/commit/f7cb85121f27a25718252e0532b15e5667eab927) |
