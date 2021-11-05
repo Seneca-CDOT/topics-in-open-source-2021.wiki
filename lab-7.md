@@ -143,3 +143,4 @@ When you have completed all the requirements above, please add your details to t
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/static-analysis-tooling-22e21a51d473 | [fcb00c2](https://github.com/rclee91/SiteGen/commit/fcb00c2) |
 | Chi Kien Nguyen | https://dev.to/kiennguyenchi/c-static-analysis-tool-4f46 | [commit](https://github.com/kiennguyenchi/potato-generator/commit/b5f1015d6f10895d42fb25259d458e5d9312fa32) |
 | Jun Song | https://dev.to/juuuuuuun/lab7-2mk9 | [commit]() |
+| Trang Nguyen | https://tracy016.medium.com/osd600-adding-static-analysis-toolings-b8488bf239da | [1dedd](https://github.com/trangntt-016/static-site-generator/commit/1dedd168b92169ec5017a14dbadeb6b2eda800e3)
