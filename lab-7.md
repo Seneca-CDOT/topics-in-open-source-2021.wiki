@@ -153,3 +153,4 @@ When you have completed all the requirements above, please add your details to t
 | Xiongye Jiang | https://dev.to/derekjxy/prettier-eslint-4ebj | [cdf3b06](https://github.com/DerekJxy/My-First-SSG/commit/cdf3b060b0cc11b72e485b8dd73584a52ae9a61f) |
 | Irene Park | https://dev.to/irenejoeunpark/useful-tools-for-contribution-2ei0 | [5be3d6b](https://github.com/irenejoeunpark/ssgApplication/commit/5be3d6b654ab8c07448ec571b1802be4c84dd230) |
 | Jia Hua Zou | Coming soon |[389263b ](https://github.com/JiaHua-Zou/Jia_SSG/commit/fffed19eff456e182d269e311f85b9edc9436579)
+| Gus McCallum | [Blog](https://dev.to/gusmccallum/lint-lint-boom-5c3a) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/87128d1561e43fe7fb4b8cfb5f74522279603609 | )
