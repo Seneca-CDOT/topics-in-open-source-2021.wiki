@@ -160,3 +160,4 @@ When you have completed all the requirements above, please add your details to t
 | Francesco Menghi | https://dev.to/menghif/formatter-linter-and-more-4gen | [f7cb851](https://github.com/menghif/dodo-SSG/commit/f7cb85121f27a25718252e0532b15e5667eab927) |
 | Alex Romanova | https://dev.to/sirinoks/linters-and-formatters-414m | [See 5 previous](https://github.com/sirinoks/SSGNode/commit/3ac024f9e3182e53baf9d845260751f2702a6129) |
 | Roman Rezinkin| https://dev.to/romanrezinkin/dps909-lab-7-86l | [Commit Link](https://github.com/roman-rezinkin/RomanStaticSG/commit/854155cdba236054209c23df57c08c61ef1ae4ff) |
+|Tengzhen Zhao | https://dev.to/yodacanada/lab-7-use-static-analysis-tooling-to-manage-project-epk | [d7cb1f4](https://github.com/Yoda-Canada/Magic-SSG/pull/18/commits/d7cb1f440715d7acab068ecc4b917713c00129d9) |
