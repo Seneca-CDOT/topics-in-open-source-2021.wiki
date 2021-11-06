@@ -163,3 +163,4 @@ When you have completed all the requirements above, please add your details to t
 |Tengzhen Zhao | https://dev.to/yodacanada/lab-7-use-static-analysis-tooling-to-manage-project-epk | [d7cb1f4](https://github.com/Yoda-Canada/Magic-SSG/pull/18/commits/d7cb1f440715d7acab068ecc4b917713c00129d9) |
 | Minh Quan Nguyen | https://dev.to/mqnguyen/static-analysis-tooling-n55 | [ba22d2d](https://github.com/mqnguyen5/mini-ssg/commit/ba22d2d30f7457593d57bca13b4c5f8ea933e216) |
 | Leyang Yu | https://dev.to/lyu4321/formatting-and-linting-for-js-dd0 | [98bed47](https://github.com/lyu4321/jellybean/commit/98bed4748bc34ab5905659d45d31df9d7ff496af) | 
+| Vivian Vu | https://dev.to/vivianvu/osd600-adding-static-analysis-tools-46bh | [8dfbe63b](https://github.com/hlavu/my-ssg/commit/8dfbe63b9a9478f4608c141b5367a442054cc7b6) | 
