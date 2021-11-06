@@ -155,7 +155,7 @@ When you have completed all the requirements above, please add your details to t
 | Jia Hua Zou | https://medium.com/@jhzou/prettier-eslint-40eec86655f6 |[389263b ](https://github.com/JiaHua-Zou/Jia_SSG/commit/fffed19eff456e182d269e311f85b9edc9436579)
 | Gus McCallum | [Blog](https://dev.to/gusmccallum/lint-lint-boom-5c3a) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/87128d1561e43fe7fb4b8cfb5f74522279603609) | 
 | Kevan Yang | https://dev.to/pandanoxes/lab-7-add-contribution-guides-ec0 |[06c2779](https://github.com/Kevan-Y/text-ssg/commit/06c27793a6e732637253aed0af18f4ed1e005d43) |
-| Japneet Singh Kalra | https://dev.to/japneetsingh035/how-to-improve-swift-code-using-swiftlint-2b8g | [1e8e1c](1e8e1c8167422ab2e42b2ce5562fe3b9537ff9d6)
+| Japneet Singh Kalra | https://dev.to/japneetsingh035/how-to-improve-swift-code-using-swiftlint-2b8g | [86670d1](https://github.com/japneetsingh035/ModernSSG/commit/86670d10582c57dcab9b38cc39c3279e6fa37967)
 | Luigi Zaccagnini | [Blog](https://dev.to/luigizaccagnini/using-static-analysis-tooling-with-open-source-67n) |[1d442bb forgot to squish](https://github.com/LuigiZaccagnini/octo/commit/1d442bbadf7dc78713e9c0b9a0d2f4361cd70ee6)
 | Francesco Menghi | https://dev.to/menghif/formatter-linter-and-more-4gen | [f7cb851](https://github.com/menghif/dodo-SSG/commit/f7cb85121f27a25718252e0532b15e5667eab927) | 
 | Alex Romanova | https://dev.to/sirinoks/linters-and-formatters-414m | [See 5 previous](https://github.com/sirinoks/SSGNode/commit/3ac024f9e3182e53baf9d845260751f2702a6129) |
