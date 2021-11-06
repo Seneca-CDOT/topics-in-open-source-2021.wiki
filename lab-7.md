@@ -161,6 +161,7 @@ When you have completed all the requirements above, please add your details to t
 | Alex Romanova | https://dev.to/sirinoks/linters-and-formatters-414m | [See 5 previous](https://github.com/sirinoks/SSGNode/commit/3ac024f9e3182e53baf9d845260751f2702a6129) |
 | Roman Rezinkin| https://dev.to/romanrezinkin/dps909-lab-7-86l | [Commit Link](https://github.com/roman-rezinkin/RomanStaticSG/commit/854155cdba236054209c23df57c08c61ef1ae4ff) |
 |Tengzhen Zhao | https://dev.to/yodacanada/lab-7-use-static-analysis-tooling-to-manage-project-epk | [d7cb1f4](https://github.com/Yoda-Canada/Magic-SSG/pull/18/commits/d7cb1f440715d7acab068ecc4b917713c00129d9) |
+| Mizuho Okimoto | [Use Static Analysis tools to my Static Site Generator](https://dev.to/okimotomizuho/use-static-analysis-tools-to-my-static-site-generator-7bj) | [07efee6](https://github.com/MizuhoOkimoto/pajama-ssg/commit/07efee6e833f94bd4862fd02d785f0b10172ea32)
 | Minh Quan Nguyen | https://dev.to/mqnguyen/static-analysis-tooling-n55 | [ba22d2d](https://github.com/mqnguyen5/mini-ssg/commit/ba22d2d30f7457593d57bca13b4c5f8ea933e216) |
 | Leyang Yu | https://dev.to/lyu4321/formatting-and-linting-for-js-dd0 | [98bed47](https://github.com/lyu4321/jellybean/commit/98bed4748bc34ab5905659d45d31df9d7ff496af) | 
 | Vivian Vu | https://dev.to/vivianvu/osd600-adding-static-analysis-tools-46bh | [8dfbe63b](https://github.com/hlavu/my-ssg/commit/8dfbe63b9a9478f4608c141b5367a442054cc7b6) | 
