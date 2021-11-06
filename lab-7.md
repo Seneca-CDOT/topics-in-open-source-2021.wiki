@@ -174,3 +174,4 @@ When you have completed all the requirements above, please add your details to t
 |Emily Phan| [Blog]() | [commit]()
 | Duc Bui Manh | [blog](https://medium.com/@manhducdkcb/osd600-lab-7-javascript-static-analysis-tooling-101134b61a0c) | [cf030e1d](https://github.com/DukeManh/OSD_SSG/commit/cf030e1daca7e0b632a6de01b046e4b8ea4d79ca) |
 | Andrei Batomunkuev | Upcoming | [16838b85](https://github.com/abatomunkuev/static_site_generator/commit/16838b85704ddca1f7e901f23ed465ec698720f3) |
+| Jiyun Jung | https://dev.to/jjung99/applying-code-formatter-to-my-ssg-51ce | https://github.com/jjung99/a1-ssg/commit/e9ec6a85e4c664850942d60999ce87b1ebd012cc |
