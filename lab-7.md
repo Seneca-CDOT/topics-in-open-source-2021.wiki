@@ -168,3 +168,4 @@ When you have completed all the requirements above, please add your details to t
 | Oliver Pham | https://dev.to/oliverpham/2-static-analysis-tools-to-enhance-your-productivity-3d5b | [6466495](https://github.com/oliver-pham/silkie/commit/64664957152aec5eca4aded8949a5464f02ef4fa) |
 | Reza Poursafa | https://medium.com/@rezapscodes/add-static-analysis-tooling-to-static-site-generator-project-f7c1e2db5153 | [eaa9e80](https://github.com/Reza9472/StaticSiteGenerator/commit/eaa9e80fe28ced13e9c53902ab7a10780ff9f1ed)
 | Amasia Nalbandian | [Setting up the guidelines](https://dev.to/amasianalbandian/setting-up-the-guidelines-47aa) | [11eb032](https://github.com/AmasiaNalbandian/static-site-generator/commit/11eb032cd1e982e493b4b18c518b38e2d480df81)
+| Andrew Tassone | [Adding a Linter](https://dev.to/drew5494/adding-a-linter-the-great-site-generator-1ph3) | [8b3ebf4](https://github.com/drew5494/the-great-site-generator/commit/d2ce6eea082830dfacaf10f3ed9008b91d64937a)
