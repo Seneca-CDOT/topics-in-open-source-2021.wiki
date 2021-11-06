@@ -171,7 +171,7 @@ When you have completed all the requirements above, please add your details to t
 | Andrew Tassone | [Adding a Linter](https://dev.to/drew5494/adding-a-linter-the-great-site-generator-1ph3) | [8b3ebf4](https://github.com/drew5494/the-great-site-generator/commit/d2ce6eea082830dfacaf10f3ed9008b91d64937a) |
 | Hung Nguyen | https://dev.to/nguyenhung15913/formatting-and-linting-in-osdssg-269k | [91c40cf](https://github.com/nguyenhung15913/OSD600-SSG/commit/91c40cf9dbf5b650ecbe1419296cf7192de9bf9e) |
 | Gerardo Enrique Arriaga Rendon | [Setting up rustfmt and clippy for yassgy](https://dev.to/jerryhue/setting-up-rustfmt-and-clippy-1ome) | [32b3783](https://github.com/JerryHue/yassgy/commit/32b37838ec3bf79cf71cf94ecc5d1462eb5e3d76) |
-|Emily Phan| [Blog]() | [commit]()
+|Emily Phan| [Blog](https://dev.to/hphan9/prettier-your-c-code-with-dotnet-format-75) | [commit]()
 | Duc Bui Manh | [blog](https://medium.com/@manhducdkcb/osd600-lab-7-javascript-static-analysis-tooling-101134b61a0c) | [cf030e1d](https://github.com/DukeManh/OSD_SSG/commit/cf030e1daca7e0b632a6de01b046e4b8ea4d79ca) |
 | Andrei Batomunkuev | Upcoming | [16838b85](https://github.com/abatomunkuev/static_site_generator/commit/16838b85704ddca1f7e901f23ed465ec698720f3) |
 | Jiyun Jung | https://dev.to/jjung99/applying-code-formatter-to-my-ssg-51ce | https://github.com/jjung99/a1-ssg/commit/e9ec6a85e4c664850942d60999ce87b1ebd012cc |
