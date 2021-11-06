@@ -142,7 +142,7 @@ When you have completed all the requirements above, please add your details to t
 | Minh Hang Nguyen | https://dev.to/minhhang107/adding-static-analysis-tools-to-ssg-5ao0 | [cb42061](https://github.com/minhhang107/mh-ssg/commit/cb420610496d510591b01dcc39be56dd564f714b) |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/static-analysis-tooling-22e21a51d473 | [fcb00c2](https://github.com/rclee91/SiteGen/commit/fcb00c2) |
 | Chi Kien Nguyen | https://dev.to/kiennguyenchi/c-static-analysis-tool-4f46 | [commit](https://github.com/kiennguyenchi/potato-generator/commit/b5f1015d6f10895d42fb25259d458e5d9312fa32) |
-| Jun Song | https://dev.to/juuuuuuun/lab7-2mk9 | [commit]() |
+| Jun Song | https://dev.to/juuuuuuun/lab7-2mk9 | [commit](b532d8cfda1272b2f2924d5782534cedd4553f64) |
 | Trang Nguyen | https://tracy016.medium.com/osd600-adding-static-analysis-toolings-b8488bf239da | [1dedd](https://github.com/trangntt-016/static-site-generator/commit/1dedd168b92169ec5017a14dbadeb6b2eda800e3) |
 | Le Minh Pham | [Lab 7 Blog Post](https://medium.com/@lmpham1/dps909-adding-code-formatter-linter-to-my-python-ssg-ad9bba13d142) | [commit](https://github.com/lmpham1/cool_ssg_generator/commit/81484c3a642fe12ee0ff4c71215f8252a304772b) |
 | Thanh Cong Van | https://dev.to/tcvan0707/osd600-lab-7-1pn9 |[dd325fd](https://github.com/tcvan0707/txt2html/commit/dd325fd3c04017da5c6c75afd08ea3c4b8432ad7)|
