@@ -170,3 +170,4 @@ When you have completed all the requirements above, please add your details to t
 | Amasia Nalbandian | [Setting up the guidelines](https://dev.to/amasianalbandian/setting-up-the-guidelines-47aa) | [11eb032](https://github.com/AmasiaNalbandian/static-site-generator/commit/11eb032cd1e982e493b4b18c518b38e2d480df81)
 | Andrew Tassone | [Adding a Linter](https://dev.to/drew5494/adding-a-linter-the-great-site-generator-1ph3) | [8b3ebf4](https://github.com/drew5494/the-great-site-generator/commit/d2ce6eea082830dfacaf10f3ed9008b91d64937a) |
 | Hung Nguyen | https://dev.to/nguyenhung15913/formatting-and-linting-in-osdssg-269k | [91c40cf](https://github.com/nguyenhung15913/OSD600-SSG/commit/91c40cf9dbf5b650ecbe1419296cf7192de9bf9e) |
+| Gerardo Enrique Arriaga Rendon | [Setting up rustfmt and clippy for yassgy](https://dev.to/jerryhue/setting-up-rustfmt-and-clippy-1ome) | [32b3783](https://github.com/JerryHue/yassgy/commit/32b37838ec3bf79cf71cf94ecc5d1462eb5e3d76) |
