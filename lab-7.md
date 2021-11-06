@@ -136,7 +136,7 @@ When you have completed all the requirements above, please add your details to t
 | Ahmad Rokay | https://dev.to/ar/formatting-and-linting-lab-7-5ff0 | [eb5a6f35](https://github.com/a-rokay/static-site-generator/commit/eb5a6f35d2877a0356a50287d40351f2429ea536) |
 | Eugene Chung | https://ycechung-opensource.blogspot.com/2021/11/osd600-lab-7-static-analysis-tooling.html | [cc92dc8](https://github.com/ycechungAI/cmd-ssg/commit/cc92dc8498a3540fec6469373430197fb58ee567) |
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/osd-600-lab-07-4dl8 | [6a068c](https://github.com/tuanthanh2067/cv-ssg/commit/6a068cf0cce994bd61668d82d0c415ae2807559e) |
-| Diana Belokon | coming soon | coming soon |
+| Diana Belokon | coming soon | [commit url](https://github.com/dbelokon/glazed-donut/commit/b1d157269731c34f12832b46f67c83dcf410386e) |
 | Minsu Kim | https://dev.to/mkim219/formatter-linter-for-c-cb0 | [commit](https://github.com/mkim219/kimchi-ssg/commits/main) | 
 | Andre Willomitzer | https://dev.to/andrewillomitzer/linting-oxyclean-for-your-code-5jg | [f9591ce](https://github.com/AndreWillomitzer/textToHTML_V2/commit/f9591ce0215c88c7da3b54bc34cc5cd704e937d4) |
 | Minh Hang Nguyen | https://dev.to/minhhang107/adding-static-analysis-tools-to-ssg-5ao0 | [cb42061](https://github.com/minhhang107/mh-ssg/commit/cb420610496d510591b01dcc39be56dd564f714b) |
