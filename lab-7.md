@@ -165,3 +165,4 @@ When you have completed all the requirements above, please add your details to t
 | Leyang Yu | https://dev.to/lyu4321/formatting-and-linting-for-js-dd0 | [98bed47](https://github.com/lyu4321/jellybean/commit/98bed4748bc34ab5905659d45d31df9d7ff496af) | 
 | Vivian Vu | https://dev.to/vivianvu/osd600-adding-static-analysis-tools-46bh | [8dfbe63b](https://github.com/hlavu/my-ssg/commit/8dfbe63b9a9478f4608c141b5367a442054cc7b6) | 
 | Oliver Pham | https://dev.to/oliverpham/2-static-analysis-tools-to-enhance-your-productivity-3d5b | [6466495](https://github.com/oliver-pham/silkie/commit/64664957152aec5eca4aded8949a5464f02ef4fa) |
+| Reza Poursafa | https://medium.com/@rezapscodes/add-static-analysis-tooling-to-static-site-generator-project-f7c1e2db5153 | [eaa9e80](https://github.com/Reza9472/StaticSiteGenerator/commit/eaa9e80fe28ced13e9c53902ab7a10780ff9f1ed)
