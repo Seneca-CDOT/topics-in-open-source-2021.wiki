@@ -173,5 +173,5 @@ When you have completed all the requirements above, please add your details to t
 | Gerardo Enrique Arriaga Rendon | [Setting up rustfmt and clippy for yassgy](https://dev.to/jerryhue/setting-up-rustfmt-and-clippy-1ome) | [32b3783](https://github.com/JerryHue/yassgy/commit/32b37838ec3bf79cf71cf94ecc5d1462eb5e3d76) |
 |Emily Phan| [Blog](https://dev.to/hphan9/prettier-your-c-code-with-dotnet-format-75) | [commit](https://github.com/hphan9/shinny-ssg/commit/19283c2c485f5b45489150d8a7304b10dfd709ea)
 | Duc Bui Manh | [blog](https://medium.com/@manhducdkcb/osd600-lab-7-javascript-static-analysis-tooling-101134b61a0c) | [cf030e1d](https://github.com/DukeManh/OSD_SSG/commit/cf030e1daca7e0b632a6de01b046e4b8ea4d79ca) |
-| Andrei Batomunkuev | Upcoming | [16838b85](https://github.com/abatomunkuev/static_site_generator/commit/16838b85704ddca1f7e901f23ed465ec698720f3) |
+| Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/exploring-static-analysis-tools-e05536afd49 | [16838b85](https://github.com/abatomunkuev/static_site_generator/commit/16838b85704ddca1f7e901f23ed465ec698720f3) |
 | Jiyun Jung | https://dev.to/jjung99/applying-code-formatter-to-my-ssg-51ce | https://github.com/jjung99/a1-ssg/commit/e9ec6a85e4c664850942d60999ce87b1ebd012cc |
