@@ -20,6 +20,7 @@ Our [[community is made up of these amazing people|people]].
 6. [[Week 6|week-06]]
 7. [[Week 7|week-07]]
 8. [[Week 8|week-08]]
+9. [[Week 9|week-09]]
 
 ## Releases
 
