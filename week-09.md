@@ -4,8 +4,6 @@
 
 1. [Software Testing Overview](https://www.youtube.com/watch?v=ZigdK6ZHgAQ)
 1. [Writing Unit Tests and Mocks](https://www.youtube.com/watch?v=lmLZ8T4-AnE)
-1. [End-To-End Integration Testing and Code Coverage](https://www.youtube.com/watch?v=Sdjs2v0MaYY)
-
 
 NOTE: source code from this week's lectures is available at https://github.com/humphd/purl
 
