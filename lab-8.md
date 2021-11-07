@@ -78,7 +78,17 @@ Remember: tests should be small.  Don't write a test that tests ***everything***
 
 Update your project's `CONTRIBUTING.md` file to include information about running your test framework and how you want people to organize and write tests in your project.  The easier you make it for developers to include tests, the more likely it is that they will.
 
-## Step 5: Merge testing to master
+## Step 5: (Optional) Add Code Coverage Analysis
+
+It's important to make sure that you are including test cases for as many code paths as possible.  However, how do you know when you're done?  How many test cases are enough? 10? 100? 1000!?
+
+The truth is "it depends."  Instead of guessing we need a way to analyze our tests and implementation code, and determine how much coverage we have; that is: how much of our implementation is being executed during our test run, and more importantly, which parts are being missed?  If we know the lines that are being missed, writing a test to add coverage is often fairly trivial (e.g., an `if-else` block that checks for a variable being `true` or `false` might only require us to pass `false` as an argument).
+
+Research a code coverage approach for your chosen testing framework.  There isn't one way to do this for all programming languages, so you'll need to find the appropriate tools to use and integrate with your project.  You should be able to run a script or command and have a coverage report generated for you.  This might be plain text or an HTML file or something else.  Typically we do **not** include this report in git (i.e., add a [`.gitignore` file](https://git-scm.com/docs/gitignore) and include the filename(s) or folder(s) to exclude), since the coverage information is generated.
+
+When you are able to run your coverage command/script and generate a report, determine if there are any obvious test cases you should add for your two test cases above.  Did you miss any code paths?  Are any lines of code being missed?
+
+## Step 6: Merge testing to master
 
 When you're done, **squash and merge** your `testing` branch into your main branch.  This means doing something like the following:
 
@@ -97,7 +107,7 @@ $ git push origin master
 
 Once you have confirmed that all of your testing code and tests have been included on your project's `master` branch on GitHub, you can proceed to the next step.
 
-## Step 6: Write a Blog Post
+## Step 7: Write a Blog Post
 
 When you have completed all of the required steps above, please write a detailed blog post.  In your post, discuss the following:
 
