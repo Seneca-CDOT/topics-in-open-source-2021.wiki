@@ -99,3 +99,23 @@ Add your information and links below:
 3. 
 
 ***
+
+#### [roman-rezinkin](https://github.com/roman-rezinkin) - Roman Rezinkin
+
+##### Issues
+
+1. Issue 1
+2. Issue 2
+
+##### Pull Requests
+
+1. Pull Request 1
+2. Pull Request 2
+
+##### Blog Posts
+
+1. Blog PR 1
+2. Blog PR 2
+3. Blog Regarding Code Reviews
+
+***
