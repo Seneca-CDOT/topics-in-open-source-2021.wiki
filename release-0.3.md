@@ -104,7 +104,7 @@ Add your information and links below:
 
 ##### Issues
 
-1. Issue 1
+1. https://github.com/Seneca-ICTOER/IPC144/issues/49
 2. Issue 2
 
 ##### Pull Requests
