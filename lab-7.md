@@ -176,3 +176,4 @@ When you have completed all the requirements above, please add your details to t
 | Andrei Batomunkuev | https://medium.com/@andreibatomunkuev/exploring-static-analysis-tools-e05536afd49 | [16838b85](https://github.com/abatomunkuev/static_site_generator/commit/16838b85704ddca1f7e901f23ed465ec698720f3) |
 | Jiyun Jung | https://dev.to/jjung99/applying-code-formatter-to-my-ssg-51ce | https://github.com/jjung99/a1-ssg/commit/e9ec6a85e4c664850942d60999ce87b1ebd012cc |
 |Qiwen Yu|[Blog](https://dev.to/qiwenyu/project-management-static-analysis-tools-6kf)|[d6119cb](https://github.com/Qiwen-Yu/TextHTMLPress/commit/d6119cb342b6895a8d522e9451c36488345c2e12)|
+| Suhhee Kim | [Add prettier and eslint](https://dev.to/suhhee1011/add-prettier-and-eslint-3hk) | [5fcde0](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/5fcde04adce33a1163564619de3c463f3dbccba4)
