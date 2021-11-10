@@ -1318,6 +1318,6 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://dev.to/hphan9/working-on-generating-api-fixture-3amd
 3. https://dev.to/hphan9/contributing-to-clockify-nlp-bot-5he6
 4.
-5.
+5.https://dev.to/hphan9/hackoberfest-recap-56ci
 
 ***
