@@ -123,3 +123,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name          | Blog Post (URL)         | Testing commit |
 |---------------|-------------------------|----------------|
+| Roman Rezinkin | [Blog](https://dev.to/romanrezinkin/dps909-lab-8-4mbe) | [4b18e4b](https://github.com/roman-rezinkin/RomanStaticSG/commit/4b18e4bfd774d86cb099070c693fb9c590ac2c4a) |
