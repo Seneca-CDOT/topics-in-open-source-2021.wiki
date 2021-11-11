@@ -139,7 +139,7 @@ Add your information and links below:
 1. Blog PR 1
 2. Blog PR 2
 3. Blog Regarding Code Reviews
-https://github.com/Seneca-ICTOER/IPC144/pull/48
-https://github.com/Seneca-ICTOER/IPC144/pull/55
+- https://github.com/Seneca-ICTOER/IPC144/pull/48
+- https://github.com/Seneca-ICTOER/IPC144/pull/55
 
 ***
