@@ -126,3 +126,4 @@ When you have completed all the requirements above, please add your details to t
 | Roman Rezinkin | [Blog](https://dev.to/romanrezinkin/dps909-lab-8-4mbe) | [4b18e4b](https://github.com/roman-rezinkin/RomanStaticSG/commit/4b18e4bfd774d86cb099070c693fb9c590ac2c4a) |
 | Tuan Phong Nguyen| https://blog.andrewnt.dev/post/osd-600-lab-8 | [706edbc1](https://github.com/Andrewnt219/paper-csharp/commit/706edbc10a7952b1a277498c0690e5e39c71e2ca) |
 | Minsu Kim | [https://dev.to/mkim219/unit-test-for-ssg-1370](https://dev.to/mkim219/unit-test-for-ssg-1370) | [commit](https://github.com/mkim219/kimchi-ssg/commits/main) |
+| Ahmad Rokay | https://dev.to/ar/testing-lab-8-3nnc | [4e9d7040](https://github.com/a-rokay/static-site-generator/commit/4e9d70406af23cad7f8a0a1b3fb2e76c9b2cc812)
