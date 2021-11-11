@@ -159,3 +159,24 @@ Add your information and links below:
 1. [Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
 
 ***
+
+#### [dbelokon](https://github.com/dbelokon) - Diana Belokon
+
+##### Issues
+
+* https://github.com/Seneca-ICTOER/IPC144/issues/51
+* https://github.com/MichaelCurrin/badge-generator/issues/122
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/60
+    1. https://github.com/Seneca-ICTOER/IPC144/pull/68 
+2. coming soon
+
+##### Blog Posts
+
+1. coming soon
+1. coming soon
+1. coming soon
+
+***
