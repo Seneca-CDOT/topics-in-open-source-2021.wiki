@@ -143,3 +143,19 @@ Add your information and links below:
 - https://github.com/Seneca-ICTOER/IPC144/pull/55
 
 ***
+
+#### [gusmccallum](https://github.com/gusmccallum) - Gus McCallum
+
+##### Issues
+
+* [Issue 1](https://github.com/Seneca-ICTOER/IPC144/issues/32)
+
+##### Pull Requests
+
+1. [PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/53)
+
+##### Blog Posts
+
+1. [Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
+
+***
