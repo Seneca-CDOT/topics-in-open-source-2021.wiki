@@ -139,3 +139,4 @@ When you have completed all the requirements above, please add your details to t
 | Kevan Yang | In Progress | [2ca3d50](https://github.com/Kevan-Y/text-ssg/commit/2ca3d50f599b95620c1d28782fac9af9275746b8) |
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/adding-tests-for-my-static-site-generator-using-jest-2gpc | [8ab2da](https://github.com/tuanthanh2067/cv-ssg/commit/8ab2da62aa8f37e1b3f32fffb2e98e28d79d0175) |
 | Oliver Pham | https://dev.to/oliverpham/how-i-set-up-testing-for-my-python-project-5c13 | [5a5590a](https://github.com/oliver-pham/silkie/commit/5a5590afbdaa88353c035c00648d9bf64b8a6277) |
+| Irene Park | https://dev.to/irenejoeunpark/unit-testing-using-junit-5bio | [cb9a626](https://github.com/irenejoeunpark/ssgApplication/commit/cb9a626175fc794451de6f73ab8dd8283dc2a019) |
