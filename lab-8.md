@@ -128,3 +128,4 @@ When you have completed all the requirements above, please add your details to t
 | Minsu Kim | [https://dev.to/mkim219/unit-test-for-ssg-1370](https://dev.to/mkim219/unit-test-for-ssg-1370) | [commit](https://github.com/mkim219/kimchi-ssg/commits/main) |
 | Ahmad Rokay | https://dev.to/ar/testing-lab-8-3nnc | [4e9d7040](https://github.com/a-rokay/static-site-generator/commit/4e9d70406af23cad7f8a0a1b3fb2e76c9b2cc812)
 | Gustavo Tavares       | https://dev.to/gmotgit/osd600-lab08-42cb      | [adcdedea](https://github.com/GMOTGIT/GMOT-SSG/commit/adcdedeabe68090dc5db83abf63c3439fe736d95) |
+| Chi Kien Nguyen | https://dev.to/kiennguyenchi/catch2-testing-framework-2cdg | [commit](https://github.com/kiennguyenchi/potato-generator/commit/b2b5321ccf4ec40e7a14506bd15a348dfd27e8dc) |
