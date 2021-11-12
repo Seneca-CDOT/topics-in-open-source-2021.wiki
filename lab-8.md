@@ -140,5 +140,5 @@ When you have completed all the requirements above, please add your details to t
 | Tuan Thanh Tan | https://dev.to/tuanthanh2067/adding-tests-for-my-static-site-generator-using-jest-2gpc | [8ab2da](https://github.com/tuanthanh2067/cv-ssg/commit/8ab2da62aa8f37e1b3f32fffb2e98e28d79d0175) |
 | Oliver Pham | https://dev.to/oliverpham/how-i-set-up-testing-for-my-python-project-5c13 | [5a5590a](https://github.com/oliver-pham/silkie/commit/5a5590afbdaa88353c035c00648d9bf64b8a6277) |
 | Irene Park | https://dev.to/irenejoeunpark/unit-testing-using-junit-5bio | [cb9a626](https://github.com/irenejoeunpark/ssgApplication/commit/cb9a626175fc794451de6f73ab8dd8283dc2a019) |
-| Japneet Singh Kalra | https://dev.to/japneetsingh035/adding-testing-integration-in-swift-using-xctest-5cb5 |[9bcbc6806](https://github.com/japneetsingh035/ModernSSG/commit/9bcbc6806b902b70f9522838915df103882d7306) |
+| Japneet Singh Kalra | https://dev.to/japneetsingh035/adding-testing-integration-in-swift-using-xctest-5cb5 |[a0715d](https://github.com/japneetsingh035/ModernSSG/commit/a0715d263860ae7effdd0737132e90a441ed489b) |
 | Leyang Yu | https://dev.to/lyu4321/testing-using-jest-3ok1 | [b9b9d81](https://github.com/lyu4321/jellybean/commit/b9b9d8199a81d4872f202f5042e17b8baf4a5980) |
