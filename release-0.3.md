@@ -187,13 +187,11 @@ Add your information and links below:
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/54
 2. 
-3. 
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/55
 2. 
-3. 
 
 ##### Blog Posts
 
