@@ -130,3 +130,4 @@ When you have completed all the requirements above, please add your details to t
 | Gustavo Tavares       | https://dev.to/gmotgit/osd600-lab08-42cb      | [adcdedea](https://github.com/GMOTGIT/GMOT-SSG/commit/adcdedeabe68090dc5db83abf63c3439fe736d95) |
 | Chi Kien Nguyen | https://dev.to/kiennguyenchi/catch2-testing-framework-2cdg | [commit](https://github.com/kiennguyenchi/potato-generator/commit/b2b5321ccf4ec40e7a14506bd15a348dfd27e8dc) |
 | Joshua Li | https://dev.to/jli/adding-tests-to-lennah-540m | [1772302](https://github.com/joshuali7536/LennahSSG/commit/17723028f33b92addf46e0d29fe9c1130b254590)
+| Thanh Cong Van | https://dev.to/tcvan0707/osd600-lab-8-3l64 | [66c2731](https://github.com/tcvan0707/txt2html/commit/66c2731facebb34d176acd672ca7b0cdbe9721ce) |
