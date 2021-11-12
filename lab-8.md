@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Joshua Li | https://dev.to/jli/adding-tests-to-lennah-540m | [1772302](https://github.com/joshuali7536/LennahSSG/commit/17723028f33b92addf46e0d29fe9c1130b254590)
 | Thanh Cong Van | https://dev.to/tcvan0707/osd600-lab-8-3l64 | [66c2731](https://github.com/tcvan0707/txt2html/commit/66c2731facebb34d176acd672ca7b0cdbe9721ce) |
 | Anatoliy Serputov | https://medium.com/p/33fb753be08d/edit?source=your_stories_page | [d96546](https://github.com/aserputov/QckStaticSiteGenerator/commit/d965466901a8183141c3df5dafde0c660d32783c) |
+| Hung Nguyen | https://dev.to/nguyenhung15913/testing-for-static-site-generator-2jbo | [b066241](https://github.com/nguyenhung15913/OSD600-SSG/commit/b06624171f7729c43d1b66bbc08ba51382bc4e32) |
