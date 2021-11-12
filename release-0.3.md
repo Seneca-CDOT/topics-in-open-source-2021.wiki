@@ -180,3 +180,23 @@ Add your information and links below:
 1. coming soon
 
 ***
+
+#### [kiennguyenchi](https://github.com/kiennguyenchi) - Chi Kien Nguyen
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/54
+2. 
+3. 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/55
+2. 
+3. 
+
+##### Blog Posts
+
+1. Blog PR 1
+2. Blog PR 2
+3. Blog Regarding Code Reviews
