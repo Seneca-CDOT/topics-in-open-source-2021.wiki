@@ -137,4 +137,5 @@ When you have completed all the requirements above, please add your details to t
 | Andre Willomitzer | https://dev.to/andrewillomitzer/jest-execution-testing-automated-setup-502k | [7d1f038](https://github.com/AndreWillomitzer/textToHTML_V2/commit/7d1f0382cd7afa4c1ed6b316349afefc07e3c287) | 
 | Xiongye Jiang| https://dev.to/derekjxy/testing-in-javascript-46ao| [[025d9a8](https://github.com/DerekJxy/My-First-SSG/commit/025d9a811543a3184f5c44d58809c25cb897f804)], [[Update CONTRIBUTING](https://github.com/DerekJxy/My-First-SSG/commit/9a491ba439ae5f7a5e216804b920da08ee695fdd)]|
 | Kevan Yang | In Progress | [2ca3d50](https://github.com/Kevan-Y/text-ssg/commit/2ca3d50f599b95620c1d28782fac9af9275746b8) |
-| Tuan Thanh Tan | https://dev.to/tuanthanh2067/adding-tests-for-my-static-site-generator-using-jest-2gpc | [8ab2da](https://github.com/tuanthanh2067/cv-ssg/commit/8ab2da62aa8f37e1b3f32fffb2e98e28d79d0175) |  
+| Tuan Thanh Tan | https://dev.to/tuanthanh2067/adding-tests-for-my-static-site-generator-using-jest-2gpc | [8ab2da](https://github.com/tuanthanh2067/cv-ssg/commit/8ab2da62aa8f37e1b3f32fffb2e98e28d79d0175) |
+| Oliver Pham | https://dev.to/oliverpham/how-i-set-up-testing-for-my-python-project-5c13 | [5a5590a](https://github.com/oliver-pham/silkie/commit/5a5590afbdaa88353c035c00648d9bf64b8a6277) |
