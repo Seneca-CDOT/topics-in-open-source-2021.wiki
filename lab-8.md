@@ -136,3 +136,4 @@ When you have completed all the requirements above, please add your details to t
 | Kunwarvir Dhillon | https://dev.to/dhillonks/unit-testing-with-jest-77m | [3d3d110](https://github.com/dhillonks/cli-ssg/commit/3d3d1100350d885a5074a96e9757fa527fcb11c9) |
 | Andre Willomitzer | https://dev.to/andrewillomitzer/jest-execution-testing-automated-setup-502k | [7d1f038](https://github.com/AndreWillomitzer/textToHTML_V2/commit/7d1f0382cd7afa4c1ed6b316349afefc07e3c287) | 
 | Xiongye Jiang| https://dev.to/derekjxy/testing-in-javascript-46ao| [[025d9a8](https://github.com/DerekJxy/My-First-SSG/commit/025d9a811543a3184f5c44d58809c25cb897f804)], [[Update CONTRIBUTING](https://github.com/DerekJxy/My-First-SSG/commit/9a491ba439ae5f7a5e216804b920da08ee695fdd)]|
+| Kevan Yang | In Progress | [2ca3d50](https://github.com/Kevan-Y/text-ssg/commit/2ca3d50f599b95620c1d28782fac9af9275746b8) | 
