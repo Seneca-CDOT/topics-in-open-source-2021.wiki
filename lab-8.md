@@ -144,3 +144,4 @@ When you have completed all the requirements above, please add your details to t
 | Leyang Yu | https://dev.to/lyu4321/testing-using-jest-3ok1 | [b9b9d81](https://github.com/lyu4321/jellybean/commit/b9b9d8199a81d4872f202f5042e17b8baf4a5980) |
 | Minh Quan Nguyen | https://dev.to/mqnguyen/automated-testing-with-jest-4745 | [2bf6d27](https://github.com/mqnguyen5/mini-ssg/commit/2bf6d2758ff7a796757378a16238d26ba521314e) |
 |Gus McCallum | [Blog Post](https://dev.to/gusmccallum/testing-20fp) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/611cd5e14bd29126e52b0c0558992085b02ab552) |
+| Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-integrate-automated-testing-tool-into-my-ssg-70e7baaf180a) | [Commit](https://github.com/lmpham1/cool_ssg_generator/commit/e4d7ec77a2628f0dbf22ae0323379f44e32a0ce4) |
