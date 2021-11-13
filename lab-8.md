@@ -155,4 +155,5 @@ When you have completed all the requirements above, please add your details to t
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/testing-my-application-4j6 | [d713635](https://github.com/TueNguyen2911/tue-1st-ssg/commit/d713635029d57c921c36a9f086dc4af3cdfbcd01) |
 | Ritik Bheda | https://dev.to/ritikbheda/adding-testing-3b09 | [commit](https://github.com/ritikbheda/commandline-ssg/commit/f5e0fc03c997e68ffbc2e8ccda00a1dfaf5da000) |
 | Trang Nguyen | https://tracy016.medium.com/osd600-unit-testing-47877e240154 | [4b18e4b](https://github.com/trangntt-016/static-site-generator/commit/c5f1b96aa22ed3dcc3c464654a5c75752a456f6c) |
-| Andrei Batomunkuev | Upcoming | [ba6acaf](https://github.com/abatomunkuev/static_site_generator/commit/ba6acaf97c4334e37bd76e266465d29b053345a9)
+| Andrei Batomunkuev | Upcoming | [ba6acaf](https://github.com/abatomunkuev/static_site_generator/commit/ba6acaf97c4334e37bd76e266465d29b053345a9)|
+|Tengzhen Zhao |  https://dev.to/yodacanada/lab8-manage-project-complexity-through-the-use-of-automated-testing-1hka |  [664a896] (664a896f47dbe66a6b1be896291fa42edbeac84c) |
