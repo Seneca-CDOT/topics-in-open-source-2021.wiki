@@ -143,3 +143,4 @@ When you have completed all the requirements above, please add your details to t
 | Japneet Singh Kalra | https://dev.to/japneetsingh035/adding-testing-integration-in-swift-using-xctest-5cb5 |[a0715d](https://github.com/japneetsingh035/ModernSSG/commit/a0715d263860ae7effdd0737132e90a441ed489b) |
 | Leyang Yu | https://dev.to/lyu4321/testing-using-jest-3ok1 | [b9b9d81](https://github.com/lyu4321/jellybean/commit/b9b9d8199a81d4872f202f5042e17b8baf4a5980) |
 | Minh Quan Nguyen | https://dev.to/mqnguyen/automated-testing-with-jest-4745 | [2bf6d27](https://github.com/mqnguyen5/mini-ssg/commit/2bf6d2758ff7a796757378a16238d26ba521314e) |
+|Gus McCallum | [Blog Post](https://dev.to/gusmccallum/testing-20fp) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/611cd5e14bd29126e52b0c0558992085b02ab552) |
