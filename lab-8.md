@@ -148,3 +148,4 @@ When you have completed all the requirements above, please add your details to t
 | Francesco Menghi | https://dev.to/menghif/code-testing-with-jest-3b4h | [b5ed6ec](https://github.com/menghif/dodo-SSG/commit/b5ed6ec638b18f0bf3a4390200dbcb0928104b90) |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/code-tests-31e68754ef9a | [c580bd3](https://github.com/rclee91/SiteGen/commit/c580bd3) |
 | Vivian Vu | https://dev.to/vivianvu/osd600-adding-testing-tool-m7e | [6313fab](https://github.com/hlavu/my-ssg/commit/6313fab04be683ee135b2f5caa4f94da75280c92) |
+| Minh Hang Nguyen | https://dev.to/minhhang107/add-testing-to-ssg-1d58 | [ed65ee9](https://github.com/minhhang107/mh-ssg/commit/ed65ee92b36ccefa29d987263157006dcc6d68ad) |
