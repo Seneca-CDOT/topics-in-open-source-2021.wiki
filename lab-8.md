@@ -154,4 +154,4 @@ When you have completed all the requirements above, please add your details to t
 | Mizuho Okimoto | https://dev.to/okimotomizuho/test-my-static-site-generator-with-jest-4o4f | [e6519eb](https://github.com/MizuhoOkimoto/pajama-ssg/commit/e6519eb1dd2d781bb8e09eb2d636ec7dc71c6f76) |
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/testing-my-application-4j6 | [d713635](https://github.com/TueNguyen2911/tue-1st-ssg/commit/d713635029d57c921c36a9f086dc4af3cdfbcd01) |
 | Ritik Bheda | https://dev.to/ritikbheda/adding-testing-3b09 | [commit](https://github.com/ritikbheda/commandline-ssg/commit/f5e0fc03c997e68ffbc2e8ccda00a1dfaf5da000) |
-| Trang Nguyen | https://tracy016.medium.com/osd600-unit-testing-47877e240154 [4b18e4b](https://github.com/trangntt-016/static-site-generator/commit/c5f1b96aa22ed3dcc3c464654a5c75752a456f6c)
+| Trang Nguyen | https://tracy016.medium.com/osd600-unit-testing-47877e240154 | [4b18e4b](https://github.com/trangntt-016/static-site-generator/commit/c5f1b96aa22ed3dcc3c464654a5c75752a456f6c)
