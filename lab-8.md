@@ -153,3 +153,4 @@ When you have completed all the requirements above, please add your details to t
 | Andrew Tassone | https://dev.to/drew5494/adding-google-test-the-great-site-generator-53l9 | [4988926](https://github.com/drew5494/the-great-site-generator/commit/e12b58fe1bcbf3e7977e3efd753a6bcf6f9b4810) |
 | Mizuho Okimoto | https://dev.to/okimotomizuho/test-my-static-site-generator-with-jest-4o4f | [e6519eb](https://github.com/MizuhoOkimoto/pajama-ssg/commit/e6519eb1dd2d781bb8e09eb2d636ec7dc71c6f76) |
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/testing-my-application-4j6 | [d713635](https://github.com/TueNguyen2911/tue-1st-ssg/commit/d713635029d57c921c36a9f086dc4af3cdfbcd01) |
+| Ritik Bheda | https://dev.to/ritikbheda/adding-testing-3b09 | [commit](https://github.com/ritikbheda/commandline-ssg/commit/f5e0fc03c997e68ffbc2e8ccda00a1dfaf5da000) |
