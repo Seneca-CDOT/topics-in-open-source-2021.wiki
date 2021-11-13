@@ -149,3 +149,4 @@ When you have completed all the requirements above, please add your details to t
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/code-tests-31e68754ef9a | [c580bd3](https://github.com/rclee91/SiteGen/commit/c580bd3) |
 | Vivian Vu | https://dev.to/vivianvu/osd600-adding-testing-tool-m7e | [6313fab](https://github.com/hlavu/my-ssg/commit/6313fab04be683ee135b2f5caa4f94da75280c92) |
 | Minh Hang Nguyen | https://dev.to/minhhang107/add-testing-to-ssg-1d58 | [ed65ee9](https://github.com/minhhang107/mh-ssg/commit/ed65ee92b36ccefa29d987263157006dcc6d68ad) |
+| Amasia Nalbandian | [blog](www.google.ca) | [c9cd868](https://github.com/AmasiaNalbandian/static-site-generator/commit/c9cd86874a34b4d43856c2dc8c9e494b4c06c20c) |
