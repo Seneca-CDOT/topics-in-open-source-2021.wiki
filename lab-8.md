@@ -145,3 +145,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Quan Nguyen | https://dev.to/mqnguyen/automated-testing-with-jest-4745 | [2bf6d27](https://github.com/mqnguyen5/mini-ssg/commit/2bf6d2758ff7a796757378a16238d26ba521314e) |
 |Gus McCallum | [Blog Post](https://dev.to/gusmccallum/testing-20fp) | [Commit](https://github.com/gusmccallum/GAS-ssg/commit/611cd5e14bd29126e52b0c0558992085b02ab552) |
 | Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-integrate-automated-testing-tool-into-my-ssg-70e7baaf180a) | [Commit](https://github.com/lmpham1/cool_ssg_generator/commit/e4d7ec77a2628f0dbf22ae0323379f44e32a0ce4) |
+| Francesco Menghi | https://dev.to/menghif/code-testing-with-jest-3b4h | [b5ed6ec](https://github.com/menghif/dodo-SSG/commit/b5ed6ec638b18f0bf3a4390200dbcb0928104b90) |
