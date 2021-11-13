@@ -149,6 +149,6 @@ When you have completed all the requirements above, please add your details to t
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/code-tests-31e68754ef9a | [c580bd3](https://github.com/rclee91/SiteGen/commit/c580bd3) |
 | Vivian Vu | https://dev.to/vivianvu/osd600-adding-testing-tool-m7e | [6313fab](https://github.com/hlavu/my-ssg/commit/6313fab04be683ee135b2f5caa4f94da75280c92) |
 | Minh Hang Nguyen | https://dev.to/minhhang107/add-testing-to-ssg-1d58 | [ed65ee9](https://github.com/minhhang107/mh-ssg/commit/ed65ee92b36ccefa29d987263157006dcc6d68ad) |
-| Amasia Nalbandian | [blog](www.google.ca) | [c9cd868](https://github.com/AmasiaNalbandian/static-site-generator/commit/c9cd86874a34b4d43856c2dc8c9e494b4c06c20c) |
+| Amasia Nalbandian | [blog](https://dev.to/amasianalbandian/how-to-test-your-code-without-testing-your-patience-2bi2) | [c9cd868](https://github.com/AmasiaNalbandian/static-site-generator/commit/c9cd86874a34b4d43856c2dc8c9e494b4c06c20c) |
 | Andrew Tassone | https://dev.to/drew5494/adding-google-test-the-great-site-generator-53l9 | [4988926](https://github.com/drew5494/the-great-site-generator/commit/e12b58fe1bcbf3e7977e3efd753a6bcf6f9b4810) |
 | Tue Nguyen | https://dev.to/tuenguyen2911_67/testing-my-application-4j6 | [d713635](https://github.com/TueNguyen2911/tue-1st-ssg/commit/d713635029d57c921c36a9f086dc4af3cdfbcd01) |
