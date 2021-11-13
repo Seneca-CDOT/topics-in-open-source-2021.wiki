@@ -151,3 +151,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Hang Nguyen | https://dev.to/minhhang107/add-testing-to-ssg-1d58 | [ed65ee9](https://github.com/minhhang107/mh-ssg/commit/ed65ee92b36ccefa29d987263157006dcc6d68ad) |
 | Amasia Nalbandian | [blog](www.google.ca) | [c9cd868](https://github.com/AmasiaNalbandian/static-site-generator/commit/c9cd86874a34b4d43856c2dc8c9e494b4c06c20c) |
 | Andrew Tassone | https://dev.to/drew5494/adding-google-test-the-great-site-generator-53l9 | [4988926](https://github.com/drew5494/the-great-site-generator/commit/e12b58fe1bcbf3e7977e3efd753a6bcf6f9b4810) |
+| Reza Poursafa | https://medium.com/@rezapscodes/automated-testing-using-jest-osd600-92da00da4d3f | [bf93fe3](https://github.com/Reza9472/StaticSiteGenerator/pull/30/files)
