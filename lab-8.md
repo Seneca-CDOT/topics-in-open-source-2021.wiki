@@ -147,3 +147,6 @@ When you have completed all the requirements above, please add your details to t
 | Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-integrate-automated-testing-tool-into-my-ssg-70e7baaf180a) | [Commit](https://github.com/lmpham1/cool_ssg_generator/commit/e4d7ec77a2628f0dbf22ae0323379f44e32a0ce4) |
 | Francesco Menghi | https://dev.to/menghif/code-testing-with-jest-3b4h | [b5ed6ec](https://github.com/menghif/dodo-SSG/commit/b5ed6ec638b18f0bf3a4390200dbcb0928104b90) |
 | Roxanne Lee | https://medium.com/@Roxanne.Lee/code-tests-31e68754ef9a | [c580bd3](https://github.com/rclee91/SiteGen/commit/c580bd3) |
+| Vivian Vu | 
+https://dev.to/vivianvu/osd600-adding-testing-tool-m7e | [6313fab](https://github.com/hlavu/my-ssg/commit/6313fab04be683ee135b2f5caa4f94da75280c92)
+ |
