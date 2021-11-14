@@ -98,3 +98,4 @@ When you have completed all the requirements above, please add your details to t
 
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
+| Roman Rezinkin | Blog Post | [Successful Github Actions Run](https://github.com/roman-rezinkin/RomanStaticSG/runs/4205806496?check_suite_focus=true) | Testing PR to another Repo |
