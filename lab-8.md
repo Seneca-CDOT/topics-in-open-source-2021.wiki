@@ -157,3 +157,4 @@ When you have completed all the requirements above, please add your details to t
 | Trang Nguyen | https://tracy016.medium.com/osd600-unit-testing-47877e240154 | [4b18e4b](https://github.com/trangntt-016/static-site-generator/commit/c5f1b96aa22ed3dcc3c464654a5c75752a456f6c) |
 | Andrei Batomunkuev | Upcoming | [ba6acaf](https://github.com/abatomunkuev/static_site_generator/commit/ba6acaf97c4334e37bd76e266465d29b053345a9)|
 |Tengzhen Zhao |  https://dev.to/yodacanada/lab8-manage-project-complexity-through-the-use-of-automated-testing-1hka |  [664a896](https://github.com/Yoda-Canada/Magic-SSG/commit/664a896f47dbe66a6b1be896291fa42edbeac84c) |
+|Duc Bui Manh |  https://medium.com/@manhducdkcb/have-fun-writing-tests-in-typescript-788af8452a80 |  [816d9a7](https://github.com/DukeManh/OSD_SSG/commit/816d9a7965bcc7bf3a03c4be833baf1e41cc3715) |
