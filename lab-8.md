@@ -159,5 +159,5 @@ When you have completed all the requirements above, please add your details to t
 |Tengzhen Zhao |  https://dev.to/yodacanada/lab8-manage-project-complexity-through-the-use-of-automated-testing-1hka |  [664a896](https://github.com/Yoda-Canada/Magic-SSG/commit/664a896f47dbe66a6b1be896291fa42edbeac84c) |
 |Duc Bui Manh |  https://medium.com/@manhducdkcb/have-fun-writing-tests-in-typescript-788af8452a80 |  [816d9a7](https://github.com/DukeManh/OSD_SSG/commit/816d9a7965bcc7bf3a03c4be833baf1e41cc3715) |
 | Diana Belokon | [Blog](https://dev.to/belokond/glazed-donut-unit-testing-2dk4) | [Commit](https://github.com/dbelokon/glazed-donut/commit/5a78700ba0a105027748b5f4945fcdf6a617db58) |
-| Emily Phan | [Blog]() | [Commit](https://github.com/hphan9/shinny-ssg/commit/23c766a759bc52f1889d78c578da2b29cbb0a248)|
+| Emily Phan | [Blog](https://dev.to/hphan9/writing-tests-for-cli-tool-3p6b) | [Commit](https://github.com/hphan9/shinny-ssg/commit/23c766a759bc52f1889d78c578da2b29cbb0a248)|
 | Gerardo Enrique Arriaga Rendon | [Testing yassgy](https://dev.to/jerryhue/testing-yassgy-5em6) | [e9e2465](https://github.com/JerryHue/yassgy/commit/e9e2465e297c75105e534130ead7f8cbf4d826c5) |
