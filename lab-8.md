@@ -160,3 +160,4 @@ When you have completed all the requirements above, please add your details to t
 |Duc Bui Manh |  https://medium.com/@manhducdkcb/have-fun-writing-tests-in-typescript-788af8452a80 |  [816d9a7](https://github.com/DukeManh/OSD_SSG/commit/816d9a7965bcc7bf3a03c4be833baf1e41cc3715) |
 | Diana Belokon | [Blog](https://dev.to/belokond/glazed-donut-unit-testing-2dk4) | [Commit](https://github.com/dbelokon/glazed-donut/commit/5a78700ba0a105027748b5f4945fcdf6a617db58) |
 | Emily Phan | [Blog]() | [Commit](https://github.com/hphan9/shinny-ssg/commit/23c766a759bc52f1889d78c578da2b29cbb0a248)|
+| Gerardo Enrique Arriaga Rendon | [Testing yassgy](https://dev.to/jerryhue/testing-yassgy-5em6) | [e9e2465](https://github.com/JerryHue/yassgy/commit/e9e2465e297c75105e534130ead7f8cbf4d826c5) |
