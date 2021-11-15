@@ -220,3 +220,23 @@ Add your information and links below:
 tba
 
 ***
+
+#### [Suhhee Kim](https://github.com/suhhee1011) - Suhhee Kim
+
+##### Issues
+
+1. Internal Issue - https://github.com/Seneca-CDOT/telescope/issues/2433
+2. External Issue - 
+
+##### Pull Requests
+
+1. Internal Issue - 
+2. External Issue - 
+
+##### Blog Posts
+
+1. Internal Issue - 
+2. External Issue - 
+3. 
+
+***
