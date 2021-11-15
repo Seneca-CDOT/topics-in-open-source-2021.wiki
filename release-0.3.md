@@ -245,3 +245,23 @@ tba
 5. 
 
 ***
+
+#### [AndreWillomitzer](https://github.com/AndreWillomitzer) - Andre Willomitzer
+
+##### Issues
+
+* https://github.com/kibertoad/toad-scheduler/issues/59
+* https://github.com/Seneca-ICTOER/IPC144/issues/26
+
+##### Pull Requests
+
+1. https://github.com/kibertoad/toad-scheduler/pull/63
+1. https://github.com/Seneca-ICTOER/IPC144/pull/27
+
+##### Blog Posts
+
+1. https://dev.to/andrewillomitzer/cross-platform-testing-using-karma-193i
+1. https://student.blog.com/release-0.3-pr-2
+1. https://student.blog.com/release-0.3-code-reviews
+
+***
