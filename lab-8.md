@@ -164,3 +164,4 @@ When you have completed all the requirements above, please add your details to t
 | Suhhee Kim | [Creating test plan](https://dev.to/suhhee1011/creating-test-plan-169b) | [test plan created](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/350b2d58b029b34d1257676c38e4db34ea91acc5), [contribuion.md file updated](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/ada021d77f17b5554dfe9794eb8e6f56cbe6b61a) |
 Jun Song | [Test plan](https://dev.to/juuuuuuun/one-of-the-most-difficult-lab-5077) | [Commit](https://github.com/juuuuuuun/jun-ssg/commit/5236cd2869d3adc06607473781365ec642e02a3e) |
 | Alex Romanova | [Blog](https://dev.to/sirinoks/testing-is-fun-o-122j) | [PR](https://github.com/sirinoks/SSGNode/pull/33) |
+| Qiwen Yu | [Blog](https://dev.to/qiwenyu/add-tests-to-project-1bbg) | [8c864d9](https://github.com/Qiwen-Yu/TextHTMLPress/commit/8c864d903654f324f792435fc7d75d7318cf935d) |
