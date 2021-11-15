@@ -235,7 +235,7 @@ tba
 
 #### Code Review - 
 1. https://github.com/Seneca-CDOT/telescope/pull/2466/files
-2. 
+2. https://github.com/Seneca-ICTOER/IPC144/pull/81#pullrequestreview-806605974
 ##### Blog Posts
 
 1. Internal Issue - 
