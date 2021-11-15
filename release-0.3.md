@@ -230,7 +230,7 @@ tba
 
 ##### Pull Requests
 
-1. Internal Issue - 
+1. Internal Issue - https://github.com/Seneca-CDOT/telescope/pull/2472
 2. External Issue - 
 
 #### Code Review - 
