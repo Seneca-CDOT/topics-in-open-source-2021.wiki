@@ -198,3 +198,25 @@ Add your information and links below:
 1. Blog PR 1
 2. Blog PR 2
 3. Blog Regarding Code Reviews
+
+***
+
+#### [AmasiaNalbandian](https://github.com/AmasiaNalbandian) - Amasia Nalbandian
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2383
+* https://github.com/takelley1/OCVBot/issues/10
+
+##### Pull Requests
+
+1. TBA
+2. TBA
+
+##### Blog Posts
+
+1. TBA
+2. tba
+tba
+
+***
