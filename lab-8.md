@@ -162,4 +162,4 @@ When you have completed all the requirements above, please add your details to t
 | Emily Phan | [Blog](https://dev.to/hphan9/writing-tests-for-cli-tool-3p6b) | [Commit](https://github.com/hphan9/shinny-ssg/commit/23c766a759bc52f1889d78c578da2b29cbb0a248)|
 | Gerardo Enrique Arriaga Rendon | [Testing yassgy](https://dev.to/jerryhue/testing-yassgy-5em6) | [e9e2465](https://github.com/JerryHue/yassgy/commit/e9e2465e297c75105e534130ead7f8cbf4d826c5) |
 | Suhhee Kim | [Creating test plan](https://dev.to/suhhee1011/creating-test-plan-169b) | [test plan created](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/350b2d58b029b34d1257676c38e4db34ea91acc5), [contribuion.md file updated](https://github.com/suhhee1011/suhheeKim_OSD_release0.1_create_ssg/commit/ada021d77f17b5554dfe9794eb8e6f56cbe6b61a) |
-Jun Song | [Test plan](https://dev.to/juuuuuuun/one-of-the-most-difficult-lab-5077) | [Commit]() |
+Jun Song | [Test plan](https://dev.to/juuuuuuun/one-of-the-most-difficult-lab-5077) | [Commit](https://github.com/juuuuuuun/jun-ssg/commit/5236cd2869d3adc06607473781365ec642e02a3e) |
