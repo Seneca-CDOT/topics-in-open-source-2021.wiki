@@ -233,10 +233,15 @@ tba
 1. Internal Issue - 
 2. External Issue - 
 
+#### Code Review - 
+1. https://github.com/Seneca-CDOT/telescope/pull/2466/files
+2. 
 ##### Blog Posts
 
 1. Internal Issue - 
 2. External Issue - 
-3. 
+3. Code Review 1 - 
+4. Code Review 2 -
+5. 
 
 ***
