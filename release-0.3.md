@@ -285,8 +285,8 @@ tba
 
 ##### Blog Posts
 
-1. https://medium.com/p/4238c94fc5ee/edit
-2. 
+1. 
+2. https://medium.com/p/4238c94fc5ee/edit
 3. 
 
 ***
