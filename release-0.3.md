@@ -173,6 +173,10 @@ Add your information and links below:
     1. https://github.com/Seneca-ICTOER/IPC144/pull/68 
 2. coming soon
 
+##### Code Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/pull/78#pullrequestreview-806713722
+2. https://github.com/Seneca-ICTOER/IPC144/pull/73#pullrequestreview-806651534 
+
 ##### Blog Posts
 
 1. coming soon
