@@ -285,8 +285,8 @@ tba
 
 ##### Blog Posts
 
-1. https://medium.com/p/d5d9a97665f8/edit
-2. https://medium.com/p/4238c94fc5ee/edit
-3. 
+1. https://medium.com/@aserputov/the-modernization-of-the-ipc144-c-programming-curriculum-1-4238c94fc5ee
+2. https://medium.com/@aserputov/hackerrank-broken-dreams-2-d5d9a97665f8
+3. https://medium.com/@aserputov/novemberfest-3-eb10b81b4ae2
 
 ***
