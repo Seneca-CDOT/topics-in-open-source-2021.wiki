@@ -266,7 +266,7 @@ tba
 ##### Blog Posts
 
 1. https://dev.to/andrewillomitzer/cross-platform-testing-using-karma-193i
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/andrewillomitzer/markdown-file-auditing-what-i-learned-4a14
 1. https://dev.to/andrewillomitzer/code-reviews-problems-but-also-solutions-33ki
 
 ***
