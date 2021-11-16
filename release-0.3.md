@@ -270,3 +270,23 @@ tba
 1. https://dev.to/andrewillomitzer/code-reviews-problems-but-also-solutions-33ki
 
 ***
+
+#### [ASerputov](https://github.com/aserputov) - Anatoliy Serputov
+
+##### Issues
+
+* https://github.com/Rohit-554/Hackerrank_solution/issues/2
+* https://github.com/Seneca-ICTOER/IPC144/issues/12#issuecomment-962463230
+
+##### Pull Requests
+
+1. https://github.com/Rohit-554/Hackerrank_solution/pull/4
+2. https://github.com/Seneca-ICTOER/IPC144/pull/27
+
+##### Blog Posts
+
+1. https://medium.com/p/4238c94fc5ee/edit
+2. 
+3. 
+
+***
