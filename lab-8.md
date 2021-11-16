@@ -165,3 +165,4 @@ When you have completed all the requirements above, please add your details to t
 Jun Song | [Test plan](https://dev.to/juuuuuuun/one-of-the-most-difficult-lab-5077) | [Commit](https://github.com/juuuuuuun/jun-ssg/commit/5236cd2869d3adc06607473781365ec642e02a3e) |
 | Alex Romanova | [Blog](https://dev.to/sirinoks/testing-is-fun-o-122j) | [PR](https://github.com/sirinoks/SSGNode/pull/33) |
 | Qiwen Yu | [Blog](https://dev.to/qiwenyu/add-tests-to-project-1bbg) | [8c864d9](https://github.com/Qiwen-Yu/TextHTMLPress/commit/8c864d903654f324f792435fc7d75d7318cf935d) |
+| Eugene Chung |[Blog](https://ycechung-opensource.blogspot.com/2021/11/lab-8-jest-enough.html) | [3217316](https://github.com/ycechungAI/cmd-ssg/commit/32173162c6ae16ae9bd0b4e116e81dff5fdbce72) |
