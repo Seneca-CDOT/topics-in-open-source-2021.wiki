@@ -168,3 +168,4 @@ Jun Song | [Test plan](https://dev.to/juuuuuuun/one-of-the-most-difficult-lab-50
 | Eugene Chung |[Blog](https://ycechung-opensource.blogspot.com/2021/11/lab-8-jest-enough.html) | [3217316](https://github.com/ycechungAI/cmd-ssg/commit/32173162c6ae16ae9bd0b4e116e81dff5fdbce72) |
 | Jiyun Jung |[Blog](https://dev.to/jjung99/writing-a-tester-code-41jo) | [85a497b](85a497bf59a7332c66c419c560ad9560c6924e32) |
 | Luigi Zaccagnini |[Creating Tests for Octo](https://dev.to/luigizaccagnini/creating-tests-for-octo-2okg) | [a7d32dc](https://github.com/LuigiZaccagnini/octo/commit/a7d32dc5ee4fb7095806c2887bbd8198ad67847e) |
+|James Mai | [Blog](https://dev.to/beamazedvariable/lab-8-testing--25b0) | [Commit](https://github.com/BeAmazedVariable/TS-SSG/commit/ac554fce3ce55aa715851635e6bf7871f12b4b31)
