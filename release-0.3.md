@@ -112,11 +112,16 @@ Add your information and links below:
 1. Pull Request 1
 2. Pull Request 2
 
+#### Code Reviews
+
+1. [link1](https://github.com/Seneca-ICTOER/IPC144/pull/83#pullrequestreview-808808812)
+2. Code Review 2
+
 ##### Blog Posts
 
 1. Blog PR 1
 2. Blog PR 2
-3. Blog Regarding Code Reviews [link1](https://github.com/Seneca-ICTOER/IPC144/pull/83#pullrequestreview-808808812) [link2]()
+3. Blog Regarding Code Reviews
 
 ***
 
