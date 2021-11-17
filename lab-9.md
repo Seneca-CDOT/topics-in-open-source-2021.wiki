@@ -102,3 +102,4 @@ When you have completed all the requirements above, please add your details to t
 | Minsu Kim | Blog Post | [https://github.com/mkim219/kimchi-ssg/runs/4210118254?check_suite_focus=true](https://github.com/mkim219/kimchi-ssg/runs/4210118254?check_suite_focus=true) | Testing PR to Another Repo |
 | Ahmad Rokay | Blog Post | https://github.com/a-rokay/static-site-generator/actions/runs/1463410114 | https://github.com/roman-rezinkin/RomanStaticSG/pull/29 |
 | Eugene Chung | Blog Post | [Github Actions Run](https://github.com/ycechungAI/cmd-ssg/runs/4226654054?check_suite_focus=true) | Testing PR to Another Repo |
+| Roxanne Lee | Blog Post | [Github Actions Run](https://github.com/rclee91/SiteGen/actions/runs/1473093003) | Testing PR to Another Repo|
