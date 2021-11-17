@@ -303,11 +303,14 @@ tba
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/2377
-* https://github.com/example2/issues/2
 
 ##### Pull Requests
 
 1. 
+
+#### Code Review - 
+
+* https://github.com/Seneca-ICTOER/IPC144/pull/96
 
 ##### Blog Posts
 
