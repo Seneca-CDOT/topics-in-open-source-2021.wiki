@@ -295,3 +295,22 @@ tba
 3. https://medium.com/@aserputov/novemberfest-3-eb10b81b4ae2
 
 ***
+
+***
+
+#### [japneetsingh035](https://github.com/japneetsingh035) - Japneet Singh Kalra
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2377
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. 
+
+***
