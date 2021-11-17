@@ -109,13 +109,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. Pull Request 1
+1. [IPC144 PR](https://github.com/Seneca-ICTOER/IPC144/pull/92)
 2. Pull Request 2
 
 #### Code Reviews
 
-1. [link1](https://github.com/Seneca-ICTOER/IPC144/pull/83#pullrequestreview-808808812)
-2. Code Review 2
+1. [Code Review 1](https://github.com/Seneca-ICTOER/IPC144/pull/83#pullrequestreview-808808812)
+2. [Code Review 2](https://github.com/Seneca-ICTOER/IPC144/pull/84#pullrequestreview-808833883)
 
 ##### Blog Posts
 
