@@ -105,7 +105,7 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/49
-2. Issue 2
+2. https://github.com/meshery/meshery.io/issues/616
 
 ##### Pull Requests
 
@@ -116,7 +116,7 @@ Add your information and links below:
 
 1. Blog PR 1
 2. Blog PR 2
-3. Blog Regarding Code Reviews
+3. Blog Regarding Code Reviews [link1](https://github.com/Seneca-ICTOER/IPC144/pull/83#pullrequestreview-808808812) [link2]()
 
 ***
 
