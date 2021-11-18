@@ -436,7 +436,7 @@ tba
 
 1. https://dev.to/pandanoxes/release-03-part-1-external-project-contribution-1oij
 2. https://dev.to/pandanoxes/release-03-part-2-internal-project-contribution-4e70
-3. (In-progress)
+3. https://dev.to/pandanoxes/release-03-part-3-code-review-4ckh
 
 ***
 
