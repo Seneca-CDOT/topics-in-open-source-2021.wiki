@@ -433,7 +433,7 @@ tba
 
 ##### Blog Posts
 
-1. (In-progress)
+1. https://dev.to/pandanoxes/release-03-part-1-external-project-contribution-1oij
 2. (In-progress)
 3. (In-progress)
 
