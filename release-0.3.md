@@ -354,3 +354,27 @@ tba
 1. https://student.blog.com/release-0.3-code-reviews
 
 ***
+
+#### [lyu4321](https://github.com/lyu4321) - Leyang Yu
+
+##### Issues
+
+* https://github.com/Seneca-ICTOER/IPC144/issues/40
+* https://github.com/jure965/OpenLorem/issues/24 \
+  https://github.com/jure965/OpenLorem/issues/27 \
+  https://github.com/jure965/OpenLorem/issues/28
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/76
+2. https://github.com/jure965/OpenLorem/pull/29 \
+   https://github.com/jure965/OpenLorem/pull/30 \
+   https://github.com/jure965/OpenLorem/pull/31
+
+##### Blog Posts
+
+1.
+2.
+3.
+
+***
