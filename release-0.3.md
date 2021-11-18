@@ -378,3 +378,21 @@ tba
 3.
 
 ***
+[mkim219](https://github.com/mkim219/) - Minsu Kim
+
+##### Issues
+- [https://github.com/Seneca-ICTOER/IPC144/issues/67](https://github.com/Seneca-ICTOER/IPC144/issues/67)
+- [https://github.com/Seneca-CDOT/telescope/issues/2479](https://github.com/Seneca-CDOT/telescope/issues/2479)
+
+##### Pull Requests
+1. [https://github.com/Seneca-ICTOER/IPC144/pull/77](https://github.com/Seneca-ICTOER/IPC144/pull/77)
+2. [https://github.com/Seneca-CDOT/telescope/pull/2481](https://github.com/Seneca-CDOT/telescope/pull/2481)
+
+##### Blog Posts
+
+1.
+2.
+3.
+
+
+***
