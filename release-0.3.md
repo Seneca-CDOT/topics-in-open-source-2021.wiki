@@ -334,3 +334,23 @@ tba
 1. 
 
 ***
+
+#### [mqnguyen5](https://github.com/mqnguyen5) - Minh Quan Nguyen
+
+##### Issues
+
+* https://github.com/Seneca-ICTOER/IPC144/issues/24
+* https://github.com/Seneca-CDOT/telescope/issues/2461
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/50
+1. https://github.com/Seneca-CDOT/telescope/pull/2480
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
+1. https://student.blog.com/release-0.3-code-reviews
+
+***
