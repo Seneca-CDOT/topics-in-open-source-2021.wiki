@@ -237,7 +237,7 @@ tba
 ##### Issues
 
 1. Internal Issue - https://github.com/Seneca-CDOT/telescope/issues/2433
-2. External Issue - 
+2. External Issue - https://github.com/Alexandria/match-three-game/issues/65
 
 ##### Pull Requests
 
