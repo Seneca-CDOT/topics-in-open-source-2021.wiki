@@ -95,7 +95,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/ar/first-pr-for-release-03-ii9
-2. 
+2. https://dev.to/ar/internal-pr-for-release-03-588m
 3. https://dev.to/ar/code-review-release-03-clg
 
 ***
