@@ -388,6 +388,10 @@ tba
 1. [https://github.com/Seneca-ICTOER/IPC144/pull/77](https://github.com/Seneca-ICTOER/IPC144/pull/77)
 2. [https://github.com/Seneca-CDOT/telescope/pull/2481](https://github.com/Seneca-CDOT/telescope/pull/2481)
 
+##### Code Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/pull/80
+2. https://github.com/Seneca-ICTOER/IPC144/pull/76
+
 ##### Blog Posts
 
 1.
