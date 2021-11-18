@@ -414,3 +414,26 @@ tba
 ##### Blog Posts
 
 1. [Code Reviews](https://medium.com/@lmpham1/dps909-code-review-for-my-open-source-class-44e13407bd7b)
+
+***
+
+#### [Kevan-Y](https://github.com/Kevan-Y) - Kevan Yang
+
+##### Issues
+
+* External - https://github.com/Heptagram-Bot/heptagram.xyz/issues/98
+* Internal - https://github.com/Seneca-ICTOER/IPC144/pull/22
+
+##### Pull Requests reviewed
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/27
+2. https://github.com/Seneca-ICTOER/IPC144/pull/53
+
+##### Blog Posts
+
+1. (In-progress)
+2. (In-progress)
+3. (In-progress)
+
+***
+
