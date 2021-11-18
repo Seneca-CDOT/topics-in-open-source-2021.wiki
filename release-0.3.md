@@ -197,18 +197,18 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/54
-2. 
+2. https://github.com/Planet-NULLCAST/curriculum/issues/462
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/55
-2. 
+2. https://github.com/Planet-NULLCAST/curriculum/pull/499
 
 ##### Blog Posts
 
-1. Blog PR 1
-2. Blog PR 2
-3. Blog Regarding Code Reviews
+1. https://dev.to/kiennguyenchi/improve-usability-to-new-ipc144-website-4gmg
+2. https://dev.to/kiennguyenchi/highlight-the-link-for-react-app-a1c
+3. https://dev.to/kiennguyenchi/code-reviews-on-ipc-project-28jg
 
 ***
 
