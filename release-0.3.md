@@ -395,7 +395,7 @@ tba
 ##### Blog Posts
 
 1. [https://dev.to/mkim219/ipc144-course-curriculum-renewal-5d0p](https://dev.to/mkim219/ipc144-course-curriculum-renewal-5d0p)
-2.
+2. [https://dev.to/mkim219/fix-the-bug-on-telescope-2d4i](https://dev.to/mkim219/fix-the-bug-on-telescope-2d4i)
 3.
 
 
