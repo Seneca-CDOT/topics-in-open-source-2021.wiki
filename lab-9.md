@@ -104,3 +104,4 @@ When you have completed all the requirements above, please add your details to t
 | Eugene Chung | Blog Post | [Github Actions Run](https://github.com/ycechungAI/cmd-ssg/runs/4226654054?check_suite_focus=true) | Testing PR to Another Repo |
 | Roxanne Lee | Blog Post | [Github Actions Run](https://github.com/rclee91/SiteGen/actions/runs/1473093003) | Testing PR to Another Repo|
 | Chi Kien Nguyen | [Blog Post](https://dev.to/kiennguyenchi/set-up-github-action-add-test-to-partners-repo-3kcj) | [Github Actions Run](https://github.com/kiennguyenchi/potato-generator/runs/4242038652?check_suite_focus=true) | [Testing PR](https://github.com/gusmccallum/GAS-ssg/pull/22) |
+| Diana Belokon | [Blog Post]) | [Github Actions Run]() | [Testing PR]() |
