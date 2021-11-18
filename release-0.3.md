@@ -378,7 +378,7 @@ tba
 3.
 
 ***
-[mkim219](https://github.com/mkim219/) - Minsu Kim
+#### [mkim219](https://github.com/mkim219/) - Minsu Kim
 
 ##### Issues
 - [https://github.com/Seneca-ICTOER/IPC144/issues/67](https://github.com/Seneca-ICTOER/IPC144/issues/67)
@@ -400,7 +400,8 @@ tba
 
 
 ***
-[lmpham1](https://github.com/lmpham1) - Le Minh Pham
+#### [lmpham1](https://github.com/lmpham1) - Le Minh Pham
+
 ##### Issues
 
 ##### Pull Requests
