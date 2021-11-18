@@ -351,8 +351,8 @@ tba
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
+1. https://dev.to/mqnguyen/contribution-to-course-curriculum-2eb9
+1. https://dev.to/mqnguyen/contributing-to-telescope-k1
 1. https://student.blog.com/release-0.3-code-reviews
 
 ***
