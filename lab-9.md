@@ -109,4 +109,4 @@ When you have completed all the requirements above, please add your details to t
 | Tuan Thanh Tan | [Blog Post](https://dev.to/tuanthanh2067/adding-github-actions-ci-workflow-429p) | [Github Actions Run](https://github.com/tuanthanh2067/cv-ssg/actions) | [Testing PR](https://github.com/hlavu/my-ssg/commit/e3d30642a4a1c496207b88489cbfad44a554bb19) |
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
 | Kevan Yang | [Blog Post]() - In progress | [Github Actions Run](https://github.com/Kevan-Y/text-ssg/actions/runs/1473358030) | [Testing PR]() - In progress |
-| Minh Hang Nguyen | https://dev.to/minhhang107/adding-continuous-integration-github-actions-n1m | https://github.com/minhhang107/mh-ssg/runs/4207994430?check_suite_focus=true | https://github.com/lyu4321/jellybean/pull/32 |
+| Minh Hang Nguyen | [Blog Post](https://dev.to/minhhang107/adding-continuous-integration-github-actions-n1m) | [Github Actions Run](https://github.com/minhhang107/mh-ssg/runs/4207994430?check_suite_focus=true) | [Testing PR](https://github.com/lyu4321/jellybean/pull/32) |
