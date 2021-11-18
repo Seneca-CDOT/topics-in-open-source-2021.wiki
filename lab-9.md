@@ -108,3 +108,4 @@ When you have completed all the requirements above, please add your details to t
 | Trang Nguyen | https://tracy016.medium.com/osd600-ci-cd-for-java-maven-using-github-actions-80f21e76167e | [Github Actions Run](https://github.com/trangntt-016/static-site-generator/actions) | [Testing PR](https://github.com/mkim219/kimchi-ssg/pull/24) |
 | Tuan Thanh Tan | [Blog Post](https://dev.to/tuanthanh2067/adding-github-actions-ci-workflow-429p) | [Github Actions Run](https://github.com/tuanthanh2067/cv-ssg/actions) | [Testing PR](https://github.com/hlavu/my-ssg/commit/e3d30642a4a1c496207b88489cbfad44a554bb19) |
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
+| Kevan Yang | [Blog Post]() - In progress | [Github Actions Run](https://github.com/Kevan-Y/text-ssg/actions/runs/1473358030) | [Testing PR]() - In progress |
