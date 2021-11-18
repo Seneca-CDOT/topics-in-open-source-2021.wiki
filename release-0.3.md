@@ -110,7 +110,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. [IPC144 PR](https://github.com/Seneca-ICTOER/IPC144/pull/92)
-2. [Meshery](https://github.com/meshery/meshery.io/pull/617)
+2. [Meshery PR](https://github.com/meshery/meshery.io/pull/617)
 
 #### Code Reviews
 
