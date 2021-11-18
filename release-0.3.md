@@ -394,7 +394,7 @@ tba
 
 ##### Blog Posts
 
-1.
+1. [https://dev.to/mkim219/ipc144-course-curriculum-renewal-5d0p](https://dev.to/mkim219/ipc144-course-curriculum-renewal-5d0p)
 2.
 3.
 
