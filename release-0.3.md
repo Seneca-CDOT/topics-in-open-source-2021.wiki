@@ -422,7 +422,7 @@ tba
 ##### Issues
 
 * External - https://github.com/Heptagram-Bot/heptagram.xyz/issues/98
-* Internal - https://github.com/Seneca-ICTOER/IPC144/pull/22
+* Internal - https://github.com/Seneca-ICTOER/IPC144/issues/11
 
 ##### Pull Requests reviewed
 
