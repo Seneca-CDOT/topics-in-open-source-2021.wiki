@@ -304,7 +304,8 @@ tba
 
 ##### Issues
 
-* https://github.com/Seneca-CDOT/telescope/issues/2377
+1. https://github.com/Seneca-CDOT/telescope/issues/2377
+2. https://github.com/Seneca-ICTOER/IPC144/issues/105
 
 ##### Pull Requests
 
