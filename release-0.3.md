@@ -131,18 +131,16 @@ Add your information and links below:
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/10
 2. https://github.com/Seneca-CDOT/telescope/issues/2446
-3. Issue 3
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/62
 2. https://github.com/Seneca-CDOT/telescope/pull/2459
-3. Pull 3
 
 ##### Blog Posts
 
 1. Blog PR 1
-2. Blog PR 2
+2. Blog PR 2 https://ycechung-opensource.blogspot.com/2021/11/release-30-1-in-telescope.html
 3. Blog Regarding Code Reviews
 - https://github.com/Seneca-ICTOER/IPC144/pull/48
 - https://github.com/Seneca-ICTOER/IPC144/pull/55
