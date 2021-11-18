@@ -409,7 +409,7 @@ tba
 ##### Code Reviews
 1. https://github.com/Seneca-ICTOER/IPC144/pull/100/
 2. https://github.com/Seneca-ICTOER/IPC144/pull/101/
-3. https://medium.com/@lmpham1/dps909-code-review-for-my-open-source-class-44e13407bd7b
+3. https://github.com/Seneca-CDOT/telescope/pull/2480/
 
 ##### Blog Posts
 
