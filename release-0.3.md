@@ -317,3 +317,20 @@ tba
 1. 
 
 ***
+#### [JiaHua-Zou](https://github.com/JiaHua-Zou) - Jia Hua Zou
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2478
+* https://github.com/Seneca-CDOT/telescope/issues/2478
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2483
+2. https://github.com/Seneca-CDOT/telescope/pull/2484
+
+##### Blog Posts
+
+1. 
+
+***
