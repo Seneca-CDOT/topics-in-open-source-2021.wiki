@@ -553,7 +553,6 @@ tba
 
 ##### Blog Posts
 1. [External project](https://dev.to/sirinoks/about-testing-in-go-313d)
-2. [Telescope](-)
-3. [Comments](-)
+2. [Telescope + Reviews](https://dev.to/sirinoks/small-fixes-reviewing-things-29eo)
 
 ***
