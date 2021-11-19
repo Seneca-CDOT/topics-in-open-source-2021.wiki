@@ -646,3 +646,23 @@ tba
 1. https://dev.to/tcvan0707/osd600-release-03-code-reviews-9k7
 
 ***
+
+#### [trangntt-016](https://github.com/trangntt-016) - Trang Nguyen
+
+##### Issues
+
+* https://github.com/Seneca-ICTOER/IPC144/issues/13
+* https://github.com/Seneca-ICTOER/IPC144/issues/94
+
+##### Pull Requests
+
+1. https://github.com/assertj/assertj-core/pull/2408
+1. https://github.com/Seneca-ICTOER/IPC144/pull/48
+
+##### Blog Posts
+
+1. https://tracy016.medium.com/first-pr-for-release-0-3-e4c5f3b8f006
+1. https://tracy016.medium.com/osd600-pr-to-ipc144-project-e595e9ee94bc
+1. https://tracy016.medium.com/osd600-my-first-code-reviews-8c4999eb3476
+
+***
