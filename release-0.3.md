@@ -630,7 +630,7 @@ tba
 
 1. https://dev.to/menghif/removing-code-from-mozilla-1m0p
 1. https://dev.to/menghif/fetching-the-github-api-119e
-1. ...
+1. https://dev.to/menghif/telescope-code-reviews-4cle
 
 ***
 
