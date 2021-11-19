@@ -505,7 +505,7 @@ tba
 
 ***
 
-#### [juuuuuun](https://github.com/juuuuuun) - Jun Song
+#### [juuuuuuun](https://github.com/juuuuuuun) - Jun Song
 
 ##### Issues
 
