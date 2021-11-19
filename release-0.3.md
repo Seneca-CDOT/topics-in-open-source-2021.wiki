@@ -556,3 +556,22 @@ tba
 2. [Telescope + Reviews](https://dev.to/sirinoks/small-fixes-reviewing-things-29eo)
 
 ***
+
+
+#### [joshuali7536](https://github.com/joshuali7536) - Joshua Li
+
+##### Issues
+
+1. https://github.com/filerjs/filer/issues/794
+2. https://github.com/Seneca-ICTOER/IPC144/issues/45
+
+##### Pull Requests
+
+1. https://github.com/filerjs/filer/pull/796
+2. https://github.com/Seneca-ICTOER/IPC144/pull/78
+
+##### Blog Posts
+
+1. Blog PR 1 
+2. Blog PR 2 
+3. Blog Code Reviews 
