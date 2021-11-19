@@ -105,6 +105,7 @@ When you have completed all the requirements above, please add your details to t
 | Roxanne Lee | Blog Post | [Github Actions Run](https://github.com/rclee91/SiteGen/actions/runs/1473093003) | Testing PR to Another Repo|
 | Chi Kien Nguyen | [Blog Post](https://dev.to/kiennguyenchi/set-up-github-action-add-test-to-partners-repo-3kcj) | [Github Actions Run](https://github.com/kiennguyenchi/potato-generator/runs/4242038652?check_suite_focus=true) | [Testing PR](https://github.com/gusmccallum/GAS-ssg/pull/22) |
 | Diana Belokon | [Blog Post]() | [Github Actions Run](https://github.com/dbelokon/glazed-donut/actions/runs/1478237694) | [Testing PR]() |
+| Kunwarvir Dhillon | https://dev.to/dhillonks/adding-ci-through-github-actions-3e18 | [GitHub Actions Run](https://github.com/dhillonks/cli-ssg/actions/runs/1479893345) | [Testing PR to GMOT-SSG](https://github.com/GMOTGIT/GMOT-SSG/pull/21) |
 | Trang Nguyen | https://tracy016.medium.com/osd600-ci-cd-for-java-maven-using-github-actions-80f21e76167e | [Github Actions Run](https://github.com/trangntt-016/static-site-generator/actions) | [Testing PR](https://github.com/mkim219/kimchi-ssg/pull/24) |
 | Tuan Thanh Tan | [Blog Post](https://dev.to/tuanthanh2067/adding-github-actions-ci-workflow-429p) | [Github Actions Run](https://github.com/tuanthanh2067/cv-ssg/actions) | [Testing PR](https://github.com/hlavu/my-ssg/commit/e3d30642a4a1c496207b88489cbfad44a554bb19) |
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
