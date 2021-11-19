@@ -503,6 +503,30 @@ tba
 2. https://dev.to/minhhang107/auditing-markdown-file-3e4k
 3. https://dev.to/minhhang107/code-reviews-for-ipc144-course-notes-project-4ff5
 
+***
+
+#### [juuuuuun](https://github.com/juuuuuun) - Jun Song
+
+##### Issues
+
+1. 
+2. 
+
+##### Pull Requests
+
+1. 
+2. 
+
+##### Code Reviews
+
+1. 
+2. 
+
+##### Blog Posts
+
+1. Blog PR 1 
+2. Blog PR 2 
+3. Blog Code Reviews 
 
 
 
