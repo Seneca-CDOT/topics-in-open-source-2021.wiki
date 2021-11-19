@@ -643,6 +643,6 @@ tba
 
 1. https://dev.to/tcvan0707/osd600-release-03-part-2-21p9
 1. https://dev.to/tcvan0707/osd600-release-03-part-1-578e
-1. in process
+1. https://dev.to/tcvan0707/osd600-release-03-code-reviews-9k7
 
 ***
