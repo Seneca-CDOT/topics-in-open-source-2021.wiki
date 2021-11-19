@@ -300,6 +300,24 @@ tba
 
 ***
 
+#### [dhillonks](https://github.com/dhillonks) - Kunwarvir Dhillon
+
+##### Issues
+
+* https://github.com/redxzeta/Awesome-Adoption/issues/222
+* https://github.com/Seneca-ICTOER/IPC144/issues/79
+
+##### Pull Requests
+
+1. https://github.com/redxzeta/Awesome-Adoption/pull/224
+2. https://github.com/Seneca-ICTOER/IPC144/pull/96
+
+##### Blog Posts
+
+1. https://dev.to/dhillonks/contributing-tests-to-awesome-adoption-188h
+2. https://dev.to/dhillonks/auditing-and-fixing-markdown-for-ipc144-notes-5h06
+3. https://dev.to/dhillonks/code-reviews-in-open-source-4hm
+
 ***
 
 #### [japneetsingh035](https://github.com/japneetsingh035) - Japneet Singh Kalra
