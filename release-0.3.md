@@ -348,13 +348,13 @@ tba
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/50
-1. https://github.com/Seneca-CDOT/telescope/pull/2480
+2. https://github.com/Seneca-CDOT/telescope/pull/2480
 
 ##### Blog Posts
 
 1. https://dev.to/mqnguyen/contribution-to-course-curriculum-2eb9
-1. https://dev.to/mqnguyen/contributing-to-telescope-k1
-1. https://student.blog.com/release-0.3-code-reviews
+2. https://dev.to/mqnguyen/contributing-to-telescope-k1
+3. https://dev.to/mqnguyen/performing-code-reviews-h5b
 
 ***
 
