@@ -439,4 +439,25 @@ tba
 3. https://dev.to/pandanoxes/release-03-part-3-code-review-4ckh
 
 ***
+#### [MizuhoOkimoto](https://github.com/MizuhoOkimoto) - Mizuho Okimoto
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/87
+2.
+ 
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/100
+2. 
+
+##### Blog Posts
+
+1.
+
+##### Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/issues/82
+2. https://github.com/Seneca-ICTOER/IPC144/pull/95
+
+***
 
