@@ -582,13 +582,17 @@ tba
 
 ##### Issues
 
-* https://github.com/mozilla/bedrock/issues/10731
-* https://github.com/Seneca-CDOT/telescope/issues/2417
+1. https://github.com/mozilla/bedrock/issues/10731
+1. https://github.com/Seneca-CDOT/telescope/issues/2417
+1. https://github.com/Seneca-ICTOER/IPC144/issues/16
+1. https://github.com/Seneca-ICTOER/IPC144/issues/35
 
 ##### Pull Requests
 
 1. https://github.com/mozilla/bedrock/pull/10775
 1. https://github.com/Seneca-CDOT/telescope/pull/2466
+1. https://github.com/Seneca-ICTOER/IPC144/pull/23
+1. https://github.com/Seneca-ICTOER/IPC144/pull/37
 
 ##### Blog Posts
 
