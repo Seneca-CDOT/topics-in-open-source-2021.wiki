@@ -666,3 +666,27 @@ tba
 1. https://tracy016.medium.com/osd600-my-first-code-reviews-8c4999eb3476
 
 ***
+
+#### [DerekJxy](https://github.com/DerekJxy) - Xiongye Jiang
+
+##### Issues
+
+* https://github.com/TogaTech/helpful.js/issues/27
+* https://github.com/Seneca-ICTOER/IPC144/issues/88
+
+##### Pull Requests
+
+1. https://github.com/TogaTech/helpful.js/pull/32
+2. https://github.com/Seneca-ICTOER/IPC144/pull/108
+
+##### Code Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/pull/102
+2. https://github.com/Seneca-ICTOER/IPC144/pull/116
+
+##### Blog Posts
+
+1. https://dev.to/derekjxy/external-project-contribution-2dhh
+2. https://dev.to/derekjxy/internal-project-contribution-4kcb
+3. https://dev.to/derekjxy/code-reviews-2gop
+
+***
