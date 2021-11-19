@@ -710,3 +710,21 @@ tba
 3. 
 
 ***
+
+#### [oliver-pham](https://github.com/oliver-pham) - Oliver Pham
+
+##### Issues
+
+* https://github.com/firebase/firebase-tools/issues/3407
+* https://github.com/Seneca-ICTOER/IPC144/issues/28
+
+##### Pull Requests
+
+1. https://github.com/firebase/firebase-tools/pull/3894
+2. https://github.com/Seneca-ICTOER/IPC144/pull/72
+
+##### Blog Posts
+
+1. 
+2.
+3. 
