@@ -478,7 +478,7 @@ tba
 
 ##### Blog Posts
 1. https://dev.to/gmotgit/release-03-inter-pr-3kem
-2.TBA
+2. https://dev.to/gmotgit/release-03-code-reviews-1m9p
 
 
 
