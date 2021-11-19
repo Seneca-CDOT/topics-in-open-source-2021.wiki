@@ -460,4 +460,28 @@ tba
 2. https://github.com/Seneca-ICTOER/IPC144/pull/95
 
 ***
+#### [GMOT](https://github.com/GMOTGIT) - Gustavo Tavares
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/42
+2. -
+ 
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/83
+2. -
+
+##### Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/pull/81
+2. https://github.com/Seneca-ICTOER/IPC144/pull/74
+
+##### Blog Posts
+
+1.TBA
+2.TBA
+
+
+
+***
 
