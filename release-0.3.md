@@ -315,7 +315,8 @@ tba
 
 #### Code Review - 
 
-* https://github.com/Seneca-ICTOER/IPC144/pull/96
+* https://github.com/Seneca-ICTOER/IPC144/pull/96#pullrequestreview
+* https://github.com/Seneca-ICTOER/IPC144/pull/62#pullrequestreview-811014021
 
 ##### Blog Posts
 
