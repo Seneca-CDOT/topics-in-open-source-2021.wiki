@@ -114,3 +114,4 @@ When you have completed all the requirements above, please add your details to t
 | Tengzhen Zhao | Blog Post | [Github Actions Run](https://github.com/Yoda-Canada/Magic-SSG/actions/runs/1478682951) | Testing PR  |
 | Anatoliy Serputov | [Blog Post](https://medium.com/@aserputov/github-actions-613c2af340b5) | [Github Actions Run](https://github.com/aserputov/QckStaticSiteGenerator/actions/runs/1479142189) |[Testing PR](https://github.com/rclee91/SiteGen/pull/26)  |
 | Leyang Yu | [Blog Post](https://dev.to/lyu4321/adding-continuous-integration-to-a-project-13a8) | [Github Actions Run](https://github.com/lyu4321/jellybean/actions/runs/1465036097) | [Testing PR](https://github.com/minhhang107/mh-ssg/pull/15)
+| Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
