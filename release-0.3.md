@@ -465,12 +465,12 @@ tba
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/42
-2. -
+2. 
  
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/83
-2. -
+2. 
 
 ##### Reviews
 1. https://github.com/Seneca-ICTOER/IPC144/pull/81
@@ -478,7 +478,7 @@ tba
 
 ##### Blog Posts
 
-1.TBA
+1.https://dev.to/gmotgit/release-03-inter-pr-3kem
 2.TBA
 
 
