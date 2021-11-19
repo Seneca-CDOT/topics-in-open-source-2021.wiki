@@ -575,3 +575,25 @@ tba
 1. Blog PR 1 
 2. Blog PR 2 
 3. Blog Code Reviews 
+
+***
+
+#### [menghif](https://github.com/menghif) - Francesco Menghi
+
+##### Issues
+
+* https://github.com/mozilla/bedrock/issues/10731
+* https://github.com/Seneca-CDOT/telescope/issues/2417
+
+##### Pull Requests
+
+1. https://github.com/mozilla/bedrock/pull/10775
+1. https://github.com/Seneca-CDOT/telescope/pull/2466
+
+##### Blog Posts
+
+1. https://dev.to/menghif/removing-code-from-mozilla-1m0p
+1. https://dev.to/menghif/fetching-the-github-api-119e
+1. ...
+
+***
