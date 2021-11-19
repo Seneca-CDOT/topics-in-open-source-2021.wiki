@@ -539,21 +539,21 @@ tba
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/2454
-2. -
+1. External project - *No official issue*
+2. [Internal project](https://github.com/Seneca-CDOT/telescope/issues/2454)
  
 ##### Pull Requests
 
-1. https://github.com/Seneca-CDOT/telescope/pull/2494
-2. -
+1. [gempbot](https://github.com/gempir/gempbot/pull/10)
+2. [Telescope](https://github.com/Seneca-CDOT/telescope/pull/2494)
 
 ##### Reviews
-1. https://github.com/Seneca-CDOT/telescope/pull/2495#pullrequestreview-810915871
-2. https://github.com/Seneca-ICTOER/IPC144/pull/108#pullrequestreview-810920444 + https://github.com/Seneca-ICTOER/IPC144/pull/108#issuecomment-973865260
+1. [Telescope](https://github.com/Seneca-CDOT/telescope/pull/2495#pullrequestreview-810915871)
+2. [IPC144](https://github.com/Seneca-ICTOER/IPC144/pull/108#pullrequestreview-810920444) + [IPC144](https://github.com/Seneca-ICTOER/IPC144/pull/108#issuecomment-973865260)
 
 ##### Blog Posts
-1. -
-2. -
-3. -
+1. [External project](https://dev.to/sirinoks/about-testing-in-go-313d)
+2. [Telescope](-)
+3. [Comments](-)
 
 ***
