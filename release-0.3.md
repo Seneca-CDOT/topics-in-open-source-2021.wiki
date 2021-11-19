@@ -159,11 +159,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. [PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/53)
+1. [Internal PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/53)
+2. [Internal PR 2](https://github.com/Seneca-ICTOER/IPC144/pull/97)
 
 ##### Blog Posts
 
 1. [Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
+2. [Blog Post 2](https://dev.to/gusmccallum/markdown-dociana-91b)
 
 ***
 
