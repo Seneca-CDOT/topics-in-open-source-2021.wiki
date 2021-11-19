@@ -484,3 +484,27 @@ tba
 
 ***
 
+#### [minhhang107](https://github.com/minhhang107) - Minh Hang Nguyen
+
+##### Issues
+
+1. https://github.com/MichaelCurrin/badge-generator/issues/106
+2. https://github.com/Seneca-ICTOER/IPC144/issues/38
+ 
+##### Pull Requests
+
+1. https://github.com/MichaelCurrin/badge-generator/pull/130
+2. https://github.com/Seneca-ICTOER/IPC144/pull/74
+
+##### Blog Posts
+1. https://dev.to/minhhang107/creating-dark-mode-for-the-first-time-k6f
+2. https://dev.to/minhhang107/auditing-markdown-file-3e4k
+3. https://dev.to/minhhang107/code-reviews-for-ipc144-course-notes-project-4ff5
+
+
+
+
+
+***
+
+
