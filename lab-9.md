@@ -119,3 +119,4 @@ When you have completed all the requirements above, please add your details to t
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
 | Tuan Phong Nguyen | [Blog Post](https://blog.andrewnt.dev/post/osd-600-lab-9) | [Github Actions Run](https://github.com/Andrewnt219/paper-csharp/actions/runs/1470219183) | [Testing PR](https://github.com/DukeManh/OSD_SSG/pull/17) |
 | Joshua Li | | [Github Actions Run](https://github.com/joshuali7536/LennahSSG/actions/runs/1475085244) | [Testing PR](https://github.com/drew5494/the-great-site-generator/pull/14)
+| Xiongye Jiang | https://dev.to/derekjxy/continuous-integration-1mcg | [Github Actions Run](https://github.com/DerekJxy/My-First-SSG/actions/runs/1478231984) | [Testing PR](https://github.com/ycechungAI/cmd-ssg/pull/50)
