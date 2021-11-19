@@ -477,8 +477,7 @@ tba
 2. https://github.com/Seneca-ICTOER/IPC144/pull/74
 
 ##### Blog Posts
-
-1.https://dev.to/gmotgit/release-03-inter-pr-3kem
+1. https://dev.to/gmotgit/release-03-inter-pr-3kem
 2.TBA
 
 
