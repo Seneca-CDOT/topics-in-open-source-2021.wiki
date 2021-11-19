@@ -115,3 +115,4 @@ When you have completed all the requirements above, please add your details to t
 | Anatoliy Serputov | [Blog Post](https://medium.com/@aserputov/github-actions-613c2af340b5) | [Github Actions Run](https://github.com/aserputov/QckStaticSiteGenerator/actions/runs/1479142189) |[Testing PR](https://github.com/rclee91/SiteGen/pull/26)  |
 | Leyang Yu | [Blog Post](https://dev.to/lyu4321/adding-continuous-integration-to-a-project-13a8) | [Github Actions Run](https://github.com/lyu4321/jellybean/actions/runs/1465036097) | [Testing PR](https://github.com/minhhang107/mh-ssg/pull/15)
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
+| Tuan Phong Nguyen | [Blog Post](https://blog.andrewnt.dev/post/osd-600-lab-9) | [Github Actions Run](https://github.com/Andrewnt219/paper-csharp/runs/4234353721?check_suite_focus=true) | [Testing PR](https://github.com/DukeManh/OSD_SSG/pull/17) |
