@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | Leyang Yu | [Blog Post](https://dev.to/lyu4321/adding-continuous-integration-to-a-project-13a8) | [Github Actions Run](https://github.com/lyu4321/jellybean/actions/runs/1465036097) | [Testing PR](https://github.com/minhhang107/mh-ssg/pull/15)
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
 | Tuan Phong Nguyen | [Blog Post](https://blog.andrewnt.dev/post/osd-600-lab-9) | [Github Actions Run](https://github.com/Andrewnt219/paper-csharp/actions/runs/1470219183) | [Testing PR](https://github.com/DukeManh/OSD_SSG/pull/17) |
+| Joshua Li | | https://github.com/joshuali7536/LennahSSG/actions/runs/1475085244 | https://github.com/joshuali7536/LennahSSG/pull/24
