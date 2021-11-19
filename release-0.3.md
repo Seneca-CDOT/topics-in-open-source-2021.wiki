@@ -396,6 +396,7 @@ tba
 ##### Code Reviews
 1. https://github.com/Seneca-ICTOER/IPC144/pull/80
 2. https://github.com/Seneca-ICTOER/IPC144/pull/76
+3. https://github.com/Seneca-CDOT/telescope/pull/2468
 
 ##### Blog Posts
 
