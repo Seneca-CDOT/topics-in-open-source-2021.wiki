@@ -533,4 +533,25 @@ tba
 
 ***
 
+#### [Sirinoks](https://github.com/sirinoks) - Alex Romanova
 
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/2454
+2. -
+ 
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2494
+2. -
+
+##### Reviews
+1. https://github.com/Seneca-CDOT/telescope/pull/2495#pullrequestreview-810915871
+2. https://github.com/Seneca-ICTOER/IPC144/pull/108#pullrequestreview-810920444 + https://github.com/Seneca-ICTOER/IPC144/pull/108#issuecomment-973865260
+
+##### Blog Posts
+1. -
+2. -
+3. -
+
+***
