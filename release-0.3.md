@@ -608,3 +608,23 @@ tba
 1. ...
 
 ***
+
+#### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
+
+##### Issues
+
+* https://github.com/Rohit-554/Hackerrank_solution/issues/1
+* https://github.com/Seneca-ICTOER/IPC144/issues/94
+
+##### Pull Requests
+
+1. https://github.com/Rohit-554/Hackerrank_solution/pull/5
+1. https://github.com/Seneca-ICTOER/IPC144/pull/103
+
+##### Blog Posts
+
+1. in process
+1. https://dev.to/tcvan0707/osd600-release-03-part-1-578e
+1. in process
+
+***
