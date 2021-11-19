@@ -735,3 +735,25 @@ tba
 1. 
 2.
 3. 
+
+***
+
+#### [tuanthanh2067](https://github.com/tuanthanh2067) - Tuan Thanh Tan
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2449#event-5607125522
+* https://github.com/Seneca-CDOT/telescope/issues/2419#event-5642767264
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2450
+1. https://github.com/Seneca-CDOT/telescope/pull/2471
+
+##### Blog Posts
+
+1. https://dev.to/tuanthanh2067/osd600-release-03-first-pull-request-2jgi
+1. https://dev.to/tuanthanh2067/osd600-release-03-second-pull-request-3b5
+1. https://dev.to/tuanthanh2067/reviewing-github-pull-requests-osd600-46mh
+
+***
