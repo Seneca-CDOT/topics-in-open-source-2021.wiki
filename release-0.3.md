@@ -170,7 +170,7 @@ Add your information and links below:
 1. [Internal Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
 2. [Internal Blog Post 2](https://dev.to/gusmccallum/markdown-dociana-91b)
 3. [External Blog Post](TODO)
-4. [Code Review Blog Post](TODO)
+4. [Code Review Blog Post](https://dev.to/gusmccallum/code-reviews-1a30)
 
 ***
 
