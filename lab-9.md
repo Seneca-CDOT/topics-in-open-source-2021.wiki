@@ -113,7 +113,7 @@ When you have completed all the requirements above, please add your details to t
 | Kevan Yang | [Blog Post](https://dev.to/pandanoxes/lab-9-github-actions-workflow-joi) | [Github Actions Run](https://github.com/Kevan-Y/text-ssg/actions/runs/1473358030) | [Testing PR](https://github.com/AndreWillomitzer/textToHTML_V2/pull/20) |
 | Minh Hang Nguyen | [Blog Post](https://dev.to/minhhang107/adding-continuous-integration-github-actions-n1m) | [Github Actions Run](https://github.com/minhhang107/mh-ssg/runs/4207994430?check_suite_focus=true) | [Testing PR](https://github.com/lyu4321/jellybean/pull/32) |
 | Japneet Singh Kalra | [Blog Post](https://dev.to/japneetsingh035/working-with-github-actions-ci-workflow-swift-programming-3po3) | [Github Actions Run](https://github.com/japneetsingh035/ModernSSG/runs/4262085267?check_suite_focus=true) | [Testing PR]() |
-| Tengzhen Zhao | Blog Post | [Github Actions Run](https://github.com/Yoda-Canada/Magic-SSG/actions/runs/1478682951) | Testing PR  |
+| Tengzhen Zhao | Blog Post | [Github Actions Run](https://github.com/Yoda-Canada/Magic-SSG/actions/runs/1478682951) | [Testing PR](https://github.com/oliver-pham/silkie/pull/30)  |
 | Anatoliy Serputov | [Blog Post](https://medium.com/@aserputov/github-actions-613c2af340b5) | [Github Actions Run](https://github.com/aserputov/QckStaticSiteGenerator/actions/runs/1479142189) |[Testing PR](https://github.com/rclee91/SiteGen/pull/26)  |
 | Leyang Yu | [Blog Post](https://dev.to/lyu4321/adding-continuous-integration-to-a-project-13a8) | [Github Actions Run](https://github.com/lyu4321/jellybean/actions/runs/1465036097) | [Testing PR](https://github.com/minhhang107/mh-ssg/pull/15)
 | Jun Song | [Blog Post]() | [Github Actions Run]() | [Testing PR]() |
