@@ -145,7 +145,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Blog PR 1 https://ycechung-opensource.blogspot.com/2021/11/release-30-1-in-telescope.html
-2. Blog PR 2 
+2. Blog PR 2 https://ycechung-opensource.blogspot.com/2021/11/release-30-2-ipc144.html
 3. Blog Code Reviews https://ycechung-opensource.blogspot.com/2021/11/release-30-review-pull-request.html
 
 
