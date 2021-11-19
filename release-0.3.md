@@ -757,3 +757,28 @@ tba
 1. https://dev.to/tuanthanh2067/reviewing-github-pull-requests-osd600-46mh
 
 ***
+
+#### [rclee91](https://github.com/rclee91) - Roxanne Lee
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/82
+2. https://github.com/redxzeta/Awesome-Adoption/issues/208
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/84
+2. https://github.com/redxzeta/Awesome-Adoption/pull/225#issuecomment-974299374
+
+##### Blog Posts
+
+1. https://medium.com/@Roxanne.Lee/release-0-3-internal-pr-1f39fd9a3aa1
+2. 
+3. 
+
+##### Code Reviews
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/92
+2. https://github.com/Seneca-ICTOER/IPC144/pull/83
+
+***
