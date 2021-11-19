@@ -690,3 +690,23 @@ tba
 3. https://dev.to/derekjxy/code-reviews-2gop
 
 ***
+
+#### [hlavu](https://github.com/hlavu) - Vivian Vu
+
+##### Issues
+
+* https://github.com/aadityamp01/Androapps/issues/72
+* https://github.com/Seneca-ICTOER/IPC144/issues/29
+
+##### Pull Requests
+
+1. https://github.com/aadityamp01/Androapps/pull/73
+2. https://github.com/Seneca-ICTOER/IPC144/pull/75
+
+##### Blog Posts
+
+1. 
+2.
+3. 
+
+***
