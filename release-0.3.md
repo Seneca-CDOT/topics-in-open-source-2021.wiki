@@ -155,17 +155,22 @@ Add your information and links below:
 
 ##### Issues
 
-* [Issue 1](https://github.com/Seneca-ICTOER/IPC144/issues/32)
+* [Internal Issue 1](https://github.com/Seneca-ICTOER/IPC144/issues/32)
+* [Internal Issue 2](https://github.com/Seneca-ICTOER/IPC144/issues/39)
+* [External Issue](https://github.com/SuperFola/pataro/issues/13)
 
 ##### Pull Requests
 
 1. [Internal PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/53)
 2. [Internal PR 2](https://github.com/Seneca-ICTOER/IPC144/pull/97)
+3. [External PR](TODO)
 
 ##### Blog Posts
 
-1. [Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
-2. [Blog Post 2](https://dev.to/gusmccallum/markdown-dociana-91b)
+1. [Internal Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
+2. [Internal Blog Post 2](https://dev.to/gusmccallum/markdown-dociana-91b)
+3. [External Blog Post](TODO)
+4. [Code Review Blog Post](TODO)
 
 ***
 
