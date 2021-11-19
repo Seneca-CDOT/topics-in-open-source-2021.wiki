@@ -311,7 +311,8 @@ tba
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/2500
+2. 
 
 #### Code Review - 
 
