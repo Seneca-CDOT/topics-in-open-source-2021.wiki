@@ -782,3 +782,28 @@ tba
 2. https://github.com/Seneca-ICTOER/IPC144/pull/83
 
 ***
+#### [nguyenhung15913](https://github.com/nguyenhung15913) - Hung Nguyen
+
+##### Issues
+
+1. https://github.com/Wrap-and-Go/Wrap-nd-Go/issues/7
+2. https://github.com/redxzeta/Awesome-Adoption/issues/208
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/84
+2. 
+
+##### Blog Posts
+
+1. 
+2. 
+3. 
+
+##### Code Reviews
+
+1. 
+2. 
+
+
+***
