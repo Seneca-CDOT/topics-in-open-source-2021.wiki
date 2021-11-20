@@ -943,4 +943,4 @@ Add your information and links below:
 
 1. https://dev.to/jerryhue/doing-editors-work-for-ipc144-course-note-3851
 2. Upcoming
-3. Upcoming
+3. https://dev.to/jerryhue/code-reviewing-for-the-first-time-em7
