@@ -132,7 +132,7 @@ When you have completed all the requirements above, please add your details to t
 | Tue Nguyen | [Blog post](https://dev.to/tuenguyen2911_67/bugs-are-not-allowed-in-2613) | [GitHub Actions Run](https://github.com/TueNguyen2911/tue-1st-ssg/issues/28) | [Testing PR](https://github.com/GMOTGIT/GMOT-SSG/pull/22)  |
 | Mizuho Okimoto | [Blog post](https://dev.to/okimotomizuho/add-continuous-integration-github-actions-workflow-2d9h) | [GitHub Actions Run](https://github.com/MizuhoOkimoto/pajama-ssg/pull/25) | [Testing PR](https://github.com/juuuuuuun/jun-ssg/pull/21) |
 | Andrei Batomunkuev | Upcoming | [GitHub Actions Run](https://github.com/abatomunkuev/static_site_generator/actions) | Upcoming |
-|Qiwen Yu||[Github Actions Run](https://github.com/Qiwen-Yu/TextHTMLPress/actions/runs/1483701730)|[Testing PR](https://github.com/lmpham1/cool_ssg_generator/pull/27)|
+|Qiwen Yu|[Blog](https://dev.to/qiwenyu/add-continuous-integration-to-github-repo-n54)|[Github Actions Run](https://github.com/Qiwen-Yu/TextHTMLPress/actions/runs/1483701730)|[Testing PR](https://github.com/lmpham1/cool_ssg_generator/pull/27)|
 | Minh Quan Nguyen | [Blog Post]() | [ Successful GitHub Actions Run](https://github.com/mqnguyen5/mini-ssg/actions/runs/1474725084) | [Testing PR](5647003435) |
 | Luigi Zaccagnini | [Blog Post](https://dev.to/luigizaccagnini/octo-continuous-integration-4kd) | [ Successful GitHub Actions Run](https://github.com/LuigiZaccagnini/octo/commit/e77e91278ca2305a9caaff5468fc0e6550b3a450) | [Testing PR](https://github.com/tpmai22/TS-SSG/pull/18) |
 | Oliver Pham | [Blog Post]() | [Successful GitHub Actions Run](https://github.com/oliver-pham/silkie/actions/runs/1483843136) | [Testing PR](https://github.com/mqnguyen5/mini-ssg/pull/22) |
