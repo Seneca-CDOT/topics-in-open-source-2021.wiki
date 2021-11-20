@@ -556,8 +556,8 @@ Add your information and links below:
 
 ##### Issues
 
-1. 
-2. 
+1. [External]()
+2. [Internal](https://github.com/Seneca-CDOT/telescope/issues/2452)
 
 ##### Pull Requests
 
@@ -566,8 +566,8 @@ Add your information and links below:
 
 ##### Code Reviews
 
-1. 
-2. 
+1. [Review 1](https://github.com/Seneca-CDOT/telescope/pull/2199/files)
+2. [Review 2](https://github.com/Seneca-CDOT/telescope/pull/2476/files/7aa1fef2f6f1603aae4dde2d86b7ab84afb08568#diff-49af73c5ec2f80eafa50b53964f6cbe7aaa34af62b7e41f14d169532eb94d3aa)
 
 ##### Blog Posts
 
