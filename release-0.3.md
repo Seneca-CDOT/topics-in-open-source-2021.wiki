@@ -228,14 +228,14 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. TBA
-2. TBA
+1. [Add redirects using nginx](https://github.com/Seneca-CDOT/telescope/pull/2485)
+2. [Add woodcutting script and get by pixel color feature](https://github.com/takelley1/OCVBot/pull/11/)
 
 ##### Blog Posts
 
-1. TBA
-2. tba
-tba
+1. [Rerouting in nginx](https://dev.to/amasianalbandian/rerouting-in-nginx-457c)
+2. [Welcome to the dark side](https://dev.to/amasianalbandian/welcome-to-the-dark-side-47dm)
+3. [Reviewing PRs in Telescope](https://dev.to/amasianalbandian/reviewing-prs-in-telescope-2d1g)
 
 ***
 
