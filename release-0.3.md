@@ -787,11 +787,11 @@ tba
 ##### Issues
 
 1. https://github.com/Wrap-and-Go/Wrap-nd-Go/issues/7
-2. https://github.com/redxzeta/Awesome-Adoption/issues/208
+2. 
 
 ##### Pull Requests
 
-1. https://github.com/Seneca-ICTOER/IPC144/pull/84
+1. https://github.com/Wrap-and-Go/Wrap-nd-Go/pull/9
 2. 
 
 ##### Blog Posts
