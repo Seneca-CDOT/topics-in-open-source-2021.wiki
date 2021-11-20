@@ -614,9 +614,9 @@ tba
 
 ##### Blog Posts
 
-1. Blog PR 1 
-2. Blog PR 2 
-3. Blog Code Reviews 
+1. https://dev.to/jli/pr-1-for-release-03-ci
+2. https://dev.to/jli/pr-2-for-release-03-8ad
+3. https://dev.to/jli/reviewing-prs-2ei4
 
 ***
 
