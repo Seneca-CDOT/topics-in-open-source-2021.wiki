@@ -98,7 +98,7 @@ When you have completed all the requirements above, please add your details to t
 
 | Name | Blog Post (URL)| Your Repo's Successful GitHub Actions Run (URL)| Testing PR to Another Repo |
 |------|----------------|------------------------------------------------|----------------------------|
-| Roman Rezinkin | Blog Post | [Successful Github Actions Run](https://github.com/roman-rezinkin/RomanStaticSG/runs/4205806496?check_suite_focus=true) | https://github.com/a-rokay/static-site-generator/pull/24 |
+| Roman Rezinkin | [Blog Post](https://dev.to/romanrezinkin/dps909-lab-9-4gha) | [Successful Github Actions Run](https://github.com/roman-rezinkin/RomanStaticSG/runs/4205806496?check_suite_focus=true) | https://github.com/a-rokay/static-site-generator/pull/24 |
 | Minsu Kim | [Blog Post](https://dev.to/mkim219/ci-test-automation-1oja) | [Github Actions Run](https://github.com/mkim219/kimchi-ssg/runs/4262839206?check_suite_focus=true) | [Testing PR](https://github.com/ycechungAI/cmd-ssg/pull/51) |
 | Ahmad Rokay | [Blog Post](https://dev.to/ar/github-actions-lab-9-37d7) | [Github Actions Run](https://github.com/a-rokay/static-site-generator/actions/runs/1463410114) | [Testing PR](https://github.com/roman-rezinkin/RomanStaticSG/pull/29) |
 | Eugene Chung | [Blog Post](https://ycechung-opensource.blogspot.com/2021/11/lab-9-adding-github-actions-ci.html) | [Github Actions Run](https://github.com/ycechungAI/cmd-ssg/runs/4226654054?check_suite_focus=true) | [Testing Xiongye's SSG](https://github.com/DerekJxy/My-First-SSG/pull/38) |
