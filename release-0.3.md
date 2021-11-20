@@ -941,6 +941,6 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Upcoming
+1. https://dev.to/jerryhue/doing-editors-work-for-ipc144-course-note-3851
 2. Upcoming
 3. Upcoming
