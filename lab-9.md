@@ -133,3 +133,4 @@ When you have completed all the requirements above, please add your details to t
 | Mizuho Okimoto | [Blog post](https://dev.to/okimotomizuho/add-continuous-integration-github-actions-workflow-2d9h) | [GitHub Actions Run](https://github.com/MizuhoOkimoto/pajama-ssg/pull/25) | [Testing PR](https://github.com/juuuuuuun/jun-ssg/pull/21) |
 | Andrei Batomunkuev | Upcoming | [GitHub Actions Run](https://github.com/abatomunkuev/static_site_generator/actions) | Upcoming |
 |Qiwen Yu||[Github Actions Run](https://github.com/Qiwen-Yu/TextHTMLPress/actions/runs/1483701730)||
+| Minh Quan Nguyen | [Blog Post]() | [ Successful GitHub Actions Run](https://github.com/mqnguyen5/mini-ssg/actions/runs/1474725084) | [Testing PR](5647003435) |
