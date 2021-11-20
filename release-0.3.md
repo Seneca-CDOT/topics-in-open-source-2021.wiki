@@ -348,9 +348,9 @@ tba
 
 ##### Blog Posts
 
-1. 
-2. 
-3. 
+1. https://dev.to/japneetsingh035/code-reviews-for-release-03-47i4
+2. https://dev.to/japneetsingh035/external-project-contribution-for-release-03-39c5
+3. https://dev.to/japneetsingh035/internal-project-contribution-release-03-20nf
 
 ***
 #### [JiaHua-Zou](https://github.com/JiaHua-Zou) - Jia Hua Zou
