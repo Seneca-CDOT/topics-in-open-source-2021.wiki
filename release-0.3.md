@@ -462,6 +462,7 @@ tba
 
 1. [Code Reviews](https://medium.com/@lmpham1/dps909-code-review-for-my-open-source-class-44e13407bd7b)
 2. [External Contribution](https://medium.com/@lmpham1/dps909-continue-the-pace-post-hacktoberfest-e6ab9d6c6546)
+3. [Internal Contribution](https://medium.com/@lmpham1/dps909-contributing-to-my-schools-open-source-project-cefc646b54a1)
 
 ***
 
