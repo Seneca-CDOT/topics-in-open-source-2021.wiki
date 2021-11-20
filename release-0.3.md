@@ -713,7 +713,7 @@ tba
 ##### Blog Posts
 
 1. 
-2.
+2. https://dev.to/vivianvu/osd600-auditing-and-fixing-markdown-file-2dm0
 3. 
 
 ***
