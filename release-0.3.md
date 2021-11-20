@@ -411,9 +411,9 @@ tba
 
 ##### Blog Posts
 
-1.
-2.
-3.
+1. https://dev.to/lyu4321/contributing-to-a-class-repo-3one
+2. https://dev.to/lyu4321/contributing-to-an-open-source-browser-extension-3881
+3. https://dev.to/lyu4321/reviewing-code-in-a-class-repo-cp2
 
 ***
 #### [mkim219](https://github.com/mkim219/) - Minsu Kim
