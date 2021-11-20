@@ -888,3 +888,23 @@ tba
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/101
 2. https://github.com/Seneca-ICTOER/IPC144/pull/96
+
+#### [Andrew Nguyen](https://github.com/Andrewnt219) - Tuan Phong Nguyen
+
+##### Issues
+
+* https://github.com/tannerlinsley/react-query/issues/2901
+* https://github.com/Seneca-CDOT/telescope/issues/2415
+
+##### Pull Requests
+
+1. https://github.com/tannerlinsley/react-query/pull/2947
+1. https://github.com/Seneca-CDOT/telescope/pull/2455
+
+##### Blog Posts
+
+1. https://blog.andrewnt.dev/post/osd-600-release-0.3.1
+1. https://blog.andrewnt.dev/post/osd-600-release-0.3.2
+1. https://blog.andrewnt.dev/post/osd-600-release-0.3.3
+
+***
