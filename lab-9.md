@@ -135,3 +135,4 @@ When you have completed all the requirements above, please add your details to t
 |Qiwen Yu||[Github Actions Run](https://github.com/Qiwen-Yu/TextHTMLPress/actions/runs/1483701730)||
 | Minh Quan Nguyen | [Blog Post]() | [ Successful GitHub Actions Run](https://github.com/mqnguyen5/mini-ssg/actions/runs/1474725084) | [Testing PR](5647003435) |
 | Luigi Zaccagnini | [Blog Post](https://dev.to/luigizaccagnini/octo-continuous-integration-4kd) | [ Successful GitHub Actions Run](https://github.com/LuigiZaccagnini/octo/commit/e77e91278ca2305a9caaff5468fc0e6550b3a450) | [Testing PR](https://github.com/tpmai22/TS-SSG/pull/18) |
+| Oliver Pham | [Blog Post]() | [Successful GitHub Actions Run](https://github.com/oliver-pham/silkie/actions/runs/1483843136) | [Testing PR](https://github.com/mqnguyen5/mini-ssg/pull/22) |
