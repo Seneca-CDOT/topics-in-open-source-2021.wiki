@@ -357,17 +357,20 @@ tba
 
 ##### Issues
 
+* https://github.com/Seneca-CDOT/telescope/issues/2438
 * https://github.com/Seneca-CDOT/telescope/issues/2478
-* https://github.com/Seneca-CDOT/telescope/issues/2478
+* https://github.com/Seneca-ICTOER/IPC144/issues/85
+
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/2483
 2. https://github.com/Seneca-CDOT/telescope/pull/2484
+3. https://github.com/Seneca-ICTOER/IPC144/pull/116
 
 ##### Blog Posts
 
-1. 
+1. https://medium.com/@jhzou/ipc144-pr-improve-ipc144-website-1e101c3b105a
 
 ***
 
