@@ -781,12 +781,12 @@ tba
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/84
-2. https://github.com/redxzeta/Awesome-Adoption/pull/225#issuecomment-974299374
+2. https://github.com/redxzeta/Awesome-Adoption/pull/225
 
 ##### Blog Posts
 
 1. https://medium.com/@Roxanne.Lee/release-0-3-internal-pr-1f39fd9a3aa1
-2. 
+2. https://medium.com/@Roxanne.Lee/release-0-3-external-pr-92a54d2d5c23
 3. https://medium.com/@Roxanne.Lee/release-0-3-code-reviews-6703d1cbce57
 
 ##### Code Reviews
