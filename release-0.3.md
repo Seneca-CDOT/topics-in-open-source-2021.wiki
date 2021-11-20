@@ -742,9 +742,9 @@ tba
 
 ##### Blog Posts
 
-1. 
-2.
-3. 
+1. https://dev.to/oliverpham/how-i-fixed-an-issue-in-firebase-cli-4i41
+2. https://dev.to/oliverpham/how-i-contributed-to-an-oer-project-pem
+3. https://dev.to/oliverpham/how-i-reviewed-code-for-seneca-ictoer-50lo
 
 ***
 
