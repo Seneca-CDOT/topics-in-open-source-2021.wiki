@@ -331,13 +331,15 @@ tba
 
 ##### Issues
 
-1. https://github.com/Seneca-CDOT/telescope/issues/2377
-2. https://github.com/Seneca-ICTOER/IPC144/issues/105
+1. https://github.com/Python-World/python-mini-projects/issues/537
+2. https://github.com/Seneca-CDOT/telescope/issues/2377
+3. https://github.com/Seneca-ICTOER/IPC144/issues/105
 
 ##### Pull Requests
 
-1. https://github.com/Seneca-CDOT/telescope/pull/2500
-2. https://github.com/Seneca-ICTOER/IPC144/pull/118
+1. https://github.com/Python-World/python-mini-projects/pull/538
+2. https://github.com/Seneca-CDOT/telescope/pull/2500
+3. https://github.com/Seneca-ICTOER/IPC144/pull/118
 
 #### Code Review - 
 
@@ -347,6 +349,8 @@ tba
 ##### Blog Posts
 
 1. 
+2. 
+3. 
 
 ***
 #### [JiaHua-Zou](https://github.com/JiaHua-Zou) - Jia Hua Zou
