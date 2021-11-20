@@ -908,4 +908,21 @@ Add your information and links below:
 1. https://blog.andrewnt.dev/post/osd-600-release-0.3.2
 1. https://blog.andrewnt.dev/post/osd-600-release-0.3.3
 
+#### [abatomunkuev](https://github.com/abatomunkuev) - Andrei Batomunkuev
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/86
+2. Upcoming
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/98
+2. Upcoming
+
+##### Blog Posts
+
+1. Upcoming
+2. Upcoming
+
 ***
