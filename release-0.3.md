@@ -842,3 +842,26 @@ tba
 2. https://github.com/Seneca-CDOT/telescope/pull/2485#pullrequestreview-810706413
 
 ***
+
+#### [Reza9472](https://github.com/Reza9472) - Reza Poursafa
+
+##### Issues
+
+1. https://github.com/hakash/termit/issues/12
+2. https://github.com/Seneca-ICTOER/IPC144/issues/52
+
+##### Pull Requests
+
+1. https://github.com/hakash/termit/pull/21/files
+2. https://github.com/Seneca-ICTOER/IPC144/pull/95
+
+##### Blog Posts
+
+1. https://medium.com/@rezapscodes/external-project-osd600-a6f2431658c3
+2. https://medium.com/@rezapscodes/contributing-to-ipc144-fix-markdown-files-275aa674efc
+3. https://medium.com/@rezapscodes/code-reviews-for-ipc144-project-7ef2d9a92634
+
+##### Code Reviews
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/108
+2. https://github.com/Seneca-ICTOER/IPC144/pull/104/files
