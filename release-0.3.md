@@ -119,8 +119,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. https://dev.to/romanrezinkin/dps909-release-03-external-pull-request-2jjh
-2. Blog PR 2
+1. [External](https://dev.to/romanrezinkin/dps909-release-03-external-pull-request-2jjh)
+2. [Internal](https://dev.to/romanrezinkin/dps909-release-03-internal-pull-request-17hg)
 3. Blog Regarding Code Reviews
 
 ***
