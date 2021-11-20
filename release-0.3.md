@@ -714,7 +714,7 @@ tba
 
 1. https://dev.to/vivianvu/osd600-adding-new-feature-to-weather-app-49kb
 2. https://dev.to/vivianvu/osd600-auditing-and-fixing-markdown-file-2dm0
-3. 
+3. https://dev.to/vivianvu/osd600-doing-code-reviews-24ee
 
 ***
 
