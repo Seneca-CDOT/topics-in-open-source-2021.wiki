@@ -249,7 +249,7 @@ tba
 ##### Pull Requests
 
 1. Internal Pull Request- https://github.com/Seneca-CDOT/telescope/pull/2472
-2. External Pull Request - 
+2. External Pull Request - https://github.com/Alexandria/match-three-game/pull/75
 
 #### Code Review - 
 1. https://github.com/Seneca-CDOT/telescope/pull/2466/files
