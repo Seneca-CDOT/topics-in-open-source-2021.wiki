@@ -787,12 +787,12 @@ tba
 ##### Issues
 
 1. https://github.com/Wrap-and-Go/Wrap-nd-Go/issues/7
-2. 
+2. https://github.com/Seneca-CDOT/telescope/issues/2419
 
 ##### Pull Requests
 
 1. https://github.com/Wrap-and-Go/Wrap-nd-Go/pull/9
-2. 
+2. https://github.com/Seneca-CDOT/telescope/pull/2476
 
 ##### Blog Posts
 
