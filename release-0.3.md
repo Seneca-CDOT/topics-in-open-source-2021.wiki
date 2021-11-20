@@ -502,7 +502,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1.
+1. https://dev.to/okimotomizuho/audit-and-fix-a-markdown-page-42l5
 
 ##### Reviews
 1. https://github.com/Seneca-ICTOER/IPC144/issues/82
