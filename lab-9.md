@@ -132,3 +132,4 @@ When you have completed all the requirements above, please add your details to t
 | Tue Nguyen | [Blog post](https://dev.to/tuenguyen2911_67/bugs-are-not-allowed-in-2613) | [GitHub Actions Run](https://github.com/TueNguyen2911/tue-1st-ssg/issues/28) | [Testing PR](https://github.com/GMOTGIT/GMOT-SSG/pull/22)  |
 | Mizuho Okimoto | [Blog post](https://dev.to/okimotomizuho/add-continuous-integration-github-actions-workflow-2d9h) | [GitHub Actions Run](https://github.com/MizuhoOkimoto/pajama-ssg/pull/25) | [Testing PR](https://github.com/juuuuuuun/jun-ssg/pull/21) |
 | Andrei Batomunkuev | Upcoming | [GitHub Actions Run](https://github.com/abatomunkuev/static_site_generator/actions) | Upcoming |
+|Qiwen Yu||[Github Actions Run](https://github.com/Qiwen-Yu/TextHTMLPress/actions/runs/1483701730)||
