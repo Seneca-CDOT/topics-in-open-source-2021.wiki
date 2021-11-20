@@ -257,7 +257,7 @@ tba
 3. https://github.com/Seneca-ICTOER/IPC144/pull/75#pullrequestreview-806612837
 ##### Blog Posts
 
-1. Internal Issue - https://dev.to/suhhee1011/participate-on-internal-project-2bi9`
+1. Internal Issue - https://dev.to/suhhee1011/participate-on-internal-project-2bi9
 2. External Issue - https://dev.to/suhhee1011/fix-bug-on-the-game-3p85
 3. Code Review 1 - https://dev.to/suhhee1011/my-first-code-review-33gh
 4. Code Review 2 and 3- https://dev.to/suhhee1011/my-second-and-third-code-review-4h4
