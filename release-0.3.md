@@ -926,3 +926,21 @@ Add your information and links below:
 2. Upcoming
 
 ***
+
+#### [JerryHue](https://github.com/abatomunkuev) - Gerardo Enrique Arriaga Rendon
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/36
+2. Upcoming
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/61
+2. Upcoming
+
+##### Blog Posts
+
+1. Upcoming
+2. Upcoming
+3. Upcoming
