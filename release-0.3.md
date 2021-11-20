@@ -807,3 +807,25 @@ tba
 
 
 ***
+#### [drew5494](https://github.com/drew5494) - Andrew Tassone
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/2473
+2. https://github.com/redxzeta/Awesome-Adoption/issues/213
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2493
+2. https://github.com/redxzeta/Awesome-Adoption/pull/223
+
+##### Blog Posts
+
+1. https://dev.to/drew5494/code-reviews-and-pull-requests-release-03-4b73
+
+##### Code Reviews
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2480#pullrequestreview-811760996
+2. https://github.com/Seneca-CDOT/telescope/pull/2485#pullrequestreview-810706413
+
+***
