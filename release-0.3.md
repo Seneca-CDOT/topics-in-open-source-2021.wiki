@@ -163,13 +163,13 @@ Add your information and links below:
 
 1. [Internal PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/53)
 2. [Internal PR 2](https://github.com/Seneca-ICTOER/IPC144/pull/97)
-3. [External PR](TODO)
+3. [External PR](https://github.com/SuperFola/pataro/pull/16)
 
 ##### Blog Posts
 
 1. [Internal Blog Post 1](https://dev.to/gusmccallum/icon-living-49h7)
 2. [Internal Blog Post 2](https://dev.to/gusmccallum/markdown-dociana-91b)
-3. [External Blog Post](TODO)
+3. [External Blog Post](https://dev.to/gusmccallum/pataro-ii-pataro-harder-a5m)
 4. [Code Review Blog Post](https://dev.to/gusmccallum/code-reviews-1a30)
 
 ***
