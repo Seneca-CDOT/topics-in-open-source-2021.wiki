@@ -865,3 +865,26 @@ tba
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/108
 2. https://github.com/Seneca-ICTOER/IPC144/pull/104/files
+
+#### [TueNguyen2911](https://github.com/Reza9472) - Tue Nguyen
+
+##### Issues
+
+1. https://github.com/codefordenver/partner-finder/issues/144
+2. https://github.com/Seneca-ICTOER/IPC144/issues/14
+
+##### Pull Requests
+
+1. https://github.com/codefordenver/partner-finder/pull/227
+2. https://github.com/Seneca-ICTOER/IPC144/pull/41
+
+##### Blog Posts
+
+1. https://dev.to/tuenguyen2911_67/using-pydantic-to-validate-inputs-2jan
+2. 
+3. 
+
+##### Code Reviews
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/101
+2. https://github.com/Seneca-ICTOER/IPC144/pull/96
