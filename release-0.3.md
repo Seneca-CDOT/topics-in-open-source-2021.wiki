@@ -881,7 +881,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/tuenguyen2911_67/using-pydantic-to-validate-inputs-2jan
-2. 
+2. https://dev.to/tuenguyen2911_67/contributing-to-seneca-oer-1ki2
 3. 
 
 ##### Code Reviews
