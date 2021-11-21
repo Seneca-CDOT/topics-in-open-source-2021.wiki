@@ -816,8 +816,8 @@ Add your information and links below:
 
 ##### Code Reviews
 
-1. 
-2. 
+1. https://github.com/Seneca-CDOT/telescope/pull/2471
+2. https://github.com/Seneca-ICTOER/IPC144/pull/48
 
 
 ***
