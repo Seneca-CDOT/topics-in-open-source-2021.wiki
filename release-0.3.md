@@ -927,6 +927,23 @@ Add your information and links below:
 
 ***
 
+#### [Emily Phan](https://github.com/hphan9) - Emily Phan
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/43
+2. Upcoming
+
+##### Pull Requests
+
+1. https://github.com/Seneca-ICTOER/IPC144/pull/73
+2. Upcoming
+
+##### Blog Posts
+
+1. upcoming
+2. Upcoming
+3. Upcoming
+
 #### [JerryHue](https://github.com/abatomunkuev) - Gerardo Enrique Arriaga Rendon
 
 ##### Issues
