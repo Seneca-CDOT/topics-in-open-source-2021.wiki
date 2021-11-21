@@ -811,7 +811,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. https://dev.to/nguyenhung15913/contribution-to-wrap-nd-go-1p65
-2. 
+2. https://dev.to/nguyenhung15913/contributing-to-telescope-1bl5
 3. 
 
 ##### Code Reviews
