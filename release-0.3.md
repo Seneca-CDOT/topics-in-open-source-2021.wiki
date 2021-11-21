@@ -812,7 +812,7 @@ Add your information and links below:
 
 1. https://dev.to/nguyenhung15913/contribution-to-wrap-nd-go-1p65
 2. https://dev.to/nguyenhung15913/contributing-to-telescope-1bl5
-3. 
+3. https://dev.to/nguyenhung15913/reviewing-others-pull-requests-5f2d
 
 ##### Code Reviews
 
