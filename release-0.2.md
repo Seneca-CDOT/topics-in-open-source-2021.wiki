@@ -206,14 +206,12 @@ Please add a section for yourself to this document, copy/pasting the template be
 2. https://github.com/code4charity/YouTube-Extension/issues/1073
 3. https://github.com/watson-hex/frontend-collabamigo/issues/78
 4. -https://github.com/nirajacharyaa/todo-app/issues/34  
-   -https://github.com/nirajacharyaa/todo-app/issues/33
 
 ##### Pull Requests
 1. https://github.com/nirajacharyaa/todo-app/pull/7
 2. https://github.com/code4charity/YouTube-Extension/pull/1075
 3. https://github.com/watson-hex/frontend-collabamigo/pull/88
 4. -https://github.com/nirajacharyaa/todo-app/pull/35  
-   -In the progress (｡･ω･)ﾉﾞ
 
 ##### Blog Posts
 1. https://dev.to/juuuuuuun/first-time-my-hacktoberfest-55ig
