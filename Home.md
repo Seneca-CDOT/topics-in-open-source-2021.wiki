@@ -22,9 +22,11 @@ Our [[community is made up of these amazing people|people]].
 8. [[Week 8|week-08]]
 9. [[Week 9|week-09]]
 10. [[Week 10|week-10]]
+11. [[Week 11|week-11]]
 
 ## Releases
 
 1. [[Release 0.1|release-0.1]]
 1. [[Release 0.2|release-0.2]]
 1. [[Release 0.3|release-0.3]]
+1. [[Release 0.4|release-0.4]]
