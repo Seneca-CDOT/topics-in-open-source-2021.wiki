@@ -2,7 +2,7 @@
 
 ## Due Date
 
-Friday November 26 5 by Midnight.
+Friday November 25 by Midnight.
 
 ## Overview
 
