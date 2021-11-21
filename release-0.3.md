@@ -193,8 +193,8 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. coming soon
-1. coming soon
+1. [Blog PR#1](https://dev.to/belokond/contributing-to-ipc144-repo-568k)
+1. [Blog - Reviewing](https://dev.to/belokond/perfecting-prs-by-code-reviewing-5ge)
 1. coming soon
 
 ***
