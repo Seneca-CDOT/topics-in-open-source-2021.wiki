@@ -913,7 +913,7 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/86
-2. Upcoming
+2. https://github.com/pandas-dev/pandas/issues/44517
 
 ##### Pull Requests
 
