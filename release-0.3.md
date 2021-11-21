@@ -252,7 +252,7 @@ Add your information and links below:
 2. External Pull Request - https://github.com/Alexandria/match-three-game/pull/75
 
 #### Code Review - 
-1. https://github.com/Seneca-CDOT/telescope/pull/2466/files
+1. https://github.com/Seneca-CDOT/telescope/pull/2466#discussion_r749710665
 2. https://github.com/Seneca-ICTOER/IPC144/pull/81#pullrequestreview-806605974
 3. https://github.com/Seneca-ICTOER/IPC144/pull/75#pullrequestreview-806612837
 ##### Blog Posts
