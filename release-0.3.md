@@ -557,12 +557,12 @@ Add your information and links below:
 
 ##### Issues
 
-1. [External]()
+1. [External](https://github.com/nirajacharyaa/todo-app/issues/37)
 2. [Internal](https://github.com/Seneca-CDOT/telescope/issues/2452)
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/nirajacharyaa/todo-app/pull/38
 2. 
 
 ##### Code Reviews
