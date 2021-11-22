@@ -963,3 +963,25 @@ Add your information and links below:
 1. https://dev.to/jerryhue/doing-editors-work-for-ipc144-course-note-3851
 2. Upcoming
 3. https://dev.to/jerryhue/code-reviewing-for-the-first-time-em7
+
+***
+
+#### [Qiwen-Yu](https://github.com/GitHubUserName) - Qiwen Yu
+
+##### Issues
+
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+
+##### Blog Posts
+
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
+1. https://student.blog.com/release-0.3-code-reviews
+
+***
