@@ -966,17 +966,17 @@ Add your information and links below:
 
 ***
 
-#### [Qiwen-Yu](https://github.com/GitHubUserName) - Qiwen Yu
+#### [Qiwen-Yu](https://github.com/Qiwen-Yu) - Qiwen Yu
 
 ##### Issues
 
-* https://github.com/example/issues/1
-* https://github.com/example2/issues/2
+* https://github.com/Seneca-CDOT/telescope/issues/2424
+* https://github.com/flyteorg/flyte/issues/1679
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
+1. https://github.com/Seneca-CDOT/telescope/pull/2495
+1. https://github.com/flyteorg/flytekit/pull/731
 
 ##### Blog Posts
 
