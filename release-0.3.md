@@ -976,13 +976,13 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/2495
-1. https://github.com/flyteorg/flytekit/pull/731
+2. https://github.com/flyteorg/flytekit/pull/731
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
-1. https://student.blog.com/release-0.3-code-reviews
+1. https://dev.to/qiwenyu/seneca-telescope-update-traefik-4gfp
+2. https://dev.to/qiwenyu/flytekit-create-a-conda-package-for-flytekit-m4l
+3. https://dev.to/qiwenyu/code-review-2nin/edit
 
 ***
 
