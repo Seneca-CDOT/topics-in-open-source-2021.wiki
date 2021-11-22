@@ -953,17 +953,17 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/36
-2. Upcoming
+2. https://github.com/libp2p/rust-libp2p/issues/2345
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/61
-2. Upcoming
+2. https://github.com/libp2p/rust-libp2p/pull/2356
 
 ##### Blog Posts
 
 1. https://dev.to/jerryhue/doing-editors-work-for-ipc144-course-note-3851
-2. Upcoming
+2. https://dev.to/jerryhue/updating-examples-for-rust-libp2p-40hg
 3. https://dev.to/jerryhue/code-reviewing-for-the-first-time-em7
 
 ***
