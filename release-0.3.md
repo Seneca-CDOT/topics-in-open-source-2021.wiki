@@ -179,13 +179,15 @@ Add your information and links below:
 ##### Issues
 
 * https://github.com/Seneca-ICTOER/IPC144/issues/51
-* https://github.com/MichaelCurrin/badge-generator/issues/122
+* https://github.com/hexojs/hexo/issues/4516
+* https://github.com/Seneca-ICTOER/IPC144/issues/18
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/60
     1. https://github.com/Seneca-ICTOER/IPC144/pull/68 
-2. coming soon
+    1. https://github.com/Seneca-ICTOER/IPC144/pull/91
+2. https://github.com/hexojs/hexo/pull/4821
 
 ##### Code Reviews
 1. https://github.com/Seneca-ICTOER/IPC144/pull/78#pullrequestreview-806713722
@@ -195,7 +197,7 @@ Add your information and links below:
 
 1. [Blog PR#1](https://dev.to/belokond/contributing-to-ipc144-repo-568k)
 1. [Blog - Reviewing](https://dev.to/belokond/perfecting-prs-by-code-reviewing-5ge)
-1. coming soon
+1. [Blog - PR2 - in the process]()
 
 ***
 
