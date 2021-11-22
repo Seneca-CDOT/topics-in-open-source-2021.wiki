@@ -985,3 +985,25 @@ Add your information and links below:
 1. https://student.blog.com/release-0.3-code-reviews
 
 ***
+
+***
+
+#### [Duc Bui Manh](https://github.com/dukemanh) - Duke Manh
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2429
+* https://github.com/redwoodjs/redwood/issues/3737
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2474
+1. https://github.com/redwoodjs/redwood/pull/3748
+
+##### Blog Posts
+
+1. To-do
+1. To-do
+1. To-do
+
+***
