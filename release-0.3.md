@@ -987,7 +987,7 @@ Add your information and links below:
 
 1. https://dev.to/qiwenyu/seneca-telescope-update-traefik-4gfp
 2. https://dev.to/qiwenyu/flytekit-create-a-conda-package-for-flytekit-m4l
-3. https://dev.to/qiwenyu/code-review-2nin/edit
+3. https://dev.to/qiwenyu/code-review-2nin
 
 ***
 
