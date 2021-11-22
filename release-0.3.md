@@ -980,8 +980,8 @@ Add your information and links below:
 
 #### Code Reviews
 
-1. [Code Review 1](https://github.com/Seneca-CDOT/telescope/pull/2508#pullrequestreview-812181494)
-2. [Code Review 2]()
+1. [Code Review 1 (template)](https://github.com/Seneca-CDOT/telescope/pull/2503#issuecomment-975236924)
+2. [Code Review 2](https://github.com/Seneca-CDOT/telescope/pull/2508#pullrequestreview-812181494)
 
 ##### Blog Posts
 
