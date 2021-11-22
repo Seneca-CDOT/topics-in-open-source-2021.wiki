@@ -978,6 +978,11 @@ Add your information and links below:
 1. https://github.com/Seneca-CDOT/telescope/pull/2495
 2. https://github.com/flyteorg/flytekit/pull/731
 
+#### Code Reviews
+
+1. [Code Review 1](https://github.com/Seneca-CDOT/telescope/pull/2508#pullrequestreview-812181494)
+2. [Code Review 2]()
+
 ##### Blog Posts
 
 1. https://dev.to/qiwenyu/seneca-telescope-update-traefik-4gfp
