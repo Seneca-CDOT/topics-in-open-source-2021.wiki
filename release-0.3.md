@@ -1009,26 +1009,27 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. To-do
-1. To-do
-1. To-do
+1. [Internal contribution](https://medium.com/@manhducdkcb/osd600-release-0-3-internal-contribution-b5a1ec42e7e)
+1. [External contribution](https://medium.com/@manhducdkcb/osd600-release-0-3-external-contribution-b09443fdc494)
+1. [Code reviews](https://medium.com/@manhducdkcb/osd600-release-0-3-code-reviews-7100723e36fb)
 
 ***
-#### [tpmai22](https://github.com/tpmai22) - Phuoc Mai(James)
+#### [tpmai22](https://github.com/GitHubUserName) - Student Name
 
 ##### Issues
 
-* https://github.com/patternfly/patternfly-react/issues/6494
-* https://github.com/Seneca-ICTOER/IPC144/issues/99
+* https://github.com/example/issues/1
+* https://github.com/example2/issues/2
 
 ##### Pull Requests
 
-1. https://github.com/patternfly/patternfly-react/pull/6638
-1. https://github.com/Seneca-ICTOER/IPC144/pull/121
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
 
 ##### Blog Posts
 
-1. https://dev.to/beamazedvariable/release-03-patternfly-react-1hn0
-1. https://dev.to/beamazedvariable/release-03-contributing-to-ipc144-1cn1
-1. https://dev.to/beamazedvariable/code-review-for-release-03-38kd
+1. https://student.blog.com/release-0.3-pr-1
+1. https://student.blog.com/release-0.3-pr-2
+1. https://student.blog.com/release-0.3-code-reviews
+
 ***
