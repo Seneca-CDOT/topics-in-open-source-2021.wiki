@@ -924,7 +924,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Upcoming
+1. https://medium.com/@andreibatomunkuev/contributing-to-internal-project-doing-code-reviews-164bb9c9b4c4
 2. Upcoming
 
 ***
