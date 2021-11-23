@@ -1014,22 +1014,21 @@ Add your information and links below:
 1. To-do
 
 ***
-#### [tpmai22](https://github.com/GitHubUserName) - Student Name
+#### [tpmai22](https://github.com/tpmai22) - Phuoc Mai(James)
 
 ##### Issues
 
-* https://github.com/example/issues/1
-* https://github.com/example2/issues/2
+* https://github.com/patternfly/patternfly-react/issues/6494
+* https://github.com/Seneca-ICTOER/IPC144/issues/99
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
+1. https://github.com/patternfly/patternfly-react/pull/6638
+1. https://github.com/Seneca-ICTOER/IPC144/pull/121
 
 ##### Blog Posts
 
-1. https://student.blog.com/release-0.3-pr-1
-1. https://student.blog.com/release-0.3-pr-2
-1. https://student.blog.com/release-0.3-code-reviews
-
+1. https://dev.to/beamazedvariable/release-03-patternfly-react-1hn0
+1. https://dev.to/beamazedvariable/release-03-contributing-to-ipc144-1cn1
+1. https://dev.to/beamazedvariable/code-review-for-release-03-38kd
 ***
