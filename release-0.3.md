@@ -1060,3 +1060,25 @@ Add your information and links below:
 1. [Code Review](https://dev.to/irenejoeunpark/release03code-reviews-2n76)
 
 ***
+
+#### [Luigi Zaccagnini](https://github.com/LuigiZaccagnini)
+
+##### Issues
+
+* [Issue 1] (https://github.com/Seneca-CDOT/telescope/issues/2504)
+* [Issue 2](https://github.com/mui-org/material-ui/issues/29749)
+
+##### Pull Requests
+
+1. [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2512)
+2. [PR 2]()
+
+#### Code Reviews
+
+1. [Code Review 1]()
+2. [Code Review 2]()
+
+##### Blog Posts
+1. Upcoming
+
+***
