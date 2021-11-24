@@ -1065,7 +1065,7 @@ Add your information and links below:
 
 ##### Issues
 
-* [Issue 1] (https://github.com/Seneca-CDOT/telescope/issues/2504)
+* [Issue 1](https://github.com/Seneca-CDOT/telescope/issues/2504)
 * [Issue 2](https://github.com/mui-org/material-ui/issues/29749)
 
 ##### Pull Requests
