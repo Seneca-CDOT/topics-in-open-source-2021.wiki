@@ -14,7 +14,7 @@ Case Study: [Code Review at Google](https://google.github.io/eng-practices/)
 
 As an individual, junior developer, you can learn a lot by examining the software development practices of larger projects and companies.  At Google code review is a critical part of maintaining software quality.  Google's best practices for giving and receiving a code review are public, and we'll look at a number of different aspects.
 
-You many not be doing a lot of code review yet, but you are submitting your code for review on a regular basis, and need to understand how to improve the process.
+You may not be doing a lot of code review yet, but you are submitting your code for review on a regular basis, and need to understand how to improve the process.
 
 NOTE: please read the linked sections as well as the highlighted notes that I've supplied.  
 
