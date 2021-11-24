@@ -915,12 +915,14 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/86
-2. https://github.com/pandas-dev/pandas/issues/44517
+2. https://github.com/numpy/numpy/issues/20423
+3. https://github.com/mlflow/mlflow/issues/4897
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/98
-2. Upcoming
+2. https://github.com/numpy/numpy/pull/20446
+3. https://github.com/mlflow/mlflow/pull/5003
 
 ##### Blog Posts
 
