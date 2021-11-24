@@ -111,3 +111,4 @@ When you have completed all the requirements above, please add your details to t
 | Name          | Blog Post (URL)         | Your Release on the chosen Package Registry (URL)   |
 |---------------|-------------------------|-----------------------------------------------------|
 | Tuan Phong Nguyen | [Blog](https://blog.andrewnt.dev/post/osd-600-lab-10) | [Nuget](https://www.nuget.org/packages/andrewnt219.paper/) |
+| Anatoliy Serputov | [Blog](https://medium.com/@aserputov/this-blogpost-will-help-you-to-answer-these-questions-%EF%B8%8F-f0f0d5cfc9b0) | [NPM](https://www.npmjs.com/package/qck-ssg-final) |
