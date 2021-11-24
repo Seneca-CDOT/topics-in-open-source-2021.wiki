@@ -732,7 +732,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/Seneca-CDOT/telescope/pull/2343
 2. https://github.com/google/site-kit-wp/pull/4233
 3. https://github.com/notifirehq/notifire/pull/65
-4. (upcoming)
+4. https://github.com/Seneca-CDOT/telescope/pull/2503
 
 ##### Blog Posts
 1. https://dev.to/luigizaccagnini/first-pr-during-hacktoberfest-2021-mf
