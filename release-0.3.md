@@ -935,12 +935,12 @@ Add your information and links below:
 ##### Issues
 
 1. https://github.com/Seneca-ICTOER/IPC144/issues/43
-2. Upcoming
+2. https://github.com/Seneca-CDOT/telescope/issues/2412
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/73
-2. Upcoming
+2. https://github.com/Seneca-CDOT/telescope/pull/2520
 
 ##### Blog Posts
 
