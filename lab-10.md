@@ -116,3 +116,4 @@ When you have completed all the requirements above, please add your details to t
 | Minsu Kim | [Blog](https://dev.to/mkim219/ssg-release-2m7n) | [NuGet](https://www.nuget.org/packages/Kimchi-ssg/1.0.3) |
 | Roman Rezinkin | [Blog]() | [PyPi](https://pypi.org/project/staticsg-rrezinkin/1.0.5/) |
 | Tuan Thanh Tan | [Blog](https://dev.to/tuanthanh2067/publishing-my-package-to-npm-4f22) | [NPM](https://www.npmjs.com/package/cv-ssg) |
+| Duc Bui manh   | [Blog](https://dev.to/dukemanh/publish-a-cli-project-to-npm-10mc) | [NPM](https://www.npmjs.com/package/osd_ssg) |
