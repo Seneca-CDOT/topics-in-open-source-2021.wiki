@@ -74,3 +74,19 @@ Add your information and links below:
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [a-rokay](https://github.com/a-rokay) - Ahmad Rokay
+
+##### Issue
+
+* https://github.com/takelley1/OCVBot/issues/12
+
+##### Pull Request
+
+* 
+
+##### Blog Posts
+
+1. Planning: https://student.blog.com/0.4-planning
+
+***
