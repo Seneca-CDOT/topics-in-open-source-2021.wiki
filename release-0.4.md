@@ -87,6 +87,6 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. Planning: https://student.blog.com/0.4-planning
+1. Planning: https://dev.to/ar/prepping-for-04-2nb0
 
 ***
