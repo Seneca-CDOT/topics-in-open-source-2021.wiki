@@ -114,4 +114,5 @@ When you have completed all the requirements above, please add your details to t
 | Anatoliy Serputov | [Blog](https://medium.com/@aserputov/this-blogpost-will-help-you-to-answer-these-questions-%EF%B8%8F-f0f0d5cfc9b0) | [NPM](https://www.npmjs.com/package/qck-ssg-final) |
 | Ahmad Rokay | Blog | [PyPI](https://pypi.org/project/ssg-a-rokay/) |
 | Minsu Kim | [Blog](https://dev.to/mkim219/ssg-release-2m7n) | [NuGet](https://www.nuget.org/packages/Kimchi-ssg/1.0.3) |
-| Roman Rezinkin | [Blog]() | [PyPi](https://pypi.org/project/staticsg-rrezinkin/)
+| Roman Rezinkin | [Blog]() | [PyPi](https://pypi.org/project/staticsg-rrezinkin/) |
+| Tuan Thanh Tan | [Blog](https://dev.to/tuanthanh2067/publishing-my-package-to-npm-4f22) | [NPM](https://www.npmjs.com/package/cv-ssg) |
