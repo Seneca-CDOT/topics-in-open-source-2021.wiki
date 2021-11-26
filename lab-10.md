@@ -125,3 +125,4 @@ When you have completed all the requirements above, please add your details to t
 | Gustavo Tavares          | [Blog 😃 ](https://dev.to/gmotgit/now-you-can-install-gmot-ssg-4i22)     | [npm](https://www.npmjs.com/package/gmot-ssg) |
 | Luigi Zaccagnini | [Blog]() | [npm](https://www.npmjs.com/package/octo-ssg) |
 | Kevan Yang | [Blog✨](https://dev.to/pandanoxes/lab-10-time-to-release-2oe9) | [npm](https://www.npmjs.com/package/text-ssg) |
+| Joshua Li | [Blog](https://dev.to/jli/releasing-lennah-49p3) | [conan](https://gitlab.com/joshuali7536/LennahSSG/-/packages/3940266) |
