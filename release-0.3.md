@@ -1039,13 +1039,13 @@ Add your information and links below:
 
 ##### Issues
 
-* [Internal Issue]()
-* [External Issue]()
+* [Internal Issue](https://github.com/Seneca-CDOT/telescope/issues/2373)
+* [External Issue](https://github.com/MichaelCurrin/badge-generator/issues/101)
 
 ##### Pull Requests
 
-1. [Internal PR]()
-1. [External PR]()
+1. [Internal PR](https://github.com/Seneca-CDOT/telescope/pull/2491)
+1. [External PR](https://github.com/MichaelCurrin/badge-generator/pull/135)
 
 #### Code Reviews
 
