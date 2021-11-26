@@ -1075,7 +1075,7 @@ Add your information and links below:
 
 #### Code Reviews
 
-1. [Code Review 1]()
+1. [Code Review 1](https://github.com/Seneca-CDOT/telescope/pull/2199#discussion_r757564395)
 2. [Code Review 2]()
 
 ##### Blog Posts
