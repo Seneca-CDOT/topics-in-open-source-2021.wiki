@@ -127,3 +127,4 @@ When you have completed all the requirements above, please add your details to t
 | Kevan Yang | [Blog✨](https://dev.to/pandanoxes/lab-10-time-to-release-2oe9) | [npm](https://www.npmjs.com/package/text-ssg) |
 | Joshua Li | [Blog](https://dev.to/jli/releasing-lennah-49p3) | [conan](https://gitlab.com/joshuali7536/LennahSSG/-/packages/3940266) |
 | Qiwen Yu | [Blog](https://dev.to/qiwenyu/release-the-texthtmlpress-package-to-pypi-3o7d) | |
+| Xiongye Jiang | [Blog](https://dev.to/derekjxy/npm-package-3929) | [NPM](https://www.npmjs.com/package/my-first-ssg-1) |
