@@ -120,3 +120,4 @@ When you have completed all the requirements above, please add your details to t
 | Chi Kien Nguyen | [Blog](https://dev.to/kiennguyenchi/first-time-using-conan-to-release-software-4l0m) | [Conan](https://gitlab.com/kiennguyenchi/potato-generator/-/packages/3923658) |
 | Kunwarvir Dhillon | [Blog Post](https://dev.to/dhillonks/releasing-and-publishing-through-npm-24) | [npm](https://www.npmjs.com/package/cli-ssg) |
 | Jiyun Jung | [Blog](https://dev.to/jjung99/release-my-first-project-346b) | [NPM](https://www.npmjs.com/package/a1-ssg) |
+| Andre Willomitzer | [Blog](https://dev.to/andrewillomitzer/publishing-my-first-npm-package-38ad) | [npm link](https://www.npmjs.com/package/texttohtmlv2) |
