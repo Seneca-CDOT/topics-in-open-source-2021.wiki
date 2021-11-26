@@ -90,3 +90,23 @@ Add your information and links below:
 1. Planning: https://dev.to/ar/prepping-for-04-2nb0
 
 ***
+
+#### [lyu4321](https://github.com/lyu4321) - Leyang Yu
+
+##### Issues
+
+* https://github.com/Seneca-ICTOER/IPC144/issues/112
+* https://github.com/Seneca-ICTOER/IPC144/issues/120
+
+##### Pull Requests
+
+1.
+2.
+
+##### Blog Posts
+
+1. Planning: https://dev.to/lyu4321/open-source-part-13-finding-issues-43gn
+2. Progress: 
+3. Release: 
+
+***
