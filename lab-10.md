@@ -124,3 +124,4 @@ When you have completed all the requirements above, please add your details to t
 | Francesco Menghi | [Blog](https://dev.to/menghif/first-npm-release-34ni) | [NPM](https://www.npmjs.com/package/static-dodo) |
 | Gustavo Tavares          | [Blog 😃 ](https://dev.to/gmotgit/now-you-can-install-gmot-ssg-4i22)     | [npm](https://www.npmjs.com/package/gmot-ssg) |
 | Luigi Zaccagnini | [Blog]() | [npm](https://www.npmjs.com/package/octo-ssg) |
+| Kevan Yang | [Blog✨](https://dev.to/pandanoxes/lab-10-time-to-release-2oe9) | [npm](https://www.npmjs.com/package/text-ssg) |
