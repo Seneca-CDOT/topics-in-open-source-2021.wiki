@@ -1066,12 +1066,12 @@ Add your information and links below:
 ##### Issues
 
 * [Issue 1](https://github.com/Seneca-CDOT/telescope/issues/2504)
-* [Issue 2](https://github.com/mui-org/material-ui/issues/29749)
+* [Issue 2](https://github.com/redxzeta/Awesome-Adoption/issues/231)
 
 ##### Pull Requests
 
 1. [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2512)
-2. [PR 2]()
+2. [PR 2](https://github.com/redxzeta/Awesome-Adoption/pull/237)
 
 #### Code Reviews
 
