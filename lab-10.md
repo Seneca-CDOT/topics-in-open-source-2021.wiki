@@ -123,3 +123,4 @@ When you have completed all the requirements above, please add your details to t
 | Andre Willomitzer | [Blog](https://dev.to/andrewillomitzer/publishing-my-first-npm-package-38ad) | [npm link](https://www.npmjs.com/package/texttohtmlv2) |
 | Francesco Menghi | [Blog](https://dev.to/menghif/first-npm-release-34ni) | [NPM](https://www.npmjs.com/package/static-dodo) |
 | Gustavo Tavares          | [Blog 😃 ](https://dev.to/gmotgit/now-you-can-install-gmot-ssg-4i22)     | [npm](https://www.npmjs.com/package/gmot-ssg) |
+| Luigi Zaccagnini | [Blog]() | [npm](https://www.npmjs.com/package/octo-ssg) |
