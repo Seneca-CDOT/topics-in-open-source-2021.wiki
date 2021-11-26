@@ -942,11 +942,15 @@ Add your information and links below:
 1. https://github.com/Seneca-ICTOER/IPC144/pull/73
 2. https://github.com/Seneca-CDOT/telescope/pull/2520
 
+#### Code Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/pull/121
+
 ##### Blog Posts
 
 1. upcoming
-2. Upcoming
+2. https://dev.to/hphan9/working-on-telescope-project-40mb
 3. Upcoming
+
 
 ***
 
