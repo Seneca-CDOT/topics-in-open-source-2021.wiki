@@ -118,4 +118,5 @@ When you have completed all the requirements above, please add your details to t
 | Tuan Thanh Tan | [Blog](https://dev.to/tuanthanh2067/publishing-my-package-to-npm-4f22) | [NPM](https://www.npmjs.com/package/cv-ssg) |
 | Duc Bui manh   | [Blog](https://dev.to/dukemanh/publish-a-cli-project-to-npm-10mc) | [NPM](https://www.npmjs.com/package/osd_ssg) |
 | Chi Kien Nguyen | [Blog](https://dev.to/kiennguyenchi/first-time-using-conan-to-release-software-4l0m) | [Conan](https://gitlab.com/kiennguyenchi/potato-generator/-/packages/3923658) |
+| Kunwarvir Dhillon | [Blog Post](https://dev.to/dhillonks/releasing-and-publishing-through-npm-24) | [npm](https://www.npmjs.com/package/cli-ssg) |
 | Jiyun Jung | [Blog](https://dev.to/jjung99/release-my-first-project-346b) | [NPM](https://www.npmjs.com/package/a1-ssg) |
