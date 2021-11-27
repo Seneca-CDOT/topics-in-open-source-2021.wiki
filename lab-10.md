@@ -137,3 +137,4 @@ When you have completed all the requirements above, please add your details to t
 | Leyang Yu | [Blog Post](https://dev.to/lyu4321/publishing-my-first-npm-package-5g7e) | [NPM](https://www.npmjs.com/package/jellybean) |
 | Japneet Singh Kalra | [Blog Post](https://dev.to/japneetsingh035/creating-command-line-tool-using-swift-package-manager-ooa) | [SPM](https://www.swift.org/package-manager/) |
 | Suhhee Kim | [Blog Post](https://dev.to/suhhee1011/create-npm-package-feat-last-lab-5430) | [NPM](https://www.npmjs.com/package/create-ssg) |
+| Jun Song | [Blog Post](https://dev.to/juuuuuuun/wa-my-api-on-the-npm-1i94/edit) | [NPM](https://www.npmjs.com/package/jun-ssg) |
