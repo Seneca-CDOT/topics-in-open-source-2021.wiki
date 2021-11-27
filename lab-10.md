@@ -123,7 +123,7 @@ When you have completed all the requirements above, please add your details to t
 | Andre Willomitzer | [Blog](https://dev.to/andrewillomitzer/publishing-my-first-npm-package-38ad) | [npm link](https://www.npmjs.com/package/texttohtmlv2) |
 | Francesco Menghi | [Blog](https://dev.to/menghif/first-npm-release-34ni) | [NPM](https://www.npmjs.com/package/static-dodo) |
 | Gustavo Tavares          | [Blog 😃 ](https://dev.to/gmotgit/now-you-can-install-gmot-ssg-4i22)     | [npm](https://www.npmjs.com/package/gmot-ssg) |
-| Luigi Zaccagnini | [Blog]() | [npm](https://www.npmjs.com/package/octo-ssg) |
+| Luigi Zaccagnini | [Blog](https://dev.to/luigizaccagnini/publishing-octo-to-npm-3l0g) | [npm](https://www.npmjs.com/package/octo-ssg) |
 | Kevan Yang | [Blog✨](https://dev.to/pandanoxes/lab-10-time-to-release-2oe9) | [npm](https://www.npmjs.com/package/text-ssg) |
 | Joshua Li | [Blog](https://dev.to/jli/releasing-lennah-49p3) | [conan](https://gitlab.com/joshuali7536/LennahSSG/-/packages/3940266) |
 | Qiwen Yu | [Blog](https://dev.to/qiwenyu/release-the-texthtmlpress-package-to-pypi-3o7d) | |
