@@ -146,3 +146,4 @@ When you have completed all the requirements above, please add your details to t
 | Thanh Cong Van | [Blog](https://dev.to/tcvan0707/osd600-lab-10-publishing-my-package-5b6k) | [npm](https://www.npmjs.com/package/txt2html_version2) |
 | Emily Phan | [Blog]() | [Nuget](https://www.nuget.org/packages/shinny_ssg/) |
 | Vivian Vu | [Blog](https://dev.to/vivianvu/osd600-publishing-my-ssg-to-npm-52le) | [npm](https://www.npmjs.com/package/ssg-cli) |
+| Minh Hang Nguyen | [Blog](https://dev.to/minhhang107/publishing-my-first-package-1pf3) | [npm](https://www.npmjs.com/package/mh-ssg) |
