@@ -138,3 +138,4 @@ When you have completed all the requirements above, please add your details to t
 | Japneet Singh Kalra | [Blog Post](https://dev.to/japneetsingh035/creating-command-line-tool-using-swift-package-manager-ooa) | [SPM](https://www.swift.org/package-manager/) |
 | Suhhee Kim | [Blog Post](https://dev.to/suhhee1011/create-npm-package-feat-last-lab-5430) | [NPM](https://www.npmjs.com/package/create-ssg) |
 | Jun Song | [Blog Post](https://dev.to/juuuuuuun/wa-my-api-on-the-npm-1i94/edit) | [NPM](https://www.npmjs.com/package/jun-ssg) |
+| Amasia Nalbandian | [Creating Tags and Releases using NPM](https://dev.to/amasianalbandian/creating-tags-and-releases-using-npm-2nnh) | [nlb-ssg](https://www.npmjs.com/package/nlb-ssg) |
