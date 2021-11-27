@@ -148,3 +148,4 @@ When you have completed all the requirements above, please add your details to t
 | Vivian Vu | [Blog](https://dev.to/vivianvu/osd600-publishing-my-ssg-to-npm-52le) | [npm](https://www.npmjs.com/package/ssg-cli) |
 | Minh Hang Nguyen | [Blog](https://dev.to/minhhang107/publishing-my-first-package-1pf3) | [npm](https://www.npmjs.com/package/mh-ssg) |
 | Andrei Batomunkuev | Upcoming | [PYPI](https://pypi.org/project/fast-ssg/)
+| Andrew Tassone | [Blog](https://dev.to/drew5494/the-great-site-generator-v10-release-84p) | [Conan](https://gitlab.com/drew5494/the-great-site-generator/-/packages/3942572)
