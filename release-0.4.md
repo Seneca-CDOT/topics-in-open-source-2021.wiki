@@ -127,3 +127,20 @@ Add your information and links below:
 1. [Release](https://student.blog.com/0.4-release)
 
 ***
+#### [ycechungAI](https://github.com/ycechungAI) - Eugene Chung
+
+##### Issues
+1. Main Issue
+- [Issue](https://github.com/Seneca-CDOT/telescope/issues/2497)
+- [Issue related](https://github.com/Seneca-CDOT/telescope/issues/2498)
+- [Issue related2](https://github.com/Seneca-CDOT/telescope/issues/2499)
+
+##### Pull Requests
+* [PR)(#)
+
+##### Blog Posts
+1. [Planning](https://student.blog.com/0.4-planning)
+1. [Progress](https://student.blog.com/0.4-progress)
+1. [Release](https://student.blog.com/0.4-release)
+
+***
