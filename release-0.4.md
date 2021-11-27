@@ -118,9 +118,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
-1. https://github.com/example2/pull/3
+* [PR](#)
 
 ##### Blog Posts
 
