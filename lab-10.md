@@ -128,4 +128,5 @@ When you have completed all the requirements above, please add your details to t
 | Joshua Li | [Blog](https://dev.to/jli/releasing-lennah-49p3) | [conan](https://gitlab.com/joshuali7536/LennahSSG/-/packages/3940266) |
 | Qiwen Yu | [Blog](https://dev.to/qiwenyu/release-the-texthtmlpress-package-to-pypi-3o7d) | |
 | Xiongye Jiang | [Blog](https://dev.to/derekjxy/npm-package-3929) | [NPM](https://www.npmjs.com/package/my-first-ssg-1) |
-| Reza Poursafa | [Blog](https://medium.com/@rezapscodes/publishing-package-from-my-static-site-generator-app-a06126232753) | [NPM](https://www.npmjs.com/package/reza-ssgapp)
+| Reza Poursafa | [Blog](https://medium.com/@rezapscodes/publishing-package-from-my-static-site-generator-app-a06126232753) | [NPM](https://www.npmjs.com/package/reza-ssgapp) |
+| Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-publishing-my-ssg-to-pypi-2fff3186f400) | [PyPI](https://pypi.org/project/cool-ssg-lmpham1/) |
