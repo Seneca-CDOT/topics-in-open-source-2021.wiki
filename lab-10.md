@@ -141,3 +141,4 @@ When you have completed all the requirements above, please add your details to t
 | Amasia Nalbandian | [Creating Tags and Releases using NPM](https://dev.to/amasianalbandian/creating-tags-and-releases-using-npm-2nnh) | [nlb-ssg](https://www.npmjs.com/package/nlb-ssg) |
 | Tengzhen Zhao | Blog | [PyPI](https://test.pypi.org/project/magic-ssg/) |
 | Minh Quan Nguyen | [Blog]() | [npm](https://www.npmjs.com/package/mini-cli-ssg) |
+| Hung Nguyen | [Blog](https://dev.to/nguyenhung15913/first-npm-package-eh1) | [npm](https://www.npmjs.com/package/osd600-ssg) |
