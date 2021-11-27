@@ -110,3 +110,22 @@ Add your information and links below:
 3. Release: 
 
 ***
+#### [gusmccallum](https://github.com/gusmccallum) - Gus McCallum
+
+##### Issues
+
+* [Issue](https://github.com/BespokeSynth/BespokeSynth/issues/371)
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. [Planning](https://dev.to/gusmccallum/bespoke-juce-2b75)
+1. [Progress](https://student.blog.com/0.4-progress)
+1. [Release](https://student.blog.com/0.4-release)
+
+***
