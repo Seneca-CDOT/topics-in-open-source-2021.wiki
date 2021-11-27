@@ -131,3 +131,4 @@ When you have completed all the requirements above, please add your details to t
 | Reza Poursafa | [Blog](https://medium.com/@rezapscodes/publishing-package-from-my-static-site-generator-app-a06126232753) | [NPM](https://www.npmjs.com/package/reza-ssgapp) |
 | Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-publishing-my-ssg-to-pypi-2fff3186f400) | [PyPI](https://pypi.org/project/cool-ssg-lmpham1/) |
 | Mizuho Okimoto | [Blog Post](https://dev.to/okimotomizuho/release-npm-package-with-a-tag-5b2j) | [NPM](https://www.npmjs.com/package/pajama-ssg) |
+| Oliver Pham | [Blog Post](https://dev.to/oliverpham/publish-a-python-project-in-5-steps-12hm) | [PyPI](https://pypi.org/project/silkie/) |
