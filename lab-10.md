@@ -130,4 +130,4 @@ When you have completed all the requirements above, please add your details to t
 | Xiongye Jiang | [Blog](https://dev.to/derekjxy/npm-package-3929) | [NPM](https://www.npmjs.com/package/my-first-ssg-1) |
 | Reza Poursafa | [Blog](https://medium.com/@rezapscodes/publishing-package-from-my-static-site-generator-app-a06126232753) | [NPM](https://www.npmjs.com/package/reza-ssgapp) |
 | Le Minh Pham | [Blog Post](https://medium.com/@lmpham1/dps909-publishing-my-ssg-to-pypi-2fff3186f400) | [PyPI](https://pypi.org/project/cool-ssg-lmpham1/) |
-| Mizuho Okimoto | [Blog Post](https://dev.to/okimotomizuho/release-npm-package-with-a-tag-29k0-temp-slug-6406220?preview=b4bf7634ee9e2ef06983dd0a2777f5d5770574f4b3ded88e98d12357d2a7d4710780e51d6ef277ca0624ccfe850d2ecfd60ead5750c6b8d1d7a5a64a) | [NPM](https://www.npmjs.com/package/pajama-ssg) |
+| Mizuho Okimoto | [Blog Post](https://dev.to/okimotomizuho/release-npm-package-with-a-tag-5b2j) | [NPM](https://www.npmjs.com/package/pajama-ssg) |
