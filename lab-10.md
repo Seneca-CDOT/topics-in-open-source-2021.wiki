@@ -142,4 +142,4 @@ When you have completed all the requirements above, please add your details to t
 | Tengzhen Zhao | Blog | [PyPI](https://test.pypi.org/project/magic-ssg/) |
 | Minh Quan Nguyen | [Blog]() | [npm](https://www.npmjs.com/package/mini-cli-ssg) |
 | Hung Nguyen | [Blog](https://dev.to/nguyenhung15913/first-npm-package-eh1) | [npm](https://www.npmjs.com/package/osd600-ssg) |
-| Roxanne Lee | [Blog](https://medium.com/@Roxanne.Lee/packaging-and-release-4a67b5cb82a9) | [NPM](https://www.npmjs.com/package/osd-sitegen) |
+| Roxanne Lee | [Blog](https://medium.com/@Roxanne.Lee/packaging-and-release-4a67b5cb82a9) | [npm](https://www.npmjs.com/package/osd-sitegen) |
