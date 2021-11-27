@@ -147,3 +147,4 @@ When you have completed all the requirements above, please add your details to t
 | Emily Phan | [Blog]() | [Nuget](https://www.nuget.org/packages/shinny_ssg/) |
 | Vivian Vu | [Blog](https://dev.to/vivianvu/osd600-publishing-my-ssg-to-npm-52le) | [npm](https://www.npmjs.com/package/ssg-cli) |
 | Minh Hang Nguyen | [Blog](https://dev.to/minhhang107/publishing-my-first-package-1pf3) | [npm](https://www.npmjs.com/package/mh-ssg) |
+| Andrei Batomunkuev | Upcoming | [PYPI](https://pypi.org/project/fast-ssg/)
