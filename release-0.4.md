@@ -144,3 +144,23 @@ Add your information and links below:
 1. [Release](https://student.blog.com/0.4-release)
 
 ***
+
+***
+
+#### [tuanthanh2067](https://github.com/tuanthanh2067) - Tuan Thanh Tan
+
+##### Issues
+
+TBD
+
+##### Pull Requests
+
+TBD
+
+##### Blog Posts
+
+1. Planning: https://dev.to/tuanthanh2067/planning-for-my-final-release-assignment-4be1
+1. Progress: TBD
+1. Release: TBD
+
+***
