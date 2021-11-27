@@ -140,7 +140,7 @@ When you have completed all the requirements above, please add your details to t
 | Jun Song | [Blog Post](https://dev.to/juuuuuuun/wa-my-api-on-the-npm-1i94/edit) | [NPM](https://www.npmjs.com/package/jun-ssg) |
 | Amasia Nalbandian | [Creating Tags and Releases using NPM](https://dev.to/amasianalbandian/creating-tags-and-releases-using-npm-2nnh) | [nlb-ssg](https://www.npmjs.com/package/nlb-ssg) |
 | Tengzhen Zhao | Blog | [PyPI](https://test.pypi.org/project/magic-ssg/) |
-| Minh Quan Nguyen | [Blog]() | [npm](https://www.npmjs.com/package/mini-cli-ssg) |
+| Minh Quan Nguyen | [Blog](https://dev.to/mqnguyen/publishing-a-project-to-npm-2b9k) | [npm](https://www.npmjs.com/package/mini-cli-ssg) |
 | Hung Nguyen | [Blog](https://dev.to/nguyenhung15913/first-npm-package-eh1) | [npm](https://www.npmjs.com/package/osd600-ssg) |
 | Roxanne Lee | [Blog](https://medium.com/@Roxanne.Lee/packaging-and-release-4a67b5cb82a9) | [npm](https://www.npmjs.com/package/osd-sitegen) |
 | Thanh Cong Van | [Blog](https://dev.to/tcvan0707/osd600-lab-10-publishing-my-package-5b6k) | [npm](https://www.npmjs.com/package/txt2html_version2) |
