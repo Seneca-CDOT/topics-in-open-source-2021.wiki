@@ -136,7 +136,7 @@ Add your information and links below:
 - [Issue related2](https://github.com/Seneca-CDOT/telescope/issues/2499)
 
 ##### Pull Requests
-* [PR)(#)
+* [PR](#)
 
 ##### Blog Posts
 1. [Planning](https://student.blog.com/0.4-planning)
