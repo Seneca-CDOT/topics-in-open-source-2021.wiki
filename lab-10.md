@@ -143,3 +143,4 @@ When you have completed all the requirements above, please add your details to t
 | Minh Quan Nguyen | [Blog]() | [npm](https://www.npmjs.com/package/mini-cli-ssg) |
 | Hung Nguyen | [Blog](https://dev.to/nguyenhung15913/first-npm-package-eh1) | [npm](https://www.npmjs.com/package/osd600-ssg) |
 | Roxanne Lee | [Blog](https://medium.com/@Roxanne.Lee/packaging-and-release-4a67b5cb82a9) | [npm](https://www.npmjs.com/package/osd-sitegen) |
+| Thanh Cong Van | [Blog](https://dev.to/tcvan0707/osd600-lab-10-publishing-my-package-5b6k) | [npm](https://www.npmjs.com/package/txt2html_version2) |
