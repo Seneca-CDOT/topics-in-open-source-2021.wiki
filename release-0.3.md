@@ -1103,8 +1103,4 @@ Add your information and links below:
 2. 
 3. 
 
-##### Code Reviews
-
-1.
-2. 
 ***
