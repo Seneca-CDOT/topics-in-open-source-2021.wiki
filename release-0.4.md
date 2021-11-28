@@ -268,3 +268,21 @@ TBD
 1. Release: 
 
 ***
+
+#### [hlavu](https://github.com/hlavu) - Vivian Vu
+
+##### Issues
+
+* https://github.com/redxzeta/Awesome-Adoption/issues/232
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/vivianvu/osd600-preparing-for-the-final-release-39n4
+2. Progress: 
+3. Release: 
+
+***
