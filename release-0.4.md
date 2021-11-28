@@ -243,4 +243,4 @@ TBD
 
 ##### Blog Posts
 
-1. https://dev.to/jli/release-04-planning-278n
+1. Planning: https://dev.to/jli/release-04-planning-278n
