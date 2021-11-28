@@ -1089,13 +1089,13 @@ Add your information and links below:
 ### [Yoda-Canada](https://github.com/Yoda-Canada)-Tengzhen Zhao
 ##### Issues
 
-1. 
-2. 
+1. https://github.com/Seneca-ICTOER/IPC144/issues/44
+2. https://github.com/mindsdb/mindsdb/issues/1754
 
 ##### Pull Requests
 
-1. 
-2. 
+1. https://github.com/Seneca-ICTOER/IPC144/pull/119
+2. https://github.com/mindsdb/mindsdb/pull/1777
 
 ##### Blog Posts
 
