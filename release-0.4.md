@@ -186,3 +186,23 @@ TBD
 
 ***
 
+***
+
+#### [JunJun:)](https://github.com/juuuuuuun) - Jun Song
+
+##### Issues
+
+1. [Issue - Add more features to upgrade](https://github.com/nirajacharyaa/todo-app/issues/39)
+
+##### Pull Requests
+
+1. [Pull Request - ]()
+
+##### Blog Posts
+
+1. [Blog Post for Planning](TBD)
+2. [Blog Post for Progress](TBD)
+3. [Blog Post for Release](TBD)
+
+***
+
