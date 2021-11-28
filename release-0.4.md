@@ -244,3 +244,27 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/jli/release-04-planning-278n
+
+***
+
+#### [aserputov](https://github.com/aserputov) - Anatoliy Serputov
+
+##### Issues
+
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: [Blog 1](https://medium.com/@aserputov/this-blogpost-will-help-you-to-answer-these-questions-%EF%B8%8F-f0f0d5cfc9b0)
+1. Progress: 
+1. Release: 
+
+***
