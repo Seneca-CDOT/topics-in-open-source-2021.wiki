@@ -139,7 +139,7 @@ When you have completed all the requirements above, please add your details to t
 | Suhhee Kim | [Blog Post](https://dev.to/suhhee1011/create-npm-package-feat-last-lab-5430) | [NPM](https://www.npmjs.com/package/create-ssg) |
 | Jun Song | [Blog Post](https://dev.to/juuuuuuun/wa-my-api-on-the-npm-1i94/edit) | [NPM](https://www.npmjs.com/package/jun-ssg) |
 | Amasia Nalbandian | [Creating Tags and Releases using NPM](https://dev.to/amasianalbandian/creating-tags-and-releases-using-npm-2nnh) | [nlb-ssg](https://www.npmjs.com/package/nlb-ssg) |
-| Tengzhen Zhao | Blog | [PyPI](https://test.pypi.org/project/magic-ssg/) |
+| Tengzhen Zhao | [Blog](https://dev.to/yodacanada/lab10-packaging-and-releasing-ssg-mg) | [PyPI](https://test.pypi.org/project/magic-ssg/) |
 | Minh Quan Nguyen | [Blog](https://dev.to/mqnguyen/publishing-a-project-to-npm-2b9k) | [npm](https://www.npmjs.com/package/mini-cli-ssg) |
 | Hung Nguyen | [Blog](https://dev.to/nguyenhung15913/first-npm-package-eh1) | [npm](https://www.npmjs.com/package/osd600-ssg) |
 | Roxanne Lee | [Blog](https://medium.com/@Roxanne.Lee/packaging-and-release-4a67b5cb82a9) | [npm](https://www.npmjs.com/package/osd-sitegen) |
