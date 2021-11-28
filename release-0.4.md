@@ -171,6 +171,8 @@ TBD
 ##### Issues
 
 1. [Issue - SideBar Menu Duplication](https://github.com/Seneca-CDOT/telescope/issues/2527)
+2. [Issue - Weekly Commit Display](https://github.com/Seneca-CDOT/telescope/issues/2507)
+3. [Issue - Dashboard and Build Log](https://github.com/Seneca-CDOT/telescope/issues/2507)
 
 ##### Pull Requests
 
