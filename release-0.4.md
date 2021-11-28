@@ -206,3 +206,25 @@ TBD
 
 ***
 
+#### [andrewnt219](https://github.com/Andrewnt219) - Tuan Phong Nguyen
+
+##### Issues
+
+* Issue #2489: [https://github.com/Seneca-CDOT/telescope/issues/2489](https://github.com/Seneca-CDOT/telescope/issues/2489)
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2522
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: [https://blog.andrewnt.dev/post/osd-600-release-0.4.1](https://blog.andrewnt.dev/post/osd-600-release-0.4.1)
+1. Progress: 
+1. Release: 
+
+***
+
