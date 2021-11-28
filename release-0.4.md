@@ -164,3 +164,23 @@ TBD
 1. Release: TBD
 
 ***
+***
+
+#### [Suhhee1011](https://github.com/suhhee1011) - Suhhee Kim
+
+##### Issues
+
+1. [Issue - SideBar Menu Duplication](https://github.com/Seneca-CDOT/telescope/issues/2527)
+
+##### Pull Requests
+
+1. [Pull Request - SideBar Menu Duplication](https://github.com/Seneca-CDOT/telescope/pull/2530)
+
+##### Blog Posts
+
+1. [Blog Post for Planning](https://dev.to/suhhee1011/planning-for-release-04-3h3e)
+2. [Blog Post for Planning](TBD)
+3. [Blog Post for Planning](TBD)
+
+***
+
