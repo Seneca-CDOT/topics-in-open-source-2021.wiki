@@ -210,13 +210,13 @@ TBD
 
 ##### Issues
 
-* Issue #2489: [https://github.com/Seneca-CDOT/telescope/issues/2489](https://github.com/Seneca-CDOT/telescope/issues/2489)
+* Issue Telescope#2489: [https://github.com/Seneca-CDOT/telescope/issues/2489](https://github.com/Seneca-CDOT/telescope/issues/2489)
 * 
 * 
 
 ##### Pull Requests
 
-1. https://github.com/Seneca-CDOT/telescope/pull/2522
+1. PR Telescope#2522: [https://github.com/Seneca-CDOT/telescope/pull/2522](https://github.com/Seneca-CDOT/telescope/pull/2522)
 1. 
 1. 
 
