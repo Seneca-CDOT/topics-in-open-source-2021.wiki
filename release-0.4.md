@@ -228,3 +228,19 @@ TBD
 
 ***
 
+#### [joshuali7536](https://github.com/joshuali7536) - Joshua Li
+
+##### Issues
+
+1. https://github.com/Seneca-ICTOER/IPC144/issues/111
+2. https://github.com/Seneca-ICTOER/IPC144/issues/122
+3. https://github.com/Seneca-ICTOER/IPC144/issues/123
+4. https://github.com/Seneca-ICTOER/IPC144/issues/127
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. https://dev.to/jli/release-04-planning-278n
