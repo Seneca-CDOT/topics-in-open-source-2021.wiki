@@ -318,3 +318,40 @@ TBD
 1. Planning: https://dev.to/tuenguyen2911_67/initial-progress-for-release-04-1gbl
 2. Progress: in process
 3. Release: in process
+***
+#### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
+
+##### Issues
+
+* in process
+
+##### Pull Requests
+
+1. in process
+
+##### Blog Posts
+
+1. Planning: https://dev.to/tcvan0707/release-04-my-plan-1b21
+2. Progress: in process
+3. Release: in process
+
+***
+#### [Kevan-Y](https://github.com/Kevan-Y]) - Kevan Yang
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/2418
+2. https://github.com/Seneca-CDOT/telescope/issues/2506
+3. https://github.com/Seneca-ICTOER/IPC144/issues/113
+
+##### Pull Requests
+
+1. In Progress
+2. https://github.com/Seneca-CDOT/telescope/pull/2518
+3. https://github.com/Seneca-ICTOER/IPC144/pull/128
+
+##### Blog Posts
+
+1. Planning: https://dev.to/pandanoxes/release-04-planning-21lk
+2. Progress: In Progress
+3. Release: In Progress
