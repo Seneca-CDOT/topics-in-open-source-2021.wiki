@@ -286,3 +286,18 @@ TBD
 3. Release: 
 
 ***
+#### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
+
+##### Issues
+
+* in process
+
+##### Pull Requests
+
+1. in process
+
+##### Blog Posts
+
+1. Planning: https://dev.to/tcvan0707/release-04-my-plan-1b21
+2. Progress: in process
+3. Release: in process
