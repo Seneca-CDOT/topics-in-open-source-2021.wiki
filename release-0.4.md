@@ -301,3 +301,20 @@ TBD
 1. Planning: https://dev.to/tcvan0707/release-04-my-plan-1b21
 2. Progress: in process
 3. Release: in process
+
+***
+#### [TueNguyen2911](https://github.com/TueNguyen2911) - Tue Nguyen
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/2414
+
+##### Pull Requests
+
+1. in process
+
+##### Blog Posts
+
+1. Planning: https://dev.to/tuenguyen2911_67/initial-progress-for-release-04-1gbl
+2. Progress: in process
+3. Release: in process
