@@ -362,7 +362,7 @@ TBD
 
 ##### Issues
 
-* https://github.com/Seneca-CDOT/telescope/issues/2416#issuecomment-977398211
+* https://github.com/Seneca-CDOT/telescope/issues/2416
 * https://github.com/example2/issues/2
 * https://github.com/example2/issues/2
 
