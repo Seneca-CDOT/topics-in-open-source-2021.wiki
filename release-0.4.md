@@ -420,3 +420,24 @@ TBD
 1. Release: 
 
 ***
+#### [Yoda-Canada](https://github.com/Yoda-Canada) - Tengzhen Zhao
+
+##### Issues
+
+1.https://github.com/Seneca-CDOT/telescope/issues/2519
+2.https://github.com/Seneca-CDOT/telescope/issues/2542
+
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: 
+1. Progress: 
+1. Release: 
+
+***
