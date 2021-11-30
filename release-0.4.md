@@ -401,3 +401,24 @@ TBD
 1. Release: 
 
 ***
+#### [andrewillomitzer](https://github.com/AndreWillomitzer) - Andre Willomitzer
+
+##### Issues
+
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/andrewillomitzer/osd600-final-release-planning-55g4
+1. Progress: 
+1. Release: 
+
+***
