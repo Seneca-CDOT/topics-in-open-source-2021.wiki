@@ -151,3 +151,4 @@ When you have completed all the requirements above, please add your details to t
 | Andrew Tassone | [Blog](https://dev.to/drew5494/the-great-site-generator-v10-release-84p) | [Conan](https://gitlab.com/drew5494/the-great-site-generator/-/packages/3942572)
 | Trang Nguyen | [Blog](https://tracy016.medium.com/osd600-releasing-a-project-on-maven-central-87517ce309ab) | [maven](https://search.maven.org/artifact/io.github.trangntt-016/jssg)
 | Alex Romanova | [Blog](https://dev.to/sirinoks/ssgnode-release-4e85) | [npm](https://www.npmjs.com/package/ssgnode)
+| Diana Belokon | [Blog]() | [GitHub](https://github.com/dbelokon/glazed-donut/releases)
