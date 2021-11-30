@@ -1098,6 +1098,7 @@ Add your information and links below:
 2. https://github.com/mindsdb/mindsdb/pull/1777
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1.  https://github.com/mindsdb/mindsdb/pull/1773
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2.  https://github.com/mindsdb/mindsdb/pull/1771
 
 #### Code Reviews
