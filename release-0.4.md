@@ -364,19 +364,17 @@ TBD
 
 * https://github.com/Seneca-CDOT/telescope/issues/2416
 * https://github.com/Seneca-ICTOER/IPC144/issues/107
-* https://github.com/example2/issues/2
 
 ##### Pull Requests
 
 1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
-1. https://github.com/example2/pull/3
+2. https://github.com/example2/pull/2
 
 ##### Blog Posts
 
-1. https://dev.to/mqnguyen/release-04-part-1-43d5
-1. Progress: https://student.blog.com/0.4-progress
-1. Release: https://student.blog.com/0.4-release
+1. Planning: https://dev.to/mqnguyen/release-04-part-1-43d5
+2. Progress: https://student.blog.com/0.4-progress
+3. Release: https://student.blog.com/0.4-release
 
 ***
 
