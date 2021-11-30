@@ -379,3 +379,25 @@ TBD
 1. Release: https://student.blog.com/0.4-release
 
 ***
+
+#### [japneetsingh035](https://github.com/japneetsingh035) - Japneet Singh Kalra
+
+##### Issues
+
+* 
+* 
+* 
+
+##### Pull Requests
+
+1. 
+1. 
+1. 
+
+##### Blog Posts
+
+1. Planning:
+1. Progress: 
+1. Release: 
+
+***
