@@ -1092,6 +1092,10 @@ Add your information and links below:
 1. https://github.com/Seneca-ICTOER/IPC144/issues/44
 2. https://github.com/mindsdb/mindsdb/issues/1754
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1. https://github.com/mindsdb/mindsdb/issues/1770
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2. https://github.com/mindsdb/mindsdb/issues/1769
+
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/119
