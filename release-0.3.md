@@ -1080,7 +1080,7 @@ Add your information and links below:
 #### Code Reviews
 
 1. [Code Review 1](https://github.com/Seneca-CDOT/telescope/pull/2199#discussion_r757564395)
-2. [Code Review 2]()
+2. [Code Review 2](https://github.com/Seneca-CDOT/telescope/pull/2531/files/f00486c971e8806fb1abea37029b6e05385e1862)
 
 ##### Blog Posts
 1. Upcoming
