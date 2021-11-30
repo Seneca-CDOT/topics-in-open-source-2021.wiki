@@ -355,3 +355,27 @@ TBD
 1. Planning: https://dev.to/pandanoxes/release-04-planning-21lk
 2. Progress: In Progress
 3. Release: In Progress
+
+***
+
+#### [mqnguyen5](https://github.com/mqnguyen5) - Minh Quan Nguyen
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2416#issuecomment-977398211
+* https://github.com/example2/issues/2
+* https://github.com/example2/issues/2
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. Planning: https://student.blog.com/0.4-planning
+1. Progress: https://student.blog.com/0.4-progress
+1. Release: https://student.blog.com/0.4-release
+
+***
