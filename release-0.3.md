@@ -1101,12 +1101,9 @@ Add your information and links below:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.2.  https://github.com/mindsdb/mindsdb/pull/1771
 
-#### Code Reviews
-1. https://github.com/Seneca-ICTOER/IPC144/pull/80
-
 ##### Blog Posts
 
-1. 
+1. https://dev.to/yodacanada/release03-seneca-ictoeripc144-audit-fix-informationmd-2id3
 2. https://dev.to/yodacanada/release03-using-pyparing-lib-in-mindsdb-46mj
 3. 
 
