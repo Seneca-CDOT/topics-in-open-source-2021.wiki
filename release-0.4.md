@@ -443,7 +443,7 @@ TBD
 
 ***
 
-#### [menghif](https://github.com/GitHubUserName) - Francesco Menghi
+#### [menghif](https://github.com/menghif) - Francesco Menghi
 
 ##### Issues
 
