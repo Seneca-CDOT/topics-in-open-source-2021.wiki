@@ -1107,7 +1107,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. 
-2. 
+2. https://dev.to/yodacanada/release03-using-pyparing-lib-in-mindsdb-46mj
 3. 
 
 ***
