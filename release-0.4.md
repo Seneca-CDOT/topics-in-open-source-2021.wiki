@@ -460,3 +460,21 @@ TBD
 1. Release: ...
 
 ***
+
+#### [GMOTGIT](https://github.com/GMOTGIT) - Gustavo Tavares
+
+##### Issues
+
+* https://github.com/GitSparTV/lua-patterns/issues/3
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/gmotgit/release-04-implementing-a-feature-3j5p
+1. Progress: tbd
+1. Release: tbd
+
+***
