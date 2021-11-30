@@ -1083,7 +1083,7 @@ Add your information and links below:
 2. [Code Review 2](https://github.com/Seneca-CDOT/telescope/pull/2531/files/f00486c971e8806fb1abea37029b6e05385e1862)
 
 ##### Blog Posts
-1. Upcoming
+1. [Blog](https://dev.to/luigizaccagnini/contributing-to-local-opensource-projects-cjk)
 
 ***
 ### [Yoda-Canada](https://github.com/Yoda-Canada)-Tengzhen Zhao
