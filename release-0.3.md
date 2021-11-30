@@ -1099,7 +1099,7 @@ Add your information and links below:
 ##### Pull Requests
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/119
-2. https://github.com/mindsdb/mindsdb/pull/1777
+2. https://github.com/mindsdb/mindsdb/pull/1791
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2.1.  https://github.com/mindsdb/mindsdb/pull/1773
 
