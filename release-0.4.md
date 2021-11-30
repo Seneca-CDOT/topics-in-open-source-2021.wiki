@@ -442,3 +442,21 @@ TBD
 1. Release: 
 
 ***
+
+#### [menghif](https://github.com/GitHubUserName) - Francesco Menghi
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1778
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2545
+
+##### Blog Posts
+
+1. Planning: https://dev.to/menghif/monorepo-tooling-4ebm
+1. Progress: ...
+1. Release: ...
+
+***
