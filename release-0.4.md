@@ -424,8 +424,9 @@ TBD
 
 ##### Issues
 
-1.https://github.com/Seneca-CDOT/telescope/issues/2519
-2.https://github.com/Seneca-CDOT/telescope/issues/2542
+1. https://github.com/Seneca-CDOT/telescope/issues/2519
+
+2. https://github.com/Seneca-CDOT/telescope/issues/2542
 
 
 ##### Pull Requests
