@@ -1096,6 +1096,11 @@ Add your information and links below:
 
 1. https://github.com/Seneca-ICTOER/IPC144/pull/119
 2. https://github.com/mindsdb/mindsdb/pull/1777
+    2.1.  https://github.com/mindsdb/mindsdb/pull/1773
+    2.2.  https://github.com/mindsdb/mindsdb/pull/1771
+
+#### Code Reviews
+1. https://github.com/Seneca-ICTOER/IPC144/pull/80
 
 ##### Blog Posts
 
