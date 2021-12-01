@@ -947,7 +947,7 @@ Add your information and links below:
 
 ##### Blog Posts
 
-1. upcoming
+1. https://dev.to/hphan9/auditting-compilermd-for-ipc-144-project-42pa
 2. https://dev.to/hphan9/working-on-telescope-project-40mb
 3. Upcoming
 
