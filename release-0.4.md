@@ -478,3 +478,21 @@ TBD
 1. Release: tbd
 
 ***
+
+#### [minhhang107](https://github.com/minhhang107) - Minh Hang Nguyen
+
+##### Issues
+
+* https://github.com/FreeTubeApp/FreeTube/issues/1615
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/minhhang107/planning-for-a-new-feature-25dp
+1. Progress: tbd
+1. Release: tbd
+
+***
