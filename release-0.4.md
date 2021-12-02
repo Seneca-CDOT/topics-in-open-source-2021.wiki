@@ -496,3 +496,21 @@ TBD
 1. Release: tbd
 
 ***
+
+#### [oliver-pham](https://github.com/oliver-pham) - Oliver Pham
+
+##### Issues
+
+* https://github.com/FreeTubeApp/FreeTube/issues/1615
+
+##### Pull Requests
+
+1. https://github.com/zulip/zulip/issues/20267
+
+##### Blog Posts
+
+1. Planning: https://dev.to/oliverpham/initial-thoughts-on-a-zulips-issue-4job
+1. Progress: tbd
+1. Release: tbd
+
+***
