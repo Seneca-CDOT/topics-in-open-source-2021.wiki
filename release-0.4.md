@@ -514,3 +514,21 @@ TBD
 1. Release: tbd
 
 ***
+
+
+
+#### [sirinoks](https://github.com/sirinoks) - Alex Romanova
+
+##### Issues
+-
+
+##### Pull Requests
+-
+
+##### Blog Posts
+
+1. Planning: https://dev.to/sirinoks/going-into-unknown-3fbf
+1. Progress: -
+1. Release: -
+
+***
