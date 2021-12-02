@@ -239,11 +239,14 @@ TBD
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/Seneca-ICTOER/IPC144/pull/139
+2. https://github.com/Seneca-ICTOER/IPC144/pull/140
+3. https://github.com/Seneca-ICTOER/IPC144/pull/141
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/jli/release-04-planning-278n
+2. Progress: https://dev.to/jli/release-04-progress-3o68
 
 ***
 
