@@ -504,11 +504,11 @@ TBD
 
 ##### Issues
 
-* https://github.com/FreeTubeApp/FreeTube/issues/1615
+* https://github.com/zulip/zulip/issues/20267
 
 ##### Pull Requests
 
-1. https://github.com/zulip/zulip/issues/20267
+1. 
 
 ##### Blog Posts
 
