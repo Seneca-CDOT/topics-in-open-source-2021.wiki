@@ -536,3 +536,20 @@ TBD
 1. Release: -
 
 ***
+***
+#### [roman-rezinkin](https://github.com/roman-rezinkin) - Roman Rezinkin
+
+##### Issues
+- https://github.com/meshery/meshery.io/issues/616
+- https://github.com/meshery/meshery.io/issues/605
+
+##### Pull Requests
+- https://github.com/meshery/meshery.io/pull/617
+
+##### Blog Posts
+
+1. Planning: https://dev.to/romanrezinkin/dps909-release-04-post-1-5f3a
+1. Progress: -
+1. Release: -
+
+***
