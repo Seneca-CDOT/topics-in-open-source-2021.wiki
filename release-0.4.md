@@ -107,7 +107,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/lyu4321/open-source-part-13-finding-issues-43gn
-2. Progress: 
+2. Progress: https://dev.to/lyu4321/converting-raster-images-to-svgs-26ap
 3. Release: 
 
 ***
