@@ -140,7 +140,7 @@ Add your information and links below:
 * [PR](#)
 
 ##### Blog Posts
-1. [Planning](https://student.blog.com/0.4-planning)
+1. [Planning](https://ycechung-opensource.blogspot.com/2021/12/release-40-1-disaster-management.html)
 1. [Progress](https://student.blog.com/0.4-progress)
 1. [Release](https://student.blog.com/0.4-release)
 
