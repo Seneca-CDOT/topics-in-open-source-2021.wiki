@@ -124,7 +124,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Planning](https://dev.to/gusmccallum/bespoke-juce-2b75)
-1. [Progress](https://student.blog.com/0.4-progress)
+1. [Progress](https://dev.to/gusmccallum/jucey-details-2ed0)
 1. [Release](https://student.blog.com/0.4-release)
 
 ***
