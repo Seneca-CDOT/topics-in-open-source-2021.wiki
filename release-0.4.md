@@ -603,3 +603,23 @@ TBD
 1. Planning: https://dev.to/drew5494/contributing-to-telescope-release-04-1in7
 
 ***
+
+#### [dbelokon](https://github.com/dbelokon) - Diana Belokon
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/1026 (big feature)
+
+##### Pull Requests
+
+1. https://github.com/example/pull/1
+1. https://github.com/example2/pull/2
+1. https://github.com/example2/pull/3
+
+##### Blog Posts
+
+1. [Planning]()
+1. [Progress]() 
+1. [Release]()
+
+***
