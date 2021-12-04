@@ -556,7 +556,7 @@ TBD
 ***
 #### [Mizuho Okimoto](https://github.com/MizuhoOkimoto) - Mizuho Okimoto
 
-##### Issues
+##### Issues : https://github.com/Seneca-ICTOER/IPC144/issues/64
 - 
 ##### Pull Requests
 - 
