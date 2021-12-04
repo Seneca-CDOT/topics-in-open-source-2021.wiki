@@ -152,4 +152,5 @@ When you have completed all the requirements above, please add your details to t
 | Trang Nguyen | [Blog](https://tracy016.medium.com/osd600-releasing-a-project-on-maven-central-87517ce309ab) | [maven](https://search.maven.org/artifact/io.github.trangntt-016/jssg)
 | Alex Romanova | [Blog](https://dev.to/sirinoks/ssgnode-release-4e85) | [npm](https://www.npmjs.com/package/ssgnode)
 | Diana Belokon | [Blog](https://dev.to/belokond/releasing-glazed-donut-to-the-world-jhk) | [GitHub](https://github.com/dbelokon/glazed-donut/releases) |
-| Gerardo Enrique Arriaga Rendon | [Blog](https://dev.to/jerryhue/publishing-yassgy-to-cratesio-14od) | [crates.io](https://crates.io/crates/yassgy) | 
+| Gerardo Enrique Arriaga Rendon | [Blog](https://dev.to/jerryhue/publishing-yassgy-to-cratesio-14od) | [crates.io](https://crates.io/crates/yassgy) |
+| James Mai | [Blog](https://dev.to/beamazedvariable/lab-10-release-my-tool-on-npm-28ah) | [ts_ssg](https://www.npmjs.com/package/ts_ssg)| 
