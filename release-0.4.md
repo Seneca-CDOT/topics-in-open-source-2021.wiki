@@ -587,3 +587,19 @@ TBD
 1. Release: 
 
 ***
+
+#### [drew5494](https://github.com/drew5494) - Andrew Tassone
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2554
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2565
+
+##### Blog Posts
+
+1. Planning: https://dev.to/ar/04-progress-3jok
+
+***
