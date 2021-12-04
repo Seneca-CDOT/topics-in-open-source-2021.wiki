@@ -562,7 +562,7 @@ TBD
 - 
 ##### Blog Posts
 
-1. Planning: 
+1. Planning: https://dev.to/okimotomizuho/planning-how-to-contribute-to-an-open-source-project-48o6
 1. Progress: -
 1. Release: -
 
