@@ -567,3 +567,23 @@ TBD
 1. Release: -
 
 ***
+
+***
+
+#### [LuigiZaccagnini](https://github.com/LuigiZaccagnini) - Luigi Zaccagnini
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2444
+
+##### Pull Requests
+
+1. 
+
+##### Blog Posts
+
+1. Planning: https://dev.to/luigizaccagnini/planning-for-contributing-to-telescope-3iig
+1. Progress: 
+1. Release: 
+
+***
