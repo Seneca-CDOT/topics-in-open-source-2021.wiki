@@ -600,6 +600,6 @@ TBD
 
 ##### Blog Posts
 
-1. Planning: https://dev.to/ar/04-progress-3jok
+1. Planning: https://dev.to/drew5494/contributing-to-telescope-release-04-1in7
 
 ***
