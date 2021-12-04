@@ -625,3 +625,21 @@ TBD
 1. [Release]()
 
 ***
+
+#### [JerryHue](https://github.com/JerryHue) - Gerardo Enrique Arriaga Rendon
+
+##### Issues
+
+* https://github.com/Seneca-ICTOER/IPC144/issues/31 (big feature)
+
+##### Pull Requests
+
+No PRs at the moment.
+
+##### Blog Posts
+
+1. [Planning](https://dev.to/jerryhue/planning-an-online-c-compiler-for-ipc144-a6o)
+1. [Progress]() 
+1. [Release]()
+
+***
