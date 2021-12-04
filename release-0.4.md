@@ -618,7 +618,7 @@ TBD
 
 ##### Blog Posts
 
-1. [Planning]()
+1. [Planning](https://dev.to/belokond/reviving-an-old-feature-request-in-telescope-of2)
 1. [Progress]() 
 1. [Release]()
 
