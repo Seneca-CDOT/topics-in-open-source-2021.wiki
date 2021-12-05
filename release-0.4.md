@@ -269,8 +269,8 @@ TBD
 
 ##### Blog Posts
 
-1. Planning: [Blog 1](https://medium.com/@aserputov/this-blogpost-will-help-you-to-answer-these-questions-%EF%B8%8F-f0f0d5cfc9b0)
-1. Progress: 
+1. Planning: [Blog 1](https://medium.com/@aserputov/how-to-choose-a-sound-issue-on-github-to-continue-increasing-the-bits-of-knowledge-ae7d63a7b758)
+1. Progress: [Blog 2](https://medium.com/@aserputov/how-to-choose-a-sound-issue-on-github-to-continue-increasing-the-bits-of-knowledge-ae7d63a7b758)
 1. Release: 
 
 ***
