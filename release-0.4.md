@@ -83,7 +83,7 @@ Add your information and links below:
 
 ##### Pull Request
 
-* 
+* https://github.com/takelley1/OCVBot/pull/15
 
 ##### Blog Posts
 
