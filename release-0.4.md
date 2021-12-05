@@ -643,3 +643,24 @@ No PRs at the moment.
 1. [Release]()
 
 ***
+#### [nguyenhung15913](https://github.com/nguyenhung15913) - Hung Nguyen
+
+##### Issues
+
+* https://github.com/Seneca-CDOT/telescope/issues/2550
+* 
+* 
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2552
+1. 
+1. 
+
+##### Blog Posts
+
+1. 
+1. 
+1.
+
+***
