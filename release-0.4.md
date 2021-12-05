@@ -201,8 +201,8 @@ TBD
 
 ##### Blog Posts
 
-1. [Blog Post for Planning](TBD)
-2. [Blog Post for Progress](TBD)
+1. [Blog Post for Planning](https://dev.to/juuuuuuun/planning-for-release-04-2i31)
+2. [Blog Post for Progress](https://dev.to/juuuuuuun/release04-progress-3ici)
 3. [Blog Post for Release](TBD)
 
 ***
