@@ -257,8 +257,8 @@ TBD
 
 ##### Issues
 
-* 
-* 
+* https://github.com/MudBlazor/MudBlazor/issues/3486
+* https://github.com/vectorizedio/redpanda/issues/2879
 * 
 
 ##### Pull Requests
@@ -270,7 +270,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: [Blog 1](https://medium.com/@aserputov/how-to-choose-a-sound-issue-on-github-to-continue-increasing-the-bits-of-knowledge-ae7d63a7b758)
-1. Progress: [Blog 2](https://medium.com/@aserputov/how-to-choose-a-sound-issue-on-github-to-continue-increasing-the-bits-of-knowledge-ae7d63a7b758)
+1. Progress: [Blog 2](https://medium.com/@aserputov/progress-report-for-the-last-assignment-d90f3d6fa9ac)
 1. Release: 
 
 ***
