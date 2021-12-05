@@ -547,11 +547,12 @@ TBD
 
 ##### Pull Requests
 - https://github.com/meshery/meshery.io/pull/617
+- https://github.com/meshery/meshery.io/pull/625
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/romanrezinkin/dps909-release-04-post-1-5f3a
-1. Progress: -
+1. Progress: https://dev.to/romanrezinkin/dps909-release-04-week-2-progress-update-2e1c
 1. Release: -
 
 ***
