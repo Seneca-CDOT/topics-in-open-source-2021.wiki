@@ -444,7 +444,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/yodacanada/release-04-planning-1j89
-2. Progress: 
+2. Progress: https://dev.to/yodacanada/release-04-progress-57do
 3. Release: 
 
 ***
