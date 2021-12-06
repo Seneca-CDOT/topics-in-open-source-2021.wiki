@@ -493,7 +493,7 @@ TBD
 
 ##### Pull Requests
 
-1. 
+* https://github.com/FreeTubeApp/FreeTube/pull/1934
 
 ##### Blog Posts
 
