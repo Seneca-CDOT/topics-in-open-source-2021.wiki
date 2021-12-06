@@ -352,7 +352,7 @@ TBD
 
 ##### Pull Requests
 
-1. In Progress
+1. https://github.com/Seneca-CDOT/telescope/pull/2551
 2. https://github.com/Seneca-CDOT/telescope/pull/2518
 3. https://github.com/Seneca-ICTOER/IPC144/pull/128
 
