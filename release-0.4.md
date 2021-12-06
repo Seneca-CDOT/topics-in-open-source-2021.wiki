@@ -132,12 +132,27 @@ Add your information and links below:
 
 ##### Issues
 1. Main Issue
+- [AOC #1](https://github.com/ycechungAI/AOC2021/issues/1)
+- [AOC #2](https://github.com/ycechungAI/AOC2021/issues/2)
+- [AOC #3](https://github.com/ycechungAI/AOC2021/issues/3)
+- [AOC #4](https://github.com/ycechungAI/AOC2021/issues/4)
+- [AOC #5](https://github.com/ycechungAI/AOC2021/issues/5)
+2. secondary - finished
+- [Issue from release 0.2 with changes](https://github.com/chengstone/cchess-zero/issues/16)
+3. Working on if I have time
 - [Issue](https://github.com/Seneca-CDOT/telescope/issues/2497)
 - [Issue related](https://github.com/Seneca-CDOT/telescope/issues/2498)
 - [Issue related2](https://github.com/Seneca-CDOT/telescope/issues/2499)
-
 ##### Pull Requests
-* [PR](#)
+1. Main Issue
+- [AOC PR #1](https://github.com/ycechungAI/AOC2021/pull/6)
+- [AOC PR #2]()
+- [AOC PR #3]()
+- [AOC PR #4]()
+- [AOC PR #5]()
+2. secondary
+- [Issue PR](https://github.com/chengstone/cchess-zero/pull/17)
+3. Others if I have time
 
 ##### Blog Posts
 1. [Planning](https://ycechung-opensource.blogspot.com/2021/12/release-40-1-disaster-management.html)
