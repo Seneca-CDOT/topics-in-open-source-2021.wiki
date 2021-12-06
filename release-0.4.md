@@ -498,7 +498,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/minhhang107/planning-for-a-new-feature-25dp
-1. Progress: tbd
+1. Progress: https://dev.to/minhhang107/release-04-progress-on-a-new-way-to-subscribe-3ajf
 1. Release: tbd
 
 ***
