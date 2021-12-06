@@ -438,14 +438,14 @@ TBD
 ##### Pull Requests
 
 1. 
-1. 
-1. 
+2. 
+
 
 ##### Blog Posts
 
-1. Planning: 
-1. Progress: 
-1. Release: 
+1. Planning: https://dev.to/yodacanada/release-04-planning-1j89
+2. Progress: 
+3. Release: 
 
 ***
 
