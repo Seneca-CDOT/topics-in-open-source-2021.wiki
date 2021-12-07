@@ -146,10 +146,10 @@ Add your information and links below:
 ##### Pull Requests
 1. Main Issue
 - [AOC PR #1](https://github.com/ycechungAI/AOC2021/pull/6)
-- [AOC PR #2]()
-- [AOC PR #3]()
-- [AOC PR #4]()
-- [AOC PR #5]()
+- [AOC PR #2](https://github.com/ycechungAI/AOC2021/pull/7)
+- [AOC PR #3](https://github.com/ycechungAI/AOC2021/pull/8)
+- [AOC PR #4](https://github.com/ycechungAI/AOC2021/pull/9)
+- [AOC PR #5](https://github.com/ycechungAI/AOC2021/pull/10)
 2. secondary
 - [https://github.com/chengstone/cchess-zero/pull/17](https://github.com/chengstone/cchess-zero/pull/17)
 3. Others if I have time
