@@ -374,7 +374,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/pandanoxes/release-04-planning-21lk
-2. Progress: In Progress
+2. Progress: https://dev.to/pandanoxes/release-04-progress-3jji
 3. Release: In Progress
 
 ***
