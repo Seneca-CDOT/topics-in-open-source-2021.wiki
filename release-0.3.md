@@ -1112,3 +1112,24 @@ Add your information and links below:
 3. https://dev.to/yodacanada/release-03-code-review-40ii
 
 ***
+
+#### [Antonio Bennett](https://github.com/antonio-bennett)
+
+##### Issues
+
+* [Issue 1](https://github.com/Seneca-ICTOER/IPC144/issues/89)
+* [Issue 2] DNC
+
+##### Pull Requests
+
+1. [PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/104)
+2. [PR 2] DNC
+
+#### Code Reviews
+
+1. [Code Review 1](https://github.com/Seneca-ICTOER/IPC144/pull/119)
+2. [Code Review 2](https://github.com/Seneca-ICTOER/IPC144/pull/140)
+
+##### Blog Posts
+1. [Blog](https://dev.to/antoniobennett/reviewing-prs-3h67)
+***
