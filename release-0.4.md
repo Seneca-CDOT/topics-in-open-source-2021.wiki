@@ -137,9 +137,9 @@ Add your information and links below:
 - [AOC #3](https://github.com/ycechungAI/AOC2021/issues/3)
 - [AOC #4](https://github.com/ycechungAI/AOC2021/issues/4)
 - [AOC #5](https://github.com/ycechungAI/AOC2021/issues/5)
-2. secondary - finished
+2. secondary
 - [https://github.com/chengstone/cchess-zero/issues/16](https://github.com/chengstone/cchess-zero/issues/16)
-3. Working on if I have time
+3. Others
 - [Issue](https://github.com/Seneca-CDOT/telescope/issues/2497)
 - [Issue related](https://github.com/Seneca-CDOT/telescope/issues/2498)
 - [Issue related2](https://github.com/Seneca-CDOT/telescope/issues/2499)
@@ -152,12 +152,11 @@ Add your information and links below:
 - [AOC PR #5](https://github.com/ycechungAI/AOC2021/pull/10)
 2. secondary
 - [https://github.com/chengstone/cchess-zero/pull/17](https://github.com/chengstone/cchess-zero/pull/17)
-3. Others if I have time
 
 ##### Blog Posts
 1. [Planning - release-40-1-disaster-management](https://ycechung-opensource.blogspot.com/2021/12/release-40-1-disaster-management.html)
 1. [Progress - release-04-2-progress-and-backup](https://ycechung-opensource.blogspot.com/2021/12/release-04-2-progress-and-backup.html)
-1. [Release](https://student.blog.com/0.4-release)
+1. [Release - release-04-3-release](https://ycechung-opensource.blogspot.com/2021/12/release-04-3-release.html)
 
 ***
 
