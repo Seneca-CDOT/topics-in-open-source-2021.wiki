@@ -716,7 +716,7 @@ No PRs at the moment.
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/irenejoeunpark/planning-on-contribution-in-telescope-36o
 1. 
 1. 
 ***
