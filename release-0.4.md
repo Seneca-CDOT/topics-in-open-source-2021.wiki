@@ -684,3 +684,21 @@ No PRs at the moment.
 1.
 
 ***
+
+#### [kiennguyenchi](https://github.com/kiennguyenchi) - Chi Kien Nguyen
+
+##### Issues
+
+* https://github.com/mikaelacaron/brain-marks/issues/101
+
+##### Pull Requests
+
+* https://github.com/mikaelacaron/brain-marks/pull/102
+
+##### Blog Posts
+
+1. Planning: https://dev.to/kiennguyenchi/osd600-final-project-blog-1-lf7
+1. Progress: https://dev.to/kiennguyenchi/osd600-final-project-blog-2-i62
+1. Release: https://dev.to/kiennguyenchi/osd600-final-project-blog-3-43km
+
+***
