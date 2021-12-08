@@ -389,7 +389,7 @@ TBD
 ##### Pull Requests
 
 1. https://github.com/example/pull/1
-2. https://github.com/example2/pull/2
+2. https://github.com/Seneca-ICTOER/IPC144/pull/144
 
 ##### Blog Posts
 
