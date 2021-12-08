@@ -154,7 +154,7 @@ Add your information and links below:
 - [https://github.com/chengstone/cchess-zero/pull/17](https://github.com/chengstone/cchess-zero/pull/17)
 
 ##### Blog Posts
-1. [Planning - release-40-1-disaster-management](https://ycechung-opensource.blogspot.com/2021/12/release-40-1-disaster-management.html)
+1. [Planning - release-04-1-disaster-management](https://ycechung-opensource.blogspot.com/2021/12/release-40-1-disaster-management.html)
 1. [Progress - release-04-2-progress-and-backup](https://ycechung-opensource.blogspot.com/2021/12/release-04-2-progress-and-backup.html)
 1. [Release - release-04-3-release](https://ycechung-opensource.blogspot.com/2021/12/release-04-3-release.html)
 
