@@ -298,12 +298,12 @@ TBD
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/redxzeta/Awesome-Adoption/pull/240
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/vivianvu/osd600-preparing-for-the-final-release-39n4
-2. Progress: 
+2. Progress: https://dev.to/vivianvu/osd600-the-final-release-progress-4cg3
 3. Release: 
 
 ***
