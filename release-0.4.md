@@ -579,11 +579,11 @@ TBD
 ##### Issues 
 - https://github.com/Seneca-ICTOER/IPC144/issues/64
 ##### Pull Requests
-- 
+- https://github.com/Seneca-ICTOER/IPC144/pull/143
 ##### Blog Posts
 
 1. Planning: https://dev.to/okimotomizuho/planning-how-to-contribute-to-an-open-source-project-48o6
-1. Progress: -
+1. Progress: https://dev.to/okimotomizuho/progress-contribute-to-the-open-source-project-120c
 1. Release: -
 
 ***
