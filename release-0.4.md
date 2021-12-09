@@ -432,14 +432,12 @@ TBD
 
 ##### Pull Requests
 
-1. 
-1. 
-1. 
+1. https://github.com/lbdremy/solr-node-client/pull/306
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/andrewillomitzer/osd600-final-release-planning-55g4
-1. Progress: 
+1. Progress: https://dev.to/andrewillomitzer/release-04-progression-43ji
 1. Release: 
 
 ***
