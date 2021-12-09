@@ -188,16 +188,19 @@ TBD
 1. [Issue - SideBar Menu Duplication](https://github.com/Seneca-CDOT/telescope/issues/2527)
 2. [Issue - Weekly Commit Display](https://github.com/Seneca-CDOT/telescope/issues/2507)
 3. [Issue - Dashboard and Build Log](https://github.com/Seneca-CDOT/telescope/issues/2505)
+4. [Issue - Cache build log for current/previous build](https://github.com/Seneca-CDOT/telescope/issues/2535)
+5. [Issue - Korean Translation](https://github.com/humphd/have-fun-with-machine-learning/issues/28)
 
 ##### Pull Requests
 
 1. [Pull Request - SideBar Menu Duplication](https://github.com/Seneca-CDOT/telescope/pull/2530)
+2. [Pull Request - Korean Translation](https://github.com/humphd/have-fun-with-machine-learning/pull/29)
 
 ##### Blog Posts
 
 1. [Blog Post for Planning](https://dev.to/suhhee1011/planning-for-release-04-3h3e)
-2. [Blog Post for Progress](TBD)
-3. [Blog Post for Release](TBD)
+2. [Blog Post for Progress](https://dev.to/suhhee1011/progress-report-for-week-2-3f42)
+3. [Blog Post for Release](https://dev.to/suhhee1011/final-blog-post-for-release-04-3l6e)
 
 ***
 
