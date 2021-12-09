@@ -304,7 +304,7 @@ TBD
 
 1. Planning: https://dev.to/vivianvu/osd600-preparing-for-the-final-release-39n4
 2. Progress: https://dev.to/vivianvu/osd600-the-final-release-progress-4cg3
-3. Release: 
+3. Release: https://dev.to/vivianvu/osd600-the-final-release-el3
 
 ***
 #### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
