@@ -194,6 +194,7 @@ TBD
 ##### Pull Requests
 
 1. [Pull Request - SideBar Menu Duplication](https://github.com/Seneca-CDOT/telescope/pull/2530)
+2. [Pull Request - Weekly Commit Display](https://github.com/Seneca-CDOT/telescope/pull/2540)
 2. [Pull Request - Korean Translation](https://github.com/humphd/have-fun-with-machine-learning/pull/29)
 
 ##### Blog Posts
