@@ -102,8 +102,8 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1.
-2.
+1. https://github.com/Seneca-ICTOER/IPC144/pull/145
+2. https://github.com/Seneca-ICTOER/IPC144/pull/147
 
 ##### Blog Posts
 
