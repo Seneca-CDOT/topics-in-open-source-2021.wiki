@@ -167,17 +167,21 @@ Add your information and links below:
 
 ##### Issues
 
-TBD
+[Issue 1](https://github.com/Seneca-CDOT/telescope/issues/2240)
+[Issue 2](https://github.com/Seneca-CDOT/telescope/issues/2117)
+[Issue 3](https://github.com/Seneca-CDOT/telescope/issues/1408)
 
 ##### Pull Requests
 
-TBD
+[PR 1](https://github.com/Seneca-CDOT/telescope/pull/2524)
+[PR 2](https://github.com/Seneca-CDOT/telescope/pull/2548)
+[PR 3](https://github.com/Seneca-CDOT/telescope/pull/2531)
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/tuanthanh2067/planning-for-my-final-release-assignment-4be1
-1. Progress: TBD
-1. Release: TBD
+1. Progress: https://dev.to/tuanthanh2067/contributing-to-telescope-project-part-2-1o6e
+1. Release: https://dev.to/tuanthanh2067/contributing-to-telescope-project-part-3-65a
 
 ***
 ***
