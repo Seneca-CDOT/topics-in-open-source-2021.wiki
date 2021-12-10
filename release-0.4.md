@@ -421,7 +421,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/japneetsingh035/release-04-week-1-collaborating-on-open-source-projects-beginners-36po
-1. Progress: 
+1. Progress: https://dev.to/japneetsingh035/release-04-week-2-collaborating-on-open-source-projects-progress-57jb
 1. Release: 
 
 ***
