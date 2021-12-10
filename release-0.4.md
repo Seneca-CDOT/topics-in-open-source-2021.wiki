@@ -396,14 +396,14 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
+1. https://github.com/Seneca-CDOT/telescope/pull/2582
 2. https://github.com/Seneca-ICTOER/IPC144/pull/144
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/mqnguyen/release-04-part-1-43d5
 2. Progress: https://dev.to/mqnguyen/release-04-part-2-mp6
-3. Release: https://student.blog.com/0.4-release
+3. Release: https://dev.to/mqnguyen/release-04-part-3-29po
 
 ***
 
