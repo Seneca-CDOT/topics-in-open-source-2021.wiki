@@ -500,7 +500,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. https://github.com/GitSparTV/lua-patterns/pull/4
 
 ##### Blog Posts
 
