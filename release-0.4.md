@@ -109,7 +109,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/lyu4321/open-source-part-13-finding-issues-43gn
 2. Progress: https://dev.to/lyu4321/converting-raster-images-to-svgs-26ap
-3. Release: 
+3. Release: https://dev.to/lyu4321/finishing-up-release-04-2123
 
 ***
 #### [gusmccallum](https://github.com/gusmccallum) - Gus McCallum
