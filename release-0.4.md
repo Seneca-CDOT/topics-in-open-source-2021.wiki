@@ -606,7 +606,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/luigizaccagnini/planning-for-contributing-to-telescope-3iig
-1. Progress: 
+1. Progress: https://dev.to/luigizaccagnini/working-on-godaddy-terminus-2lpi
 1. Release: 
 
 ***
