@@ -167,15 +167,15 @@ Add your information and links below:
 
 ##### Issues
 
-[Issue 1](https://github.com/Seneca-CDOT/telescope/issues/2240)
-[Issue 2](https://github.com/Seneca-CDOT/telescope/issues/2117)
-[Issue 3](https://github.com/Seneca-CDOT/telescope/issues/1408)
+1. [Issue 1](https://github.com/Seneca-CDOT/telescope/issues/2240)
+1. [Issue 2](https://github.com/Seneca-CDOT/telescope/issues/2117)
+1. [Issue 3](https://github.com/Seneca-CDOT/telescope/issues/1408)
 
 ##### Pull Requests
 
-[PR 1](https://github.com/Seneca-CDOT/telescope/pull/2524)
-[PR 2](https://github.com/Seneca-CDOT/telescope/pull/2548)
-[PR 3](https://github.com/Seneca-CDOT/telescope/pull/2531)
+1. [PR 1](https://github.com/Seneca-CDOT/telescope/pull/2524)
+1. [PR 2](https://github.com/Seneca-CDOT/telescope/pull/2548)
+1. [PR 3](https://github.com/Seneca-CDOT/telescope/pull/2531)
 
 ##### Blog Posts
 
