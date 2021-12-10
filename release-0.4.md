@@ -397,7 +397,7 @@ TBD
 ##### Blog Posts
 
 1. Planning: https://dev.to/mqnguyen/release-04-part-1-43d5
-2. Progress: https://student.blog.com/0.4-progress
+2. Progress: https://dev.to/mqnguyen/release-04-part-2-mp6
 3. Release: https://student.blog.com/0.4-release
 
 ***
