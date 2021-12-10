@@ -89,6 +89,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/ar/prepping-for-04-2nb0
 2. Progress: https://dev.to/ar/04-progress-3jok
+3. Release: https://dev.to/ar/release-04-236b
 
 ***
 
