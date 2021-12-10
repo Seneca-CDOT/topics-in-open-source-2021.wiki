@@ -629,6 +629,7 @@ Add your information and links below:
 ##### Blog Posts
 
 1. Planning: https://dev.to/drew5494/contributing-to-telescope-release-04-1in7
+2. Release: https://dev.to/drew5494/squashing-and-merging-telescope-4i8h
 
 ***
 
