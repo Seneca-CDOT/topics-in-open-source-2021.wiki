@@ -1150,21 +1150,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/iamHrithikRaj/AMIMUN/issues/19
 2. https://github.com/TogaTech/helpful.js/issues/16
 3. https://github.com/stefanoskapa/SudokuBase/issues/9
-4. 
+4. https://github.com/Crease29/pageliner/issues/28
 
 ##### Pull Requests
 
 1. https://github.com/iamHrithikRaj/AMIMUN/pull/24
 2. https://github.com/TogaTech/helpful.js/pull/20/files
 3. https://github.com/stefanoskapa/SudokuBase/pull/13
-4. 
+4. https://github.com/Crease29/pageliner/pull/29
 
 ##### Blog Posts
 
 1. https://dev.to/derekjxy/first-hacktoberfest-contribution-2e8e
 2. https://dev.to/derekjxy/second-hacktoberfest-contribution-1o0p
 3. https://dev.to/derekjxy/third-hacktoberfest-contribution-4k5g
-4. 
+4. https://dev.to/derekjxy/fourth-hacktoberfest-contribution-3c8i
 
 ***
 #### [tpmai](https://github.com/BeAmazedVariable) - James Mai
