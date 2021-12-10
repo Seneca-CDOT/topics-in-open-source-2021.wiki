@@ -283,14 +283,13 @@ TBD
 ##### Pull Requests
 
 1. 
-1. 
-1. 
+2.https://github.com/vectorizedio/redpanda/pull/3028  
 
 ##### Blog Posts
 
 1. Planning: [Blog 1](https://medium.com/@aserputov/how-to-choose-a-sound-issue-on-github-to-continue-increasing-the-bits-of-knowledge-ae7d63a7b758)
 1. Progress: [Blog 2](https://medium.com/@aserputov/progress-report-for-the-last-assignment-d90f3d6fa9ac)
-1. Release: 
+1. Release:  [Blog 3](https://medium.com/@aserputov/mudblazor-blazor-webdev-input-placeholder-value-overlay-webframeworks-ec3c17e09fc2)
 
 ***
 
