@@ -434,7 +434,7 @@ Add your information and links below:
 
 ##### Issues
 
-* 
+* https://github.com/lbdremy/solr-node-client/issues/314
 * 
 * 
 
@@ -446,7 +446,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/andrewillomitzer/osd600-final-release-planning-55g4
 1. Progress: https://dev.to/andrewillomitzer/release-04-progression-43ji
-1. Release: 
+1. Release: https://dev.to/andrewillomitzer/my-final-week-of-open-source-at-seneca-em7
 
 ***
 #### [Yoda-Canada](https://github.com/Yoda-Canada) - Tengzhen Zhao
