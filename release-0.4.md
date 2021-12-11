@@ -220,7 +220,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. [Pull Request - ]()
+1. [Pull Request - What is changed?](https://github.com/nirajacharyaa/todo-app/pull/40)
 
 ##### Blog Posts
 
