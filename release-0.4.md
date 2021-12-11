@@ -768,3 +768,17 @@ No PRs at the moment.
 * https://dev.to/hphan9/second-pr-for-telescope-project-2639
 * https://dev.to/hphan9/progress-43na
 * 
+
+***
+#### [rclee91](https://github.com/rclee91) - Roxanne Lee
+
+#### Issues
+* https://github.com/redxzeta/Awesome-Adoption/issues/227
+
+#### Pull Requests
+* https://github.com/redxzeta/Awesome-Adoption/pull/249
+
+#### Blog Posts
+* 
+* 
+* 
