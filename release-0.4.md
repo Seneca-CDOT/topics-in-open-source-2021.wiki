@@ -626,7 +626,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/luigizaccagnini/planning-for-contributing-to-telescope-3iig
 1. Progress: https://dev.to/luigizaccagnini/working-on-godaddy-terminus-2lpi
-1. Release: 
+1. Release: https://dev.to/luigizaccagnini/progress-on-terminus-2389
 
 ***
 
