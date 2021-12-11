@@ -606,7 +606,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/okimotomizuho/planning-how-to-contribute-to-an-open-source-project-48o6
 1. Progress: https://dev.to/okimotomizuho/progress-contribute-to-the-open-source-project-120c
-1. Release: -
+1. Release: https://dev.to/okimotomizuho/result-contributing-to-a-open-source-project-3pfh
 
 ***
 
