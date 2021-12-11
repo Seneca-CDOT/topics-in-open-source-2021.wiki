@@ -654,9 +654,8 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. https://github.com/example/pull/1
-1. https://github.com/example2/pull/2
-1. https://github.com/example2/pull/3
+1. https://github.com/Seneca-CDOT/telescope/pull/2581
+1. https://github.com/Seneca-CDOT/telescope/pull/2596
 
 ##### Blog Posts
 
