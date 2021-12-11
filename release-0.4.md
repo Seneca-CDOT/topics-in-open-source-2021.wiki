@@ -426,13 +426,13 @@ Add your information and links below:
 
 * [Issue #1](https://github.com/EbookFoundation/free-programming-books/issues/6518)
 * [Issue #2](https://github.com/mdn/kuma/issues/8010)
-* [Issue #3](https://github.com/mdn/kuma/issues/8003)
+* [Issue #3](https://github.com/argyleink/open-props/issues/111)
 
 ##### Pull Requests
 
 1. [Pull Request #1](https://github.com/EbookFoundation/free-programming-books/pull/6641)
-1. 
-1. 
+2. [Pull Request #2](https://github.com/mdn/content/pull/11131)
+3. 
 
 ##### Blog Posts
 
