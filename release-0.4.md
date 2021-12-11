@@ -484,24 +484,25 @@ Add your information and links below:
 3. Release:  https://dev.to/yodacanada/release04-release-2e25
 
 ***
-
 #### [menghif](https://github.com/menghif) - Francesco Menghi
 
 ##### Issues
 
 1. https://github.com/Seneca-CDOT/telescope/issues/1778
-1. https://github.com/Seneca-CDOT/telescope/issues/2534
+2. https://github.com/Seneca-CDOT/telescope/issues/2563
+3. https://github.com/Seneca-CDOT/telescope/issues/2534
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/2545
-1. https://github.com/Seneca-CDOT/telescope/pull/2543
+2. https://github.com/Seneca-CDOT/telescope/pull/2572
+3. https://github.com/Seneca-CDOT/telescope/pull/2543
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/menghif/monorepo-tooling-4ebm
-1. Progress: ...
-1. Release: ...
+1. Progress: https://dev.to/menghif/transition-to-pnpm-4alf
+1. Release: https://dev.to/menghif/finishing-up-goj
 
 ***
 
