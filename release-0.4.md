@@ -469,7 +469,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/yodacanada/release-04-planning-1j89
 2. Progress: https://dev.to/yodacanada/release-04-progress-57do
-3. Release: 
+3. Release:  https://dev.to/yodacanada/release04-release-2e25
 
 ***
 
