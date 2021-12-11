@@ -781,3 +781,18 @@ No PRs at the moment.
 #### Blog Posts
 * [Planning and Progress](https://medium.com/@Roxanne.Lee/osd-0-4-planning-and-progress-20275e825c32)
 * [Release](https://medium.com/@Roxanne.Lee/0-4-release-and-reflection-626c4e68ee0f)
+
+***
+#### [abatomunkuev](https://github.com/abatomunkuev) - Andrei Batomunkuev
+
+#### Issues
+* https://github.com/microsoft/vscode-jupyter/issues/8530 - waiting for the VsCode maintainers response
+* https://github.com/pandas-dev/pandas/issues/44837 - Work in progress
+
+#### Pull Requests
+* Working on Pandas library issue
+
+#### Blog Posts
+* 
+*
+*
