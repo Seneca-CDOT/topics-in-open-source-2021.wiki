@@ -557,6 +557,7 @@ Add your information and links below:
 1. Planning: https://dev.to/oliverpham/initial-thoughts-on-a-zulips-issue-4job
 1. Progress: https://dev.to/oliverpham/my-progress-on-zulips-issue-5h1
 1. Release: https://dev.to/oliverpham/wrapping-zulips-issue-up-5abi
+1. Recap: https://dev.to/oliverpham/how-my-view-on-open-source-has-changed-1bpc
 
 ***
 
