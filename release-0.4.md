@@ -274,6 +274,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/jli/release-04-planning-278n
 2. Progress: https://dev.to/jli/release-04-progress-3o68
+3. Release:  https://dev.to/jli/release-04-release-10l6
 
 ***
 
