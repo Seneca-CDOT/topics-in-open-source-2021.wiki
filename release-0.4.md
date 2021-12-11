@@ -780,4 +780,4 @@ No PRs at the moment.
 
 #### Blog Posts
 * [Planning and Progress](https://medium.com/@Roxanne.Lee/osd-0-4-planning-and-progress-20275e825c32)
-* 
+* [Release](https://medium.com/@Roxanne.Lee/0-4-release-and-reflection-626c4e68ee0f)
