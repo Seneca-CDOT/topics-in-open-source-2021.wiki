@@ -299,6 +299,31 @@ Add your information and links below:
 
 ***
 
+#### [dhillonks](https://github.com/dhillonks) - Kunwarvir Dhillon
+
+##### Issues
+
+1. https://github.com/Seneca-CDOT/telescope/issues/2537
+2. https://github.com/Seneca-CDOT/telescope/issues/2533
+3. https://github.com/Seneca-CDOT/telescope/issues/2560
+4. https://github.com/Seneca-CDOT/telescope/issues/2564
+
+##### Pull Requests
+
+1. https://github.com/Seneca-CDOT/telescope/pull/2558
+2. https://github.com/Seneca-CDOT/telescope/pull/2561
+3. https://github.com/Seneca-CDOT/satellite/pull/21
+4. https://github.com/Seneca-CDOT/satellite/pull/22
+5. https://github.com/Seneca-CDOT/telescope/pull/2576
+
+##### Blog Posts
+
+1. Planning: https://dev.to/dhillonks/contributing-to-telescope-the-plan-5bdm
+2. Progress: https://dev.to/dhillonks/contributing-to-telescope-the-update-pj6
+3. Release:  https://dev.to/dhillonks/contributing-to-telescope-wrapping-up-04-e7l
+
+***
+
 #### [hlavu](https://github.com/hlavu) - Vivian Vu
 
 ##### Issues
