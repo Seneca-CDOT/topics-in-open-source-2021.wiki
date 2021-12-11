@@ -537,7 +537,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/minhhang107/planning-for-a-new-feature-25dp
 1. Progress: https://dev.to/minhhang107/release-04-progress-on-a-new-way-to-subscribe-3ajf
-1. Release: tbd
+1. Release: https://dev.to/minhhang107/the-final-release-576n
 
 ***
 
