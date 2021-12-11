@@ -432,7 +432,7 @@ Add your information and links below:
 
 1. [Pull Request #1](https://github.com/EbookFoundation/free-programming-books/pull/6641)
 2. [Pull Request #2](https://github.com/mdn/content/pull/11131)
-3. 
+3. [Pull Request #3](https://github.com/argyleink/open-props/pull/122)
 
 ##### Blog Posts
 
