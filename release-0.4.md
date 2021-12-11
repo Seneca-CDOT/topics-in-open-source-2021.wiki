@@ -664,13 +664,11 @@ No PRs at the moment.
 
 * https://github.com/Seneca-CDOT/telescope/issues/2550
 * https://github.com/VishalIITP/CodepeakSuperDuper/issues/13
-* 
 
 ##### Pull Requests
 
 1. https://github.com/Seneca-CDOT/telescope/pull/2552
-1. 
-1. 
+1. https://github.com/VishalIITP/CodepeakSuperDuper/pull/21
 
 ##### Blog Posts
 
