@@ -425,7 +425,6 @@ Add your information and links below:
 ##### Issues
 
 * [Issue #1](https://github.com/EbookFoundation/free-programming-books/issues/6518)
-* [Issue #2](https://github.com/tldraw/tldraw/issues/404)
 * [Issue #3](https://github.com/tldraw/tldraw/issues/350)
 * [Issue #4](https://github.com/mdn/kuma/issues/8010)
 * [Issue #5](https://github.com/mdn/kuma/issues/8003)
@@ -440,7 +439,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/japneetsingh035/release-04-week-1-collaborating-on-open-source-projects-beginners-36po
 1. Progress: https://dev.to/japneetsingh035/release-04-week-2-collaborating-on-open-source-projects-progress-57jb
-1. Release: 
+1. Final: https://dev.to/japneetsingh035/release-04-week-2-collaborating-on-open-source-projects-final-3a1c
 
 ***
 #### [andrewillomitzer](https://github.com/AndreWillomitzer) - Andre Willomitzer
