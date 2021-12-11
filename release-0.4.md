@@ -320,17 +320,19 @@ Add your information and links below:
 
 ##### Issues
 
-* in process
+* https://github.com/Seneca-ICTOER/IPC144/issues/65
+* https://github.com/Seneca-ICTOER/IPC144/issues/125
 
 ##### Pull Requests
 
-1. in process
+1. https://github.com/Seneca-ICTOER/IPC144/pull/148
+2. https://github.com/Seneca-ICTOER/IPC144/pull/149
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/tcvan0707/release-04-my-plan-1b21
-2. Progress: in process
-3. Release: in process
+2. https://dev.to/tcvan0707/release-04-my-progress-5eka
+3. https://dev.to/tcvan0707/release-04-final-36lf
 
 ***
 #### [TueNguyen2911](https://github.com/TueNguyen2911) - Tue Nguyen
@@ -348,24 +350,9 @@ Add your information and links below:
 1. Planning: https://dev.to/tuenguyen2911_67/initial-progress-for-release-04-1gbl
 2. Progress: in process
 3. Release: in process
-***
-#### [tcvan0707](https://github.com/tcvan0707) - Thanh Cong Van
-
-##### Issues
-
-* in process
-
-##### Pull Requests
-
-1. in process
-
-##### Blog Posts
-
-1. Planning: https://dev.to/tcvan0707/release-04-my-plan-1b21
-2. Progress: in process
-3. Release: in process
 
 ***
+
 #### [Kevan-Y](https://github.com/Kevan-Y]) - Kevan Yang
 
 ##### Issues
