@@ -779,6 +779,5 @@ No PRs at the moment.
 * https://github.com/redxzeta/Awesome-Adoption/pull/249
 
 #### Blog Posts
-* 
-* 
+* [Planning and Progress](https://medium.com/@Roxanne.Lee/osd-0-4-planning-and-progress-20275e825c32)
 * 
