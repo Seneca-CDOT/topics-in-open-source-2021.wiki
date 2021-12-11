@@ -758,10 +758,12 @@ No PRs at the moment.
 #### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/2413
+* https://github.com/Seneca-CDOT/telescope/issues/1897
 
 #### Pull Requests
 
 * https://github.com/Seneca-CDOT/telescope/pull/2575
+* https://github.com/Seneca-CDOT/telescope/pull/2598
 
 #### Blog Posts
 
