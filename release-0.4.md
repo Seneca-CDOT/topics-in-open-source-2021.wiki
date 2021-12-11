@@ -383,7 +383,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/pandanoxes/release-04-planning-21lk
 2. Progress: https://dev.to/pandanoxes/release-04-progress-3jji
-3. Release: In Progress
+3. Release: https://dev.to/pandanoxes/release-04-release-42f6
 
 ***
 
