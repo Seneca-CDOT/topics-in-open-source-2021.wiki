@@ -696,7 +696,7 @@ No PRs at the moment.
 
 ##### Blog Posts
 
-1. 
+1. https://dev.to/nguyenhung15913/planning-for-last-release-2kld
 1. 
 1.
 
