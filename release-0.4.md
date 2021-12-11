@@ -800,7 +800,7 @@ No PRs at the moment.
 *
 
 ***
-#### [abatomunkuev](https://github.com/abatomunkuev) - Jia Hua Zou
+#### [JiaHua-Zou](https://github.com/JiaHua-Zou?tab=repositories) - Jia Hua Zou
 
 #### Issues
 * https://github.com/redxzeta/Awesome-Adoption/issues/241
