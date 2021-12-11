@@ -798,3 +798,17 @@ No PRs at the moment.
 * 
 *
 *
+
+***
+#### [abatomunkuev](https://github.com/abatomunkuev) - Jia Hua Zou
+
+#### Issues
+* https://github.com/redxzeta/Awesome-Adoption/issues/241
+
+#### Pull Requests
+*
+
+#### Blog Posts
+* [Planning](https://medium.com/@jhzou/osd600-final-release-0-4-planning-328efa5d2ea4)
+*
+*
