@@ -660,8 +660,8 @@ Add your information and links below:
 ##### Blog Posts
 
 1. [Planning](https://dev.to/belokond/reviving-an-old-feature-request-in-telescope-of2)
-1. [Progress]() 
-1. [Release]()
+1. [Progress](https://dev.to/belokond/giving-some-updates-for-my-contribution-for-telescope-3ndf) 
+1. [Release](https://dev.to/belokond/wrapping-up-video-feeds-for-telescope-1fk1)
 
 ***
 
