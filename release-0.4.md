@@ -432,7 +432,7 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. 
+1. [Pull Request #1](https://github.com/EbookFoundation/free-programming-books/pull/6641)
 1. 
 1. 
 
