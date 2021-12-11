@@ -507,7 +507,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/gmotgit/release-04-implementing-a-feature-3j5p
 1. Progress: https://dev.to/gmotgit/update-on-release-04-582j
-1. Release: tbd
+1. Release: https://dev.to/gmotgit/finish-line-eok
 
 ***
 
