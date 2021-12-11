@@ -120,13 +120,13 @@ Add your information and links below:
 
 ##### Pull Requests
 
-* [PR](#)
+* [PR](https://github.com/BespokeSynth/BespokeSynth/pull/684)
 
 ##### Blog Posts
 
 1. [Planning](https://dev.to/gusmccallum/bespoke-juce-2b75)
 1. [Progress](https://dev.to/gusmccallum/jucey-details-2ed0)
-1. [Release](https://student.blog.com/0.4-release)
+1. [Release](https://dev.to/gusmccallum/apres-midi-2i5d)
 
 ***
 #### [ycechungAI](https://github.com/ycechungAI) - Eugene Chung
