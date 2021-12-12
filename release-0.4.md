@@ -813,3 +813,18 @@ No PRs at the moment.
 * [Planning](https://medium.com/@jhzou/osd600-final-release-0-4-planning-328efa5d2ea4)
 *
 *
+***
+#### [Duc](https://github.com/dukemanh) - Duc Bui Manh
+
+
+#### Pull Requests
+
+* https://github.com/DukeManh/scoped-actions
+* https://github.com/Seneca-CDOT/telescope/pull/2593
+* https://github.com/Seneca-CDOT/telescope/pull/2594
+
+#### Blog Posts
+
+* https://dev.to/dukemanh/run-prettier-eslint-on-changed-files-and-run-tests-on-changed-workspaces-25n8
+* https://dev.to/dukemanh/osd600-final-release-2pl
+* https://dev.to/dukemanh/thoughts-on-osd690-428b
