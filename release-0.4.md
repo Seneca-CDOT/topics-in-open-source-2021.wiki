@@ -770,7 +770,7 @@ No PRs at the moment.
 
 * https://dev.to/hphan9/second-pr-for-telescope-project-2639
 * https://dev.to/hphan9/progress-43na
-* 
+* https://dev.to/hphan9/the-final-result-4ffj
 
 ***
 #### [rclee91](https://github.com/rclee91) - Roxanne Lee
