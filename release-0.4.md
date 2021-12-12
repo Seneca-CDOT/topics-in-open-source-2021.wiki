@@ -591,7 +591,7 @@ Add your information and links below:
 
 1. Planning: https://dev.to/romanrezinkin/dps909-release-04-post-1-5f3a
 1. Progress: https://dev.to/romanrezinkin/dps909-release-04-week-2-progress-update-2e1c
-1. Release: -
+1. Release: https://dev.to/romanrezinkin/dps909-release-04-week-3-final-update-5bkj
 
 ***
 ***
