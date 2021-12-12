@@ -368,13 +368,14 @@ Add your information and links below:
 
 ##### Pull Requests
 
-1. in process
+1. https://github.com/Seneca-CDOT/telescope/pull/2541
+2. https://github.com/Seneca-CDOT/telescope/pull/2585
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/tuenguyen2911_67/initial-progress-for-release-04-1gbl
-2. Progress: in process
-3. Release: in process
+2. Progress: https://dev.to/tuenguyen2911_67/progress-on-release-04-26ik
+3. Release: https://dev.to/tuenguyen2911_67/final-progress-update-3ojp
 
 ***
 
