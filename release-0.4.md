@@ -284,11 +284,10 @@ Add your information and links below:
 
 * https://github.com/MudBlazor/MudBlazor/issues/3486
 * https://github.com/vectorizedio/redpanda/issues/2879
-* 
 
 ##### Pull Requests
 
-1. 
+1.https://github.com/MudBlazor/MudBlazor/pull/3535
 2.https://github.com/vectorizedio/redpanda/pull/3028  
 
 ##### Blog Posts
