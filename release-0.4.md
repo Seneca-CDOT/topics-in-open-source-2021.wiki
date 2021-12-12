@@ -234,23 +234,24 @@ Add your information and links below:
 
 ##### Issues
 
-* Issue Telescope#2489: [https://github.com/Seneca-CDOT/telescope/issues/2489](https://github.com/Seneca-CDOT/telescope/issues/2489)
-* Issue vercel/swr#1683: [https://github.com/vercel/swr/issues/1683](https://github.com/vercel/swr/issues/1683)
-* 
+* [Issue Telescope#2489](https://github.com/Seneca-CDOT/telescope/issues/2489)
+* [Issue vercel/swr#1683](https://github.com/vercel/swr/issues/1683)
+* [Issue microsoft/TypeScript#46824](https://github.com/microsoft/TypeScript/issues/46824)
 
 ##### Pull Requests
 
-1. PR Telescope#2522: [https://github.com/Seneca-CDOT/telescope/pull/2522](https://github.com/Seneca-CDOT/telescope/pull/2522)
-1. PR vercel/swr#1690: [https://github.com/vercel/swr/pull/1690](https://github.com/vercel/swr/pull/1690)
-1. PR vercel/swr#1691: [https://github.com/vercel/swr/pull/1691](https://github.com/vercel/swr/pull/1691)
-1. PR vercel/swr-site#190: [https://github.com/vercel/swr-site/pull/190](https://github.com/vercel/swr-site/pull/190)
-1.
+1. [PR Telescope#2522](https://github.com/Seneca-CDOT/telescope/pull/2522)
+1. [PR vercel/swr#1690](https://github.com/vercel/swr/pull/1690)
+1. [PR vercel/swr#1691](https://github.com/vercel/swr/pull/1691)
+1. [PR vercel/swr-site#190](https://github.com/vercel/swr-site/pull/190)
+1. [PR microsoft/TypeScript#47116](https://github.com/microsoft/TypeScript/pull/47116)
 
 ##### Blog Posts
 
-1. Planning: [https://blog.andrewnt.dev/post/osd-600-release-0.4.1](https://blog.andrewnt.dev/post/osd-600-release-0.4.1)
-1. Progress: [https://blog.andrewnt.dev/post/osd-600-release-0.4.2](https://blog.andrewnt.dev/post/osd-600-release-0.4.2)
-1. Release: 
+1. [Planning](https://blog.andrewnt.dev/post/osd-600-release-0.4.1)
+1. [Progress](https://blog.andrewnt.dev/post/osd-600-release-0.4.2)
+1. [Release](https://blog.andrewnt.dev/post/osd-600-release-0.4.3)
+1. [Parting](https://blog.andrewnt.dev/post/osd-600-the-experience)
 
 ***
 
