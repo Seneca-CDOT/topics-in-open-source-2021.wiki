@@ -829,6 +829,7 @@ No PRs at the moment.
 * https://dev.to/dukemanh/osd600-final-release-2pl
 * https://dev.to/dukemanh/thoughts-on-osd690-428b
 
+***
 #### [James Mai](https://github.com/tpmai22) - James Mai
 
 
