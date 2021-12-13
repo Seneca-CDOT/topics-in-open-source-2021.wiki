@@ -251,7 +251,7 @@ Add your information and links below:
 1. [Planning](https://blog.andrewnt.dev/post/osd-600-release-0.4.1)
 1. [Progress](https://blog.andrewnt.dev/post/osd-600-release-0.4.2)
 1. [Release](https://blog.andrewnt.dev/post/osd-600-release-0.4.3)
-1. [Parting](https://blog.andrewnt.dev/post/osd-600-the-experience)
+1. [Parting](http://blog.andrewnt.dev/post/osd600-the-experience)
 
 ***
 
