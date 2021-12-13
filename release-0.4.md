@@ -699,7 +699,7 @@ No PRs at the moment.
 
 1. https://dev.to/nguyenhung15913/planning-for-last-release-2kld
 1. https://dev.to/nguyenhung15913/progress-for-release-04-2f46
-1.
+1. https://dev.to/nguyenhung15913/release-04-final-step-3o91
 
 ***
 
