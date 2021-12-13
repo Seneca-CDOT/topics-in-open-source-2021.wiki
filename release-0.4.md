@@ -828,3 +828,18 @@ No PRs at the moment.
 * https://dev.to/dukemanh/run-prettier-eslint-on-changed-files-and-run-tests-on-changed-workspaces-25n8
 * https://dev.to/dukemanh/osd600-final-release-2pl
 * https://dev.to/dukemanh/thoughts-on-osd690-428b
+
+#### [James Mai](https://github.com/tpmai22) - James Mai
+
+
+#### Issues
+* https://github.com/Seneca-CDOT/telescope/issues/2569
+
+#### Pull Requests
+*
+
+#### Blog Posts
+* [Planning](https://dev.to/beamazedvariable/release-04-planning-212)
+* [Progressing](https://dev.to/beamazedvariable/release-04-progressing-25l2)
+*
+
