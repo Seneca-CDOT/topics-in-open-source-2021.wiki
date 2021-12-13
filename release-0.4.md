@@ -844,3 +844,20 @@ No PRs at the moment.
 * [Progressing](https://dev.to/beamazedvariable/release-04-progressing-25l2)
 *
 
+***
+#### [Trang Nguyen](https://github.com/trangntt-016) - James Mai
+
+
+#### Issues
+* https://github.com/assertj/assertj-core/issues/2411
+* https://github.com/Seneca-ICTOER/IPC144/issues/124
+
+#### Pull Requests
+* https://github.com/Seneca-ICTOER/IPC144/pull/131
+* https://github.com/assertj/assertj-core/pull/2427
+
+#### Blog Posts
+* [Planning](https://tracy016.medium.com/osd600-release-0-9f39cf7200c1)
+* [Progressing](https://tracy016.medium.com/osd600-5dfd8e67e2ad)
+* [Release](https://tracy016.medium.com/osd600-release-0-4-4479551971f)
+
