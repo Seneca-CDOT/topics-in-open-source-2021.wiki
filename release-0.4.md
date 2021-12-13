@@ -837,12 +837,12 @@ No PRs at the moment.
 * https://github.com/Seneca-CDOT/telescope/issues/2569
 
 #### Pull Requests
-*
+* https://github.com/Seneca-CDOT/telescope/pull/2600/files#diff-385ce74534c40abd35fec7213380832f3dc70f6fde77edc3f1fd2704b688ab51R112
 
 #### Blog Posts
 * [Planning](https://dev.to/beamazedvariable/release-04-planning-212)
 * [Progressing](https://dev.to/beamazedvariable/release-04-progressing-25l2)
-*
+* [Finish](https://dev.to/beamazedvariable/release-04-unfinish-work-4mi2)
 
 ***
 #### [Trang Nguyen](https://github.com/trangntt-016) - James Mai
