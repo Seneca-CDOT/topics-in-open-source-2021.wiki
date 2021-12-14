@@ -805,12 +805,12 @@ No PRs at the moment.
 * https://github.com/redxzeta/Awesome-Adoption/issues/241
 
 #### Pull Requests
-*
+* https://github.com/redxzeta/Awesome-Adoption/pull/260
 
 #### Blog Posts
 * [Planning](https://medium.com/@jhzou/osd600-final-release-0-4-planning-328efa5d2ea4)
-*
-*
+* [Progress](https://medium.com/@jhzou/progress-fd462e0f5f1f)
+* {work in progress]
 ***
 #### [Duc](https://github.com/dukemanh) - Duc Bui Manh
 
