@@ -789,15 +789,13 @@ No PRs at the moment.
 #### [abatomunkuev](https://github.com/abatomunkuev) - Andrei Batomunkuev
 
 #### Issues
-* https://github.com/microsoft/vscode-jupyter/issues/8530 - waiting for the VsCode maintainers response
 * https://github.com/pandas-dev/pandas/issues/44837 - Work in progress
 
 #### Pull Requests
 * Working on Pandas library issue
 
 #### Blog Posts
-* 
-*
+* https://medium.com/@andreibatomunkuev/open-source-development-assignment-mission-impossible-part-1-a56ae50f7d0a
 *
 
 ***
