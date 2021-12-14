@@ -971,13 +971,17 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 ##### Issues
 
-* [Issue 1](https://github.com/SuperFola/pataro/issues/13)
-* [Issue 2](https://github.com/Cockatrice/Cockatrice/issues/4332)
+* [Issue 1](https://github.com/Cockatrice/Cockatrice/issues/4332)
+* [Issue 2](https://github.com/o3de/o3de/issues/5853)
+* [Issue 3](https://github.com/radicle-dev/radicle-upstream/issues/2630)
+* [Issue 4](https://github.com/anime-skip/web-extension/issues/197)
 
 ##### Pull Requests
-1. TODO
-2. [PR 2](https://github.com/Cockatrice/Cockatrice/pull/4455)
 
+1. [PR 1](https://github.com/Cockatrice/Cockatrice/pull/4455)
+1. [PR 2](https://github.com/o3de/o3de/pull/6159)
+1. [PR 3](https://github.com/radicle-dev/radicle-upstream/pull/2657)
+1. [PR 4](https://github.com/anime-skip/web-extension/pull/198)
 
 ##### Blog Posts
 
@@ -987,6 +991,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. [Blog 4](https://dev.to/gusmccallum/hacktoberfest-4-25bo)
 5. [Blog 5](https://dev.to/gusmccallum/hacktoberfest-5-6cp)
 6. [Blog 6](https://dev.to/gusmccallum/hacktoberfest-6-51mj)
+7. [Blog 7](https://dev.to/gusmccallum/release-02-ii-17i7)
 ***
 
 
