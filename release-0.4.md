@@ -811,7 +811,7 @@ No PRs at the moment.
 #### Blog Posts
 * [Planning](https://medium.com/@jhzou/osd600-final-release-0-4-planning-328efa5d2ea4)
 * [Progress](https://medium.com/@jhzou/progress-fd462e0f5f1f)
-* {work in progress]
+* [Release](https://medium.com/@jhzou/release-48a22fa92eef)
 ***
 #### [Duc](https://github.com/dukemanh) - Duc Bui Manh
 
