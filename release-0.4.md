@@ -797,7 +797,7 @@ No PRs at the moment.
 
 #### Blog Posts
 * https://medium.com/@andreibatomunkuev/open-source-development-assignment-mission-impossible-part-1-a56ae50f7d0a
-*
+* https://medium.com/@andreibatomunkuev/f0c3438381ea
 
 ***
 #### [JiaHua-Zou](https://github.com/JiaHua-Zou?tab=repositories) - Jia Hua Zou
