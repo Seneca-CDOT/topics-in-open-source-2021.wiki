@@ -859,3 +859,17 @@ No PRs at the moment.
 * [Progressing](https://tracy016.medium.com/osd600-5dfd8e67e2ad)
 * [Release](https://tracy016.medium.com/osd600-release-0-4-4479551971f)
 
+***
+#### [Antonio Bennett](https://github.com/Antonio-Bennett)
+
+
+#### Issue
+* https://github.com/aquelemiguel/parrot/issues/47
+
+#### Pull Request
+* https://github.com/aquelemiguel/parrot/pull/56
+
+#### Blog Posts
+* [Planning](https://dev.to/antoniobennett/prepping-prs-ifg)
+* [Progressing/Release](https://dev.to/antoniobennett/pr-update-jin)
+* [Final Thoughts](https://dev.to/antoniobennett/final-thoughts-on-pr-planning-pim)
