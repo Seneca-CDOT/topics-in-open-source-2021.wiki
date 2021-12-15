@@ -1137,18 +1137,21 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://github.com/befreestudios-io/web-components-sandbox/issues/5
 2. https://github.com/dschandrasekara/learn-typescript/issues/86
 3. https://github.com/trebol-ecommerce/ngx-trebol-frontend/issues/80
+4. https://github.com/redxzeta/Awesome-Adoption/issues/255
 
 ##### Pull Requests
 
 1. https://github.com/befreestudios-io/web-components-sandbox/pull/7
 2. https://github.com/dschandrasekara/learn-typescript/pull/93
 3. https://github.com/trebol-ecommerce/ngx-trebol-frontend/pull/95
+4. https://github.com/redxzeta/Awesome-Adoption/pull/263
 
 ##### Blog Posts
 
 1. https://dev.to/tcvan0707/osd600-hacktoberfest-1-552c
 2. https://dev.to/tcvan0707/osd600-hacktoberfest-2-1fmk
 3. https://dev.to/tcvan0707/osd600-hacktoberfest-3-15li
+4. https://dev.to/tcvan0707/release-02-update-5111
 
 ***
 #### [Xiongye Jiang](https://github.com/DerekJxy) - Xiongye Jiang
