@@ -880,10 +880,10 @@ No PRs at the moment.
 * https://github.com/microsoft/qlib/issues/691
 
 #### Code Review
-1. 
+1. https://github.com/Seneca-CDOT/telescope/pull/2615
 
 #### Pull Requests
-1.https://github.com/Seneca-CDOT/telescope/pull/2619
+1. https://github.com/Seneca-CDOT/telescope/pull/2619
 
 #### Blog Posts
 * [Planning](https://dev.to/qiwenyu/osd600-release-04-plan-2le5)
