@@ -564,17 +564,13 @@ Add your information and links below:
 
 #### [sirinoks](https://github.com/sirinoks) - Alex Romanova
 
-##### Issues
--
-
-##### Pull Requests
--
+##### Attempted repo
+ * https://github.com/gempir/gempbot
 
 ##### Blog Posts
 
 1. Planning: https://dev.to/sirinoks/going-into-unknown-3fbf
-1. Progress: -
-1. Release: -
+1. Progress: https://dev.to/sirinoks/failed-3dec
 
 ***
 ***
