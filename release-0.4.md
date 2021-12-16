@@ -722,10 +722,12 @@ No PRs at the moment.
 ##### Issues
 
 * https://github.com/Seneca-CDOT/telescope/issues/2583
+* https://github.com/felvin-search/instant-apps/issues/237
 
 ##### Pull Requests
 
 * https://github.com/Seneca-CDOT/telescope/pull/2624
+* https://github.com/felvin-search/instant-apps/pull/276
 
 ##### Blog Posts
 
