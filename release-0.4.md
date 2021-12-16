@@ -731,7 +731,7 @@ No PRs at the moment.
 
 1. [Planning](https://dev.to/irenejoeunpark/planning-on-contribution-in-telescope-36o)
 1. [Progressing](https://dev.to/irenejoeunpark/working-on-telescope-issues-3c9n)
-1. [Finishing]()
+1. [Finishing](https://dev.to/irenejoeunpark/release-04-unfinished-but-to-be-continued-179e)
 ***
 #### [Reza9472](https://github.com/Reza9472) - Reza Poursafa
 
