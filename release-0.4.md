@@ -878,6 +878,8 @@ No PRs at the moment.
 #### Issues
 * https://github.com/IBM/compliance-trestle/issues/883
 * https://github.com/microsoft/qlib/issues/691
+* https://github.com/Seneca-CDOT/telescope/issues/2521
+* https://github.com/Seneca-CDOT/telescope/issues/2511
 
 #### Code Review
 1. https://github.com/Seneca-CDOT/telescope/pull/2615
