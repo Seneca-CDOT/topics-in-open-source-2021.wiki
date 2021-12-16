@@ -910,3 +910,18 @@ No PRs at the moment.
 * [Progressing front end](https://dev.to/amasianalbandian/planning-a-feature-enhancement-continued-3-o6c)
 
 ***
+
+#### [Xiongye Jiang](https://github.com/DerekJxy?tab=repositories) - Xiongye Jiang
+
+#### Issues
+* https://github.com/nirajacharyaa/todo-app/issues/41
+
+#### Pull Requests
+* https://github.com/nirajacharyaa/todo-app/pull/42
+
+#### Blog Posts
+* [Planning](https://dev.to/derekjxy/preparing-for-the-release-04-2gjo)
+* [Progressing](https://dev.to/derekjxy/progress-of-release-04-51gc)
+* [Release](https://dev.to/derekjxy/release-of-final-assignment-6g3)
+
+***
