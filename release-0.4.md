@@ -889,5 +889,5 @@ No PRs at the moment.
 
 #### Blog Posts
 * [Planning](https://dev.to/qiwenyu/osd600-release-04-plan-2le5)
-* [Progress]()
-* [Release]()
+* [Progress](https://dev.to/qiwenyu/osd600-release-04-progress-27f5)
+* [Release](https://dev.to/qiwenyu/osd600-release-04-release-and-final-thoughts-3ddg)
