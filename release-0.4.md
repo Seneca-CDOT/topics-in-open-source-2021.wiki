@@ -870,3 +870,11 @@ No PRs at the moment.
 * [Planning](https://dev.to/antoniobennett/prepping-prs-ifg)
 * [Progressing/Release](https://dev.to/antoniobennett/pr-update-jin)
 * [Final Thoughts](https://dev.to/antoniobennett/final-thoughts-on-pr-planning-pim)
+
+***
+#### [Qiwen Yu](https://github.com/Qiwen-Yu)
+
+
+#### Issues
+* https://github.com/IBM/compliance-trestle/issues/883
+* https://github.com/Seneca-ICTOER/IPC144/issues/124
