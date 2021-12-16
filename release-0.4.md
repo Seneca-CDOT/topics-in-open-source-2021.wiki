@@ -721,17 +721,17 @@ No PRs at the moment.
 
 ##### Issues
 
-* 
+* https://github.com/Seneca-CDOT/telescope/issues/2583
 
 ##### Pull Requests
 
-* 
+* https://github.com/Seneca-CDOT/telescope/pull/2624
 
 ##### Blog Posts
 
-1. [https://dev.to/irenejoeunpark/planning-on-contribution-in-telescope-36o]
-1. 
-1. 
+1. [Planning](https://dev.to/irenejoeunpark/planning-on-contribution-in-telescope-36o)
+1. [Progressing](https://dev.to/irenejoeunpark/working-on-telescope-issues-3c9n)
+1. [Finishing]()
 ***
 #### [Reza9472](https://github.com/Reza9472) - Reza Poursafa
 
