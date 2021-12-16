@@ -877,12 +877,15 @@ No PRs at the moment.
 
 #### Issues
 * https://github.com/IBM/compliance-trestle/issues/883
-* https://github.com/Seneca-ICTOER/IPC144/issues/124
+* https://github.com/microsoft/qlib/issues/691
 
-####
+#### Code Review
+1. 
 
 #### Pull Requests
-
+1.
 
 #### Blog Posts
 * [Planning](https://dev.to/qiwenyu/osd600-release-04-plan-2le5)
+* [Progress]()
+* [Release]()
