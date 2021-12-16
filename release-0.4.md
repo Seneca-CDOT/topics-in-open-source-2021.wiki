@@ -891,3 +891,22 @@ No PRs at the moment.
 * [Planning](https://dev.to/qiwenyu/osd600-release-04-plan-2le5)
 * [Progress](https://dev.to/qiwenyu/osd600-release-04-progress-27f5)
 * [Release](https://dev.to/qiwenyu/osd600-release-04-release-and-final-thoughts-3ddg)
+
+***
+#### [AmasiaNalbandian](https://github.com/AmasiaNalbandian) - Amasia Nalbandian
+
+
+#### Issues
+* https://github.com/Seneca-CDOT/telescope/issues/2110
+
+#### Pull Requests
+* [PR for the search by date (I think i'm closing this one)](https://github.com/Seneca-CDOT/telescope/pull/2584)
+* [PR for the backend](https://github.com/Seneca-CDOT/telescope/pull/2617)
+* [PR for the front end... just rough for now](https://github.com/AmasiaNalbandian/telescope/pull/1)
+
+#### Blog Posts
+* [Planning](https://dev.to/amasianalbandian/planning-a-feature-enhancement-20op)
+* [Progressing/Release backend](https://dev.to/amasianalbandian/planning-a-feature-enhancement-continued-4j75)
+* [Progressing front end](https://dev.to/amasianalbandian/planning-a-feature-enhancement-continued-3-o6c)
+
+***
