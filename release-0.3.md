@@ -1131,5 +1131,7 @@ Add your information and links below:
 2. [Code Review 2](https://github.com/Seneca-ICTOER/IPC144/pull/140)
 
 ##### Blog Posts
-1. [Blog](https://dev.to/antoniobennett/reviewing-prs-3h67)
+1. [Issue 1](https://dev.to/antoniobennett/release-03-seneca-ictoeripc144-2n2l)
+2. [Issue 2](https://dev.to/antoniobennett/pure-js-is-hard-3-56m6)
+3. [Reviews Blog](https://dev.to/antoniobennett/reviewing-prs-3h67)
 ***
