@@ -927,3 +927,19 @@ No PRs at the moment.
 * [Release](https://dev.to/derekjxy/release-of-final-assignment-6g3)
 
 ***
+***
+
+#### [ritikbheda](https://github.com/ritikbheda) - Ritik Bheda
+
+#### Issues
+* https://github.com/sindresorhus/ts-extras/issues/2
+
+#### Pull Requests
+* https://github.com/sindresorhus/ts-extras/pull/24
+
+#### Blog Posts
+* [Planning](https://dev.to/ritikbheda/planning-for-release-04-1de4)
+* [Progressing](https://dev.to/ritikbheda/preparing-for-release-04-3564)
+* [Release](https://dev.to/ritikbheda/final-release-04-2in8)
+
+***
