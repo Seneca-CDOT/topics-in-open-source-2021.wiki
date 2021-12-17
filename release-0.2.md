@@ -417,15 +417,15 @@ Please add a section for yourself to this document, copy/pasting the template be
 
 1. https://github.com/grzi/scion/issues/193
 2. https://github.com/aquelemiguel/parrot/issues/10
-3. (upcoming)
-4. (upcoming)
+3. https://github.com/ynn1k/simple-js-tasklist/issues/4
+4. https://github.com/ynn1k/simple-js-tasklist/issues/3
 
 ##### Pull Requests
 
 1. https://github.com/grzi/scion/pull/198
 2. https://github.com/aquelemiguel/parrot/pull/24
-3. (upcoming)
-4. (upcoming)
+3. https://github.com/ynn1k/simple-js-tasklist/pull/19
+4. https://github.com/ynn1k/simple-js-tasklist/pull/20
 
 ##### Blog Posts
 
