@@ -1142,8 +1142,8 @@ Add your information and links below:
 ##### Issues
 
 * [Internal 1](https://github.com/Seneca-CDOT/telescope/issues/2568)
-* [External 2](https://github.com/N1ck/gifs-for-github/issues/28)
-* [External 3](https://github.com/google/docsy/issues/572)
+* [External 1](https://github.com/N1ck/gifs-for-github/issues/28)
+* [External 2](https://github.com/google/docsy/issues/572)
 
 ##### Pull Requests
 
