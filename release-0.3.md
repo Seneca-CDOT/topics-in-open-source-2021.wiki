@@ -1134,4 +1134,29 @@ Add your information and links below:
 1. [Issue 1](https://dev.to/antoniobennett/release-03-seneca-ictoeripc144-2n2l)
 2. [Issue 2](https://dev.to/antoniobennett/pure-js-is-hard-3-56m6)
 3. [Reviews Blog](https://dev.to/antoniobennett/reviewing-prs-3h67)
+
+***
+
+#### [Ritik Bheda](https://github.com/ritikbheda)
+
+##### Issues
+
+* [Internal 1](https://github.com/Seneca-CDOT/telescope/issues/2568)
+* [External 2](https://github.com/N1ck/gifs-for-github/issues/28)
+* [External 3](https://github.com/google/docsy/issues/572)
+
+##### Pull Requests
+
+1. [Internal 1](https://github.com/Seneca-CDOT/telescope/pull/2626)
+2. [External 1](https://github.com/N1ck/gifs-for-github/pull/37)
+3. [External 2](https://github.com/google/docsy/pull/797)
+
+#### Code Reviews
+
+1. [Code Review 1](https://github.com/Seneca-ICTOER/IPC144/pull/147)
+2. [Code Review 2](https://github.com/Seneca-CDOT/telescope/pull/2624)
+
+##### Blog Posts
+1. [Blog](https://dev.to/ritikbheda/code-review-59dp)
+
 ***
