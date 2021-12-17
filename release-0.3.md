@@ -1118,12 +1118,12 @@ Add your information and links below:
 ##### Issues
 
 * [Issue 1](https://github.com/Seneca-ICTOER/IPC144/issues/89)
-* [Issue 2] (https://github.com/ynn1k/simple-js-tasklist/issues/5)
+* [Issue 2](https://github.com/ynn1k/simple-js-tasklist/issues/5)
 
 ##### Pull Requests
 
 1. [PR 1](https://github.com/Seneca-ICTOER/IPC144/pull/104)
-2. [PR 2] (https://github.com/ynn1k/simple-js-tasklist/pull/21)
+2. [PR 2](https://github.com/ynn1k/simple-js-tasklist/pull/21)
 
 #### Code Reviews
 
