@@ -432,7 +432,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 1. https://dev.to/antoniobennett/hacktoberfest-week-1-4ebc
 2. https://dev.to/antoniobennett/hacktoberfest-week-2-39l9
 3. https://dev.to/antoniobennett/pure-js-is-hard-41ob
-4. (upcoming)
+4. https://dev.to/antoniobennett/pure-js-is-hard-2-2hpk
 
 ***
 #### [dhillonks](https://github.com/GitHubUserName) - Kunwarvir Dhillon
