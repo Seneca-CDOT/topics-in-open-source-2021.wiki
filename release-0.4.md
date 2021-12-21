@@ -943,3 +943,17 @@ No PRs at the moment.
 * [Release](https://dev.to/ritikbheda/final-release-04-2in8)
 
 ***
+***
+
+#### [Le Minh Pham](https://github.com/lmpham1)
+
+##### Issue
+* https://github.com/facebook/docusaurus/issues/6117
+
+##### Pull Request
+* https://github.com/facebook/docusaurus/pull/6139
+
+##### Blog Posts
+* [Planning](https://medium.com/@lmpham1/next-step-in-open-source-60b31d185ff7)
+* [Progress](https://medium.com/@lmpham1/next-step-in-open-source-part-2-3b605aa987d)
+* [To be added]
