@@ -956,4 +956,4 @@ No PRs at the moment.
 ##### Blog Posts
 * [Planning](https://medium.com/@lmpham1/next-step-in-open-source-60b31d185ff7)
 * [Progress](https://medium.com/@lmpham1/next-step-in-open-source-part-2-3b605aa987d)
-* [To be added]
+* [Finishing](https://medium.com/@lmpham1/next-step-in-open-source-part-3-489185482645)
