@@ -957,3 +957,21 @@ No PRs at the moment.
 * [Planning](https://medium.com/@lmpham1/next-step-in-open-source-60b31d185ff7)
 * [Progress](https://medium.com/@lmpham1/next-step-in-open-source-part-2-3b605aa987d)
 * [Finishing](https://medium.com/@lmpham1/next-step-in-open-source-part-3-489185482645)
+
+***
+#### [Minsu Kim](https://github.com/mkim219)
+
+#### Issue
+* [Issue 1](https://github.com/kokarn/tarkov-tools/issues/113)
+* [Issue 2](https://github.com/elliotchance/tracklist-editor/issues/12)
+* [Issue 3]( https://github.com/elliotchance/tracklist-editor/issues/13)
+
+#### Pull Request
+* [PR 1](https://github.com/kokarn/tarkov-tools/pull/119)
+* [PR 2](https://github.com/elliotchance/tracklist-editor/pull/14)
+* [PR 3](https://github.com/elliotchance/tracklist-editor/pull/22)
+
+#### Blog Posts
+* https://dev.to/mkim219/planning-release-04-2i60
+* https://dev.to/mkim219/progress-release-04-1h2g
+* https://dev.to/mkim219/final-release-04-4gbj
