@@ -564,13 +564,17 @@ Add your information and links below:
 
 #### [sirinoks](https://github.com/sirinoks) - Alex Romanova
 
-##### Attempted repo
- * https://github.com/gempir/gempbot
+##### ~~Attempted repo~~
+ * ~~https://github.com/gempir/gempbot~~
+
+##### Issues
+ - https://github.com/pajbot/pajbot/issues/1499
 
 ##### Blog Posts
+ ~~Planning: https://dev.to/sirinoks/going-into-unknown-3fbf~~  
+ ~~Progress: https://dev.to/sirinoks/failed-3dec~~  
 
-1. Planning: https://dev.to/sirinoks/going-into-unknown-3fbf
-1. Progress: https://dev.to/sirinoks/failed-3dec
+1. Planning: https://dev.to/sirinoks/try-again-3if9
 
 ***
 ***
