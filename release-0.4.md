@@ -575,6 +575,7 @@ Add your information and links below:
  ~~Progress: https://dev.to/sirinoks/failed-3dec~~  
 
 1. Planning: https://dev.to/sirinoks/try-again-3if9
+1. Progress: https://dev.to/sirinoks/pajbot-structure-hop
 
 ***
 ***
