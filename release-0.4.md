@@ -570,6 +570,9 @@ Add your information and links below:
 ##### Issues
  - https://github.com/pajbot/pajbot/issues/1499
 
+##### Pull Requests
+ - https://github.com/pajbot/pajbot/pull/1678
+
 ##### Blog Posts
  ~~Planning: https://dev.to/sirinoks/going-into-unknown-3fbf~~  
  ~~Progress: https://dev.to/sirinoks/failed-3dec~~  
