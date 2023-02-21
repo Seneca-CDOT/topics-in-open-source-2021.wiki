@@ -551,7 +551,7 @@ Please add a section for yourself to this document, copy/pasting the template be
 4. https://dev.to/gmotgit/the-last-hacktober-pr-2m3f
 
 ***
-#### [rclee91](https://github.com/rclee91) - Roxanne Lee
+#### [rc-lee](https://github.com/rc-lee) - Roxanne Lee
 
 ##### Issues
 
